@@ -1,0 +1,126 @@
+{
+  "id": "aventureira-3d",
+  "rota": "masculino",
+  "folhas": [
+    {
+      "arquivo": "experiments/assets/aventureira3d_frente.png",
+      "sha256": "c97017e55a65ec4f350d479e23ffc6d6b923d296f7d3acfa33294fd605d35f6b",
+      "largura": 1080,
+      "altura": 1920
+    },
+    {
+      "arquivo": "experiments/assets/aventureira3d_perfil.png",
+      "sha256": "45867dfbcfa7927a648e1f35c30b74d82c0a8243f8d2ebcf4531b97006a4c254",
+      "largura": 1080,
+      "altura": 1920
+    }
+  ],
+  "historico": [
+    {
+      "etapa": "referencias",
+      "nota": "Folhas 1080x1920 separadas (Frente X=531, Perfil direita +z=u-536), coroa Y=301, sola Y=1698, altura 1.66m, careca, descalca, costas/topo estimadas",
+      "provas": [
+        {
+          "arquivo": "experiments/aventureira-3d/provas/01-mapa.png",
+          "sha256": "e9ff7fff07d06075a44cbaf5b589d8a9465fab85b7b879f7ebb1a7047ea8f863"
+        },
+        {
+          "arquivo": "experiments/aventureira-3d/provas/zoom_rosto_frente.png",
+          "sha256": "186833b13681b91c93c01004e0302e514f85af633d573c7480aa5cbb6e3026c7"
+        },
+        {
+          "arquivo": "experiments/aventureira-3d/provas/zoom_rosto_perfil.png",
+          "sha256": "6cb692f9543d3ddb009272976c57c6cd7f72fb62519280866677c7811c52ed63"
+        }
+      ]
+    },
+    {
+      "etapa": "marcos",
+      "nota": "Marcos faciais, juntas do rig, silhuetas e limites do traje lidos em zoom 3x com grade de pixels",
+      "provas": [
+        {
+          "arquivo": "experiments/aventureira-3d/provas/02-marcos.png",
+          "sha256": "7bdd1a8ca09f492f59953b584844257516847e77a1aff149121c4eaad04056f8"
+        },
+        {
+          "arquivo": "experiments/aventureira-3d/marcos.json",
+          "sha256": "9d7d71afa9e368e5edff94792390f8620b1cc9e7a8ecd14e6ec863291d1d8c2a"
+        }
+      ]
+    },
+    {
+      "etapa": "volume",
+      "nota": "Corpo anatomico 3D PCHIP+CubicSpline auditado em argila 360 graus lado a lado com frente e perfil.",
+      "provas": [
+        {
+          "arquivo": "experiments/aventureira-3d/provas/03-argila.png",
+          "sha256": "42f5f12ad64b335034a183af77f8244ed65b06c956518c6f563c26b27ff6b1f5"
+        }
+      ]
+    },
+    {
+      "etapa": "rosto",
+      "nota": "Rosto 3D Hermite+PCHIP com projecao bicubica real (frente + perfil limpo sem orelha), piscar e falar com dentes/lingua.",
+      "provas": [
+        {
+          "arquivo": "experiments/aventureira-3d/provas/04-rosto.png",
+          "sha256": "844fd7a473db43717aa71f9ea833c223d7c0d351a6ff95978c8a34e7dd5abf46"
+        }
+      ]
+    },
+    {
+      "etapa": "extremos",
+      "nota": "Maos com 5 dedos articulados (morph fechar) + unhas e pes descalcos com 5 dedos e arco plantar.",
+      "provas": [
+        {
+          "arquivo": "experiments/aventureira-3d/provas/05-extremos.png",
+          "sha256": "8f72128171a6a2957aca599d6993056349efd6eda72853a9fd01729e40185010"
+        }
+      ]
+    },
+    {
+      "etapa": "pintura",
+      "nota": "Traje completo 100% projetado em RGB real das folhas (tunica canelada verde/bege, saia envelope grafite + aba bege, cinto trancado, fivela, cauda V, bolsa 3D, faixas).",
+      "provas": [
+        {
+          "arquivo": "experiments/aventureira-3d/provas/06-pintura.png",
+          "sha256": "550d80b3ce9425f6fbcae2ff630fd3c6691becbd3aec6c16f156a5a2513ab2dd"
+        },
+        {
+          "arquivo": "experiments/aventureira-3d/provas/06-zoom-traje.png",
+          "sha256": "3b4f234f4d3cc4d85861741a71c7e125938ac57be44199322b59ae7dc5eb7e82"
+        }
+      ]
+    },
+    {
+      "etapa": "camadas",
+      "nota": "Alternancia limpa entre 01 Base Careca e 02 Traje Completo com morph vestir.",
+      "provas": [
+        {
+          "arquivo": "experiments/aventureira-3d/provas/07-camadas.png",
+          "sha256": "dc0ec04dcf58b6980b8ddf3b222bc6464445b964880e6b6359bf3151cb62b1f5"
+        }
+      ]
+    },
+    {
+      "etapa": "movimento",
+      "nota": "Rig 17 ossos THREE.Skeleton + 4 morph targets validados direto do binario 10B/v descompactado (Repouso, Andar, Bracos e dedos, Falar, Piscar).",
+      "provas": [
+        {
+          "arquivo": "experiments/aventureira-3d/provas/08-movimento.png",
+          "sha256": "20cf83f6088798515f9edb4d3025538af312da944ae7f9fb933076f2a8b28653"
+        }
+      ]
+    },
+    {
+      "etapa": "entrega",
+      "nota": "Aventureira3D.html (3.12 MB, 90 pecas, 264.766 pigmentos 3D, zero img/data:image) entregue e replicado em public/assets/aventureira-3d/.",
+      "provas": [
+        {
+          "arquivo": "experiments/aventureira-3d/provas/painel.png",
+          "sha256": "bb440aa089b822c8ddc7246ce359161c079b082aea5710259c8f2d7911a08725"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'none'; connect-src 'none'">
+<title>Personagem Completa V1 · 100% Procedural</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#f5f2f7;background:#191a25;font:13px system-ui;--accent:#f5b04f;--line:#35384c;overflow:hidden}
+main{position:relative;width:100vw;height:100dvh;overflow:hidden}
+section{position:absolute;inset:0;background:#212330}
+canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.hud-top{position:absolute;top:14px;left:16px;right:16px;display:flex;align-items:flex-start;justify-content:space-between;pointer-events:none;z-index:10}
+.title-card{background:#181a27e0;border:1px solid var(--line);border-radius:12px;padding:9px 14px;pointer-events:auto}
+.title-card small{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:2px}
+.title-card h1{margin:0;font:normal 20px Georgia,serif;line-height:1.15}
+.top-right{display:flex;gap:8px;align-items:center;pointer-events:auto}
+#status{font-size:11px;color:#dad8e4;background:#181a27e0;border:1px solid var(--line);padding:6px 10px;border-radius:9px}
+#dockWrap{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);width:min(1040px,96vw);display:flex;flex-direction:column;align-items:center;z-index:12;pointer-events:none}
+#dockToggle{pointer-events:auto;margin-bottom:6px;background:#1f2231eb;border:1px solid #3d4157;color:#ece9f2;border-radius:9px 9px 6px 6px;padding:4px 12px;font-size:11px;cursor:pointer}
+#dockToggle:hover{border-color:var(--accent)}
+#dock{pointer-events:auto;width:100%;background:#181a27f2;border:1px solid var(--line);border-radius:14px;padding:10px 13px;display:flex;flex-direction:column;gap:8px;transition:transform .22s ease,opacity .22s ease}
+#dock.collapsed{transform:translateY(calc(100% + 22px));opacity:0;pointer-events:none}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between}
+.group{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.group-label{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#9da2bc;margin-right:3px}
+button{font:inherit;font-size:11.5px;cursor:pointer;border:1px solid #3f445c;background:#242738;color:#f0ecf5;border-radius:7px;padding:4px 8.5px}
+button:hover{border-color:var(--accent)}
+button[aria-pressed=true],button.tab[aria-selected=true]{background:#f5b864;border-color:#f5b864;color:#221810;font-weight:600}
+.tabs{display:flex;gap:4px;border-bottom:1px solid #2b2e42;padding-bottom:6px}
+.pane{display:none;flex-direction:column;gap:7px}.pane.active{display:flex}
+.sliders{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;width:100%}
+.sliders.s8{grid-template-columns:repeat(8,1fr)}
+.s-item{display:flex;flex-direction:column;gap:2px;font-size:10.5px;color:#cdd0e0}
+.s-item input{width:100%;accent-color:var(--accent);margin:0}
+.swatch{width:18px;height:18px;padding:0;border-radius:50%;border:2px solid #494f69}
+.swatch:hover{border-color:#fff}
+input[type=color]{width:24px;height:20px;padding:0;background:none;border:0;cursor:pointer}
+.color-chip{display:inline-flex;align-items:center;gap:4px;font-size:11px;color:#d6d8e8}
+@media(max-width:860px){
+  .sliders,.sliders.s8{grid-template-columns:repeat(4,1fr)}
+  .title-card h1{font-size:17px}
+}
+</style>
+<main>
+  <section></section>
+  <div class="hud-top">
+    <div class="title-card">
+      <small>Anatomia 3D · 100% do zero · Sem imagem</small>
+      <h1>Personagem Completa · V1</h1>
+    </div>
+    <div class="top-right">
+      <span id="status">Carregando gotas…</span>
+      <button id="save" title="Exportar nuvem de pontos PLY">Baixar PLY</button>
+    </div>
+  </div>
+  <div id="dockWrap">
+    <button id="dockToggle">▾ Ocultar controles</button>
+    <div id="dock">
+      <div class="row">
+        <div class="group">
+          <span class="group-label">Vista</span>
+          <button data-angle="t34">Corpo ¾</button>
+          <button data-angle="frente">Frente</button>
+          <button data-angle="perfil">Perfil</button>
+          <button data-angle="costas">Costas</button>
+          <button data-angle="rosto">Rosto</button>
+          <button data-angle="olhos">Olhos</button>
+          <button data-angle="maoR">Mão Dir</button>
+          <button data-angle="maoL">Mão Esq</button>
+          <button data-angle="pes">Pés</button>
+          <button data-angle="topo">Topo</button>
+          <button data-angle="queixo">Queixo</button>
+        </div>
+        <div class="group">
+          <span class="group-label">Modo</span>
+          <button data-mode="paint">Pintura</button>
+          <button data-mode="clay">Argila</button>
+          <button data-mode="dots">Gotas</button>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab" data-tab="corpo" aria-selected="true">Corpo &amp; Pés</button>
+        <button class="tab" data-tab="rosto" aria-selected="false">Rosto &amp; Olhos</button>
+        <button class="tab" data-tab="maos" aria-selected="false">Mãos &amp; Dedos</button>
+        <button class="tab" data-tab="cores" aria-selected="false">Cores</button>
+      </div>
+
+      <div class="pane active" id="pane-corpo">
+        <div class="group">
+          <span class="group-label">Pose</span>
+          <button data-body="apose" aria-pressed="true">A-Pose</button>
+          <button data-body="andar">Andar</button>
+          <button data-body="acenar">Acenar</button>
+          <button data-body="cima">Braços Cima</button>
+          <button data-body="baixo">Braços Baixo</button>
+          <button data-body="meiaponta">Meia-Ponta</button>
+        </div>
+        <div class="sliders">
+          <label class="s-item">Ombros<input id="shoulder" type="range" min="-36" max="90" value="0"></label>
+          <label class="s-item">Cotovelos<input id="elbow" type="range" min="0" max="115" value="0"></label>
+          <label class="s-item">Tronco Giro<input id="torsoYaw" type="range" min="-30" max="30" value="0"></label>
+          <label class="s-item">Tronco Incl.<input id="torsoPitch" type="range" min="-18" max="22" value="0"></label>
+          <label class="s-item">Tornozelo<input id="ankle" type="range" min="-25" max="40" value="0"></label>
+          <label class="s-item">Dedos Pé<input id="toeBend" type="range" min="-45" max="35" value="0"></label>
+        </div>
+      </div>
+
+      <div class="pane" id="pane-rosto">
+        <div class="group">
+          <span class="group-label">Expressão</span>
+          <button data-face="neutra" aria-pressed="true">Neutra</button>
+          <button data-face="sorriso">Sorriso</button>
+          <button data-face="wink">Wink</button>
+          <button data-face="falar">Falar</button>
+          <button data-face="surpresa">Surpresa</button>
+          <button data-face="seria">Séria</button>
+          <button data-face="piscar">Piscar</button>
+        </div>
+        <div class="sliders s8">
+          <label class="s-item">Giro<input id="yaw" type="range" min="-35" max="35" value="0"></label>
+          <label class="s-item">Inclinar<input id="pitch" type="range" min="-22" max="22" value="0"></label>
+          <label class="s-item">Boca<input id="jaw" type="range" min="0" max="100" value="0"></label>
+          <label class="s-item">Sorriso<input id="smile" type="range" min="-40" max="100" value="0"></label>
+          <label class="s-item">Piscar<input id="blink" type="range" min="0" max="100" value="0"></label>
+          <label class="s-item">Sobr.<input id="brow" type="range" min="-100" max="100" value="0"></label>
+          <label class="s-item">Olhar X<input id="lookX" type="range" min="-100" max="100" value="0"></label>
+          <label class="s-item">Olhar Y<input id="lookY" type="range" min="-100" max="100" value="0"></label>
+        </div>
+      </div>
+
+      <div class="pane" id="pane-maos">
+        <div class="group">
+          <span class="group-label">Gesto</span>
+          <button data-hand="relaxada" aria-pressed="true">Relaxada</button>
+          <button data-hand="aberta">Aberta</button>
+          <button data-hand="punho">Punho</button>
+          <button data-hand="paz">Paz</button>
+          <button data-hand="pinca">Pinça</button>
+          <button data-hand="apontar">Apontar</button>
+        </div>
+        <div class="sliders">
+          <label class="s-item">Polegar<input id="thumb" type="range" min="0" max="100" value="12"></label>
+          <label class="s-item">Indicador<input id="index" type="range" min="0" max="100" value="14"></label>
+          <label class="s-item">Médio<input id="middle" type="range" min="0" max="100" value="18"></label>
+          <label class="s-item">Anelar<input id="ring" type="range" min="0" max="100" value="24"></label>
+          <label class="s-item">Mindinho<input id="pinky" type="range" min="0" max="100" value="28"></label>
+          <label class="s-item">Abertura<input id="spread" type="range" min="-40" max="100" value="15"></label>
+        </div>
+      </div>
+
+      <div class="pane" id="pane-cores">
+        <div class="group">
+          <label class="color-chip">Pele<input type="color" id="skin" value="#fce0ce"></label>
+          <label class="color-chip">Sobr.<input type="color" id="browColor" value="#48343c"></label>
+          <label class="color-chip">Top<input type="color" id="topColor" value="#3c4254"></label>
+          <label class="color-chip">Shorts<input type="color" id="shortsColor" value="#323848"></label>
+          <label class="color-chip">Íris<input type="color" id="irisColor" value="#e49e38"></label>
+          <button class="swatch" data-iris="#e49e38" title="Âmbar Sora" style="background:#e49e38"></button>
+          <button class="swatch" data-iris="#4c9ef0" title="Azul Hydro" style="background:#4c9ef0"></button>
+          <button class="swatch" data-iris="#9b6df2" title="Violeta Electro" style="background:#9b6df2"></button>
+          <button class="swatch" data-iris="#4bc28c" title="Esmeralda Anemo" style="background:#4bc28c"></button>
+          <button class="swatch" data-iris="#e85f7c" title="Rubi" style="background:#e85f7c"></button>
+          <button id="restore">Restaurar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<script id="data" type="application/octet-stream">/*INK*/</script>
+<script>window.meta=/*META*/</script><script>/*APP*/</script></html>

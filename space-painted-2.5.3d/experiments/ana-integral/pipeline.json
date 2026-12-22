@@ -1,0 +1,112 @@
+{
+  "id": "ana-integral",
+  "rota": "sora",
+  "folhas": [
+    {
+      "arquivo": "experiments/assets/ana-integral.webp",
+      "sha256": "8853b60ecb6f5d1f2daaa29e5ad9077caa6181ddbbb21e85af432a8128a4ed91",
+      "largura": 1024,
+      "altura": 1792
+    }
+  ],
+  "historico": [
+    {
+      "etapa": "referencias",
+      "nota": "Uma frente 1024 × 1792, perfil e costas estimados, altura de trabalho 1,70 m.",
+      "provas": [
+        {
+          "arquivo": "experiments/ana-integral/mapa.jpg",
+          "sha256": "9fcb0a31d77a7a7c5b14777001031518f4a213c15d049ded8a198335b35759b6"
+        }
+      ]
+    },
+    {
+      "etapa": "marcos",
+      "nota": "Regiões medidas na frente, coordenadas ocultas estimadas por curvas. Íris detectadas individualmente.",
+      "provas": [
+        {
+          "arquivo": "experiments/ana-integral/marcos.json",
+          "sha256": "94501da399dee7b84eb9ee4937fefc385c1ac88c1a98a68853b005741916a5a6"
+        },
+        {
+          "arquivo": "experiments/ana-integral/medidas.json",
+          "sha256": "d7f88977b45897d4a3aa8809a28d556d5551562eb7ba5204f097f56e560ef68f"
+        }
+      ]
+    },
+    {
+      "etapa": "volume",
+      "nota": "Relevo integral com apoio dos dedos alinhado à sola.",
+      "provas": [
+        {
+          "arquivo": "experiments/ana-integral/provas/argila.png",
+          "sha256": "26567bef00e7b8f37f47dc6c85b31e91b6eec06231dc7caeea44ca015eac2a5c"
+        }
+      ]
+    },
+    {
+      "etapa": "rosto",
+      "nota": "Encaixe e rosto conservados.",
+      "provas": [
+        {
+          "arquivo": "experiments/ana-integral/provas/semcabelo.png",
+          "sha256": "088cbd128659c2bbdfe3260c310b6fb0aff131436f35d7b7b7767b6ee68dc564"
+        }
+      ]
+    },
+    {
+      "etapa": "extremos",
+      "nota": "Avanço medido da borda do antepé, 27, 28, 24, 20 e 16 unidades. Perfil estimado. Arco e calcanhar inalterados.",
+      "provas": [
+        {
+          "arquivo": "experiments/ana-integral/provas/detalhes.jpg",
+          "sha256": "f59c427ecd06694f20256c01154f5eab1932de545da86d8e935c7d03737cdfe9"
+        },
+        {
+          "arquivo": "experiments/ana-integral/provas/pes-antes-depois.jpg",
+          "sha256": "dde5fe612c89d8a006e1edddd19707da0c2c2f940bad35d95e783d3edb2ba0b2"
+        }
+      ]
+    },
+    {
+      "etapa": "pintura",
+      "nota": "Giro ortográfico conferido com a nova projeção dos dedos.",
+      "provas": [
+        {
+          "arquivo": "experiments/ana-integral/provas/vistas.jpg",
+          "sha256": "1cf271e15fdab3f6bba35a35ebc677428cdbd30b67fa478052c18d3f697c16a3"
+        }
+      ]
+    },
+    {
+      "etapa": "camadas",
+      "nota": "Cabelo e roupas independentes mantidos.",
+      "provas": [
+        {
+          "arquivo": "experiments/ana-integral/provas/camadas.jpg",
+          "sha256": "30adb457d3e1fa5cb20c1b5f3175fb4bda97e26edbe7c20816566cd6366a178b"
+        }
+      ]
+    },
+    {
+      "etapa": "movimento",
+      "nota": "Demonstração facial e retorno ao repouso conferidos. Corpo estático.",
+      "provas": [
+        {
+          "arquivo": "experiments/ana-integral/provas/expressoes.jpg",
+          "sha256": "5b4b22e5d1965f16d711188f673e4357eefe94c343f3d8eda4bb1ad4764f52cb"
+        }
+      ]
+    },
+    {
+      "etapa": "entrega",
+      "nota": "HTML regenerado com os pés corrigidos. Teste offline e comparação em pasta limpa passaram.",
+      "provas": [
+        {
+          "arquivo": "experiments/ana-integral/Ana.html",
+          "sha256": "fb8605659c52effc90c03e84df6462eb90e880b02ccc5f13c27ec575485f8551"
+        }
+      ]
+    }
+  ]
+}

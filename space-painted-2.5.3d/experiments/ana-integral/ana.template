@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline'">
+<title>Ana · Pintura espacial</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#161c25;color:#f9eee0;font:15px system-ui;display:grid;grid-template-columns:1fr 344px}main{position:sticky;top:0;height:100dvh;min-width:0;background:#19202a}canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}header,footer{position:absolute;left:0;width:100%;display:flex;justify-content:center;gap:6px}header{top:18px}footer{bottom:18px}
+aside{padding:26px 22px;border-left:1px solid #303948}h1{font:48px Georgia;margin:6px 0}small{color:#98dfcb;letter-spacing:2px}p{color:#b2bfcc;font-size:13px;line-height:1.5;margin:6px 0 16px}h2{font-size:15px;margin:18px 0 12px;border-top:1px solid #38434f;padding-top:15px}nav{display:flex;gap:5px;flex-wrap:wrap}
+button{font:inherit;cursor:pointer;padding:8px 11px;border-radius:9px;background:#26303e;color:inherit;border:1px solid #475266}button:hover{border-color:#99d7c8}button[aria-pressed=true],#play{background:#9de2cd;color:#142229}button:focus-visible{outline:2px solid white}label{display:flex;justify-content:space-between;margin:10px 0;font-size:14px}input{accent-color:#9de2cd;width:53%}#vowels button{flex:1}
+@media(max-width:760px){body{display:block}main{height:53dvh;z-index:1}aside{padding:15px}header{top:5px}footer{bottom:5px}button{padding:6px 9px;font-size:13px}h1{font-size:30px}}
+</style>
+<main><header><button data-a="0">Frente</button><button data-a="45">¾</button><button data-a="90">Perfil</button><button data-a="180">Costas</button></header>
+<footer><button id="dots">Gotas</button><button id="clay">Relevo</button><button id="outfit">Roupa</button><button id="hair">Cabelo</button></footer></main>
+<aside><small>ESTUDO 03  /  CORPO INTEIRO</small><h1>Ana</h1>
+<p>Arraste para girar e use a roda para aproximar. Profundidade estimada.</p>
+<nav id="focus"><button data-f="corpo">Corpo</button><button data-f="face">Rosto</button><button data-f="maos">Mão</button><button data-f="pes">Pé</button><button hidden id="other">Trocar lado</button></nav><h2>Movimento facial</h2><nav><button id="play">Demonstrar</button><button id="reset">Neutro</button><button id="blink">Piscar</button></nav>
+<h2>Olhos</h2>
+<label>Olhar ↔<input id="gaze" type="range" min="-100" max="100" value="0"></label>
+<label>Olhar ↕<input id="up" type="range" min="-100" max="100" value="0"></label>
+<label>Fechar à esquerda<input id="left" type="range" value="0"></label>
+<label>Fechar à direita<input id="right" type="range" value="0"></label>
+<h2>Boca</h2><nav id="vowels"></nav>
+<label>Abrir<input id="open" type="range" value="0"></label>
+<label>Arredondar<input id="round" type="range" value="0"></label>
+<label>Sorrir<input id="smile" type="range" min="-100" value="0"></label>
+<p>A demonstração é silenciosa. Ajuste os controles para combinar as expressões.</p></aside>
+<script id="ink" type="text/plain">__INK__</script><script>__APP__</script></html>

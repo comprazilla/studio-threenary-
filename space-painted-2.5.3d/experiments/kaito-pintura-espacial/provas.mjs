@@ -1,0 +1,62 @@
+import {chromium} from 'playwright-core'
+import {fileURLToPath} from 'node:url'
+import {mkdir,readFile,writeFile} from 'node:fs/promises'
+import assert from 'node:assert/strict'
+const path=name=>fileURLToPath(new URL('provas/'+name,import.meta.url))
+await mkdir(path(''),{recursive:true})
+const b=await chromium.launch({executablePath:process.env.CHROMIUM||'/usr/bin/chromium',args:['--enable-unsafe-swiftshader','--use-angle=swiftshader']})
+try{
+ const p=await b.newPage({offline:true,viewport:{width:1050,height:790}})
+ const errors=[],requests=[]
+ p.on('request',r=>requests.push(r.resourceType()))
+ p.on('console',m=>{if(m.type()==='error')errors.push(m.text())})
+ p.on('pageerror',e=>errors.push(e.message))
+ await p.goto(new URL('Kaito.html',import.meta.url).href)
+ await p.waitForFunction(()=>window.__READY,null,{timeout:10000}).catch(()=>{throw Error(errors.join(' ')||'Falha ao abrir')})
+ const click=async name=>p.getByRole('button',{name,exact:true}).click()
+ const set=async (id,v)=>p.locator('#'+id).evaluate((el,v)=>{el.value=v;el.dispatchEvent(new Event('input'))},v)
+ async function shot(name){
+   const s=await p.evaluate(()=>document.querySelector('canvas').toDataURL().split(',')[1])
+   const data=Buffer.from(s,'base64')
+   assert(data.length>15000)
+   await writeFile(path(name+'.png'),data)
+   return data
+ }
+ const front=await shot('frente')
+ await click('¾');await shot('tres-quartos')
+ await click('A');await shot('fala')
+ await click('Neutro');await click('Perfil');await shot('perfil')
+ await click('Costas');await shot('nuca')
+ await click('Frente')
+ await set('left',100);await set('right',100);await shot('piscar')
+ await click('Neutro');await set('gaze',100);await set('smile',80);await shot('olhar')
+ await click('Neutro');await click('O');await shot('vogal')
+ await click('Neutro');assert(front.equals(await shot('repouso')))
+ await click('Corpo')
+ for(const [i,name] of ['Frente','¾','Perfil','Costas'].entries()){await click(name);await shot('corpo'+i)}
+ await click('Frente')
+ await p.locator('#layer').selectOption('cut');const cut=await shot('recorte')
+ await p.locator('#layer').selectOption('clothes')
+ assert(!cut.equals(await shot('traje')))
+ await set('camisa','#5180ba');await shot('roupa')
+ const download=p.waitForEvent('download')
+ await click('Baixar gotas visíveis · PLY')
+ const ply=await readFile(await (await download).path())
+ const h=ply.subarray(0,240).toString('latin1')
+ const n=Number(h.match(/element vertex (\d+)/)[1])
+ assert.equal(ply.length,h.indexOf('end_header\n')+11+n*19)
+ await p.locator('#layer').selectOption('cut');assert(cut.equals(await shot('recorte')))
+ await p.locator('#layer').selectOption('base');await shot('manequim')
+ await p.locator('#layer').selectOption('original');await shot('original')
+ await p.locator('#layer').selectOption('all')
+ await click('Argila');await shot('argila')
+ await click('Gotas');await shot('gotas')
+ await click('Pintura');await click('Restaurar cores')
+ await p.setViewportSize({width:390,height:844})
+ await p.waitForTimeout(350)
+ assert(await p.evaluate(()=>document.body.scrollWidth<=innerWidth))
+ await p.screenshot({path:path('movel.png')})
+ assert.deepEqual(requests,['document'])
+ assert.deepEqual(errors,[])
+ console.log('OK · offline, repouso, camadas, móvel, PLY',n)
+}finally{await b.close()}

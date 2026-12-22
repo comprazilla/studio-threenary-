@@ -1,0 +1,18 @@
+{
+ "origem": "canto superior esquerdo, em pixels, y cresce para baixo",
+ "resolucao": [1024,1792], "altura_estimada_m": 1.70,
+ "frente_observada": {
+  "coroa_com_cabelo": [512,17], "sola":1775,
+  "olhos": [[470.5,165],[554,165]], "queixo":[512,281],
+  "pescoco":[[473,298],[551,298]], "claviculas":[[432,342],[592,342]],
+  "ombros":[[356,354],[668,354]], "torax":[[384,493],[640,493]],
+  "cotovelos":[[339,612],[685,612]],"punhos":[[270,870],[754,870]],
+  "nos_mao_esquerda_da_folha":[[214,932],[233,941],[253,948],[271,946],[288,925]],
+  "cintura":[[420,626],[604,626]], "pelve":[[337,843],[687,843]],
+  "joelhos":[[399,1217],[625,1217]],"maleolos":[[353,1639],[671,1639]],
+  "dedos_pe_esquerdo_da_folha":[[359,1775],[335,1773],[317,1771],[302,1768],[291,1763]]
+ },
+ "captura": "medidas.json contém as curvas faciais locais com deslocamento de 356 px em X e intervalos do braço e perna do lado esquerdo do desenho. O lado oposto dos membros é refletido pelo eixo x=512.",
+ "interpolacao": "Segmentos cobertos pelo cabelo, separação de braço e tronco, transição para mãos e pés, viradas de joelho e pelve.",
+ "estimativas": "Coroa sem cabelo em y=24, calcanhar sob o tornozelo, profundidade, perfil, costas, nuca, palmas e solas. Sem folha lateral."
+}

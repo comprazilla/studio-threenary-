@@ -1,0 +1,101 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'none'; connect-src 'none'">
+<title>Mão Direita · Estudo 3D Procedural</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#f5f0ea;background:#16171f;font:13px system-ui;--accent:#ff9b75;--line:#323642;overflow:hidden}
+main{position:relative;width:100vw;height:100dvh;overflow:hidden}
+section{position:absolute;inset:0;background:#1f2029}
+canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+.hud-top{position:absolute;top:16px;left:18px;right:18px;display:flex;align-items:flex-start;justify-content:space-between;pointer-events:none;z-index:10}
+.title-card{background:#181a24dd;border:1px solid #2e3240;border-radius:12px;padding:10px 14px;pointer-events:auto}
+.title-card small{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:2px}
+.title-card h1{margin:0;font:normal 22px Georgia,serif;line-height:1.15}
+.top-right{display:flex;gap:8px;align-items:center;pointer-events:auto}
+#status{font-size:11px;color:#d6d4d0;background:#181a24dd;border:1px solid #2e3240;padding:7px 10px;border-radius:9px}
+#dockWrap{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);width:min(940px,96vw);display:flex;flex-direction:column;align-items:center;z-index:12;pointer-events:none}
+#dockToggle{pointer-events:auto;margin-bottom:6px;background:#1b1e29eb;border:1px solid #383c4c;color:#e6e3df;border-radius:9px 9px 6px 6px;padding:5px 12px;font-size:11px;cursor:pointer}
+#dockToggle:hover{border-color:var(--accent)}
+#dock{pointer-events:auto;width:100%;background:#181a24f0;border:1px solid #323644;border-radius:14px;padding:11px 14px;display:flex;flex-direction:column;gap:9px;transition:transform .22s ease,opacity .22s ease}
+#dock.collapsed{transform:translateY(calc(100% + 22px));opacity:0;pointer-events:none}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between}
+.group{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.group-label{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#99a0b3;margin-right:4px}
+button{font:inherit;font-size:12px;cursor:pointer;border:1px solid #3b4050;background:#242834;color:#ebe8e4;border-radius:7px;padding:5px 9px}
+button:hover{border-color:#ffa982}
+button[aria-pressed=true]{background:#ffb190;border-color:#ffb190;color:#201811;font-weight:600}
+.sliders{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;width:100%;padding-top:4px;border-top:1px solid #2b2f3b}
+.s-item{display:flex;flex-direction:column;gap:2px;font-size:11px;color:#c9cdd8}
+.s-item input{width:100%;accent-color:var(--accent);margin:0}
+input[type=color]{width:28px;height:22px;padding:0;background:none;border:0;cursor:pointer}
+.color-chip{display:inline-flex;align-items:center;gap:4px;font-size:11px;color:#cfd3df}
+@media(max-width:780px){
+  .sliders{grid-template-columns:repeat(4,1fr)}
+  .title-card h1{font-size:18px}
+  #dock{padding:9px 10px}
+}
+</style>
+<main>
+  <section></section>
+  <div class="hud-top">
+    <div class="title-card">
+      <small>Sem imagem de referência · 100% procedural</small>
+      <h1>Mão Direita · 3D</h1>
+    </div>
+    <div class="top-right">
+      <span id="status">Carregando gotas…</span>
+      <button id="save" title="Exportar nuvem de pontos PLY">Baixar PLY</button>
+    </div>
+  </div>
+  <div id="dockWrap">
+    <button id="dockToggle">▾ Ocultar controles</button>
+    <div id="dock">
+      <div class="row">
+        <div class="group">
+          <span class="group-label">Vista</span>
+          <button data-angle="t34">¾</button>
+          <button data-angle="palma">Palma</button>
+          <button data-angle="dorso">Dorso</button>
+          <button data-angle="radial">Radial</button>
+          <button data-angle="ulnar">Ulnar</button>
+          <button data-angle="ponta">Pontas</button>
+        </div>
+        <div class="group">
+          <span class="group-label">Modo</span>
+          <button data-mode="paint">Pintura</button>
+          <button data-mode="clay">Argila</button>
+          <button data-mode="dots">Gotas</button>
+        </div>
+        <div class="group">
+          <label class="color-chip">Pele<input type="color" id="skin" value="#eac1a9"></label>
+          <label class="color-chip">Unhas<input type="color" id="nail" value="#eabab2"></label>
+          <button id="nailsToggle" aria-pressed="true">Unhas</button>
+          <button id="restore">Restaurar</button>
+        </div>
+      </div>
+      <div class="row">
+        <div class="group">
+          <span class="group-label">Pose</span>
+          <button data-pose="aberta" aria-pressed="true">Aberta</button>
+          <button data-pose="relaxada">Relaxada</button>
+          <button data-pose="punho">Punho</button>
+          <button data-pose="pinca">Pinça</button>
+          <button data-pose="paz">Paz</button>
+          <button data-pose="apontar">Apontar</button>
+          <button data-pose="ok">OK</button>
+        </div>
+      </div>
+      <div class="sliders">
+        <label class="s-item">Polegar<input id="thumb" type="range" min="0" max="100" value="0"></label>
+        <label class="s-item">Indicador<input id="index" type="range" min="0" max="100" value="0"></label>
+        <label class="s-item">Médio<input id="middle" type="range" min="0" max="100" value="0"></label>
+        <label class="s-item">Anelar<input id="ring" type="range" min="0" max="100" value="0"></label>
+        <label class="s-item">Mindinho<input id="pinky" type="range" min="0" max="100" value="0"></label>
+        <label class="s-item">Abertura<input id="spread" type="range" min="-35" max="100" value="45"></label>
+        <label class="s-item">Punho<input id="wrist" type="range" min="-35" max="45" value="0"></label>
+      </div>
+    </div>
+  </div>
+</main>
+<script id="data" type="application/octet-stream">/*INK*/</script>
+<script>window.meta=/*META*/</script><script>/*APP*/</script></html>

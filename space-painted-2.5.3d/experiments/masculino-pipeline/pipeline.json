@@ -1,0 +1,122 @@
+{
+  "id": "masculino-pipeline",
+  "rota": "masculino",
+  "folhas": [
+    {
+      "arquivo": "experiments/assets/masculino_folha1.jpg",
+      "sha256": "ed8ea700a015faafcb1db06770c95aca341c2e1c0a48796d43bc6f2846832968",
+      "largura": 896,
+      "altura": 1200
+    },
+    {
+      "arquivo": "experiments/assets/masculino_folha2.jpg",
+      "sha256": "daa1ff066c78d16e6ae28efd0674bdf0ab58424ed1725e14e1a0d22e3cda104b",
+      "largura": 896,
+      "altura": 1200
+    }
+  ],
+  "historico": [
+    {
+      "etapa": "referencias",
+      "nota": "Duas folhas 896x1200 (base careca e visual completo com cabelo e blazer), perfil voltado a esquerda, altura 1,742 m; costas, palmas internas e solas estimadas.",
+      "provas": [
+        {
+          "arquivo": "experiments/masculino-pipeline/mapa.jpg",
+          "sha256": "3611651f1c2139dbbde2ca688c4fc64e4f2540bd4cf2400e44e1fee4c072af84"
+        }
+      ]
+    },
+    {
+      "etapa": "marcos",
+      "nota": "Marcos faciais e corporais capturados diretamente dos pixels da Folha 1 e Folha 2 (iris, olhos, sobrancelhas, nariz, linha labial, mandibula, perfil cabeca/pescoco, bracos, pernas e paleta).",
+      "provas": [
+        {
+          "arquivo": "experiments/masculino-pipeline/marcos.json",
+          "sha256": "7358acb56a3ebb0e30805dffb7fd111f7a989e6e7cfa68803c4aacefc1ee1b4e"
+        },
+        {
+          "arquivo": "experiments/masculino-pipeline/medidas.json",
+          "sha256": "ab5b8a72736723129cda2ca36de7c6e06ef1a4a4b49293b13f181faf7baf51ff"
+        }
+      ]
+    },
+    {
+      "etapa": "volume",
+      "nota": "Argila neutra 360° com ombros atléticos (w=186), transição pélvica contínua e volume fiel às duas folhas.",
+      "provas": [
+        {
+          "arquivo": "experiments/masculino-pipeline/provas/03-argila.png",
+          "sha256": "9eb8db318f53c884b7be0d9f160caa950232ccbe8e2342054780f9ee3f9159fa"
+        }
+      ]
+    },
+    {
+      "etapa": "rosto",
+      "nota": "Identidade reconstruída no padrão Ana Integral: mandíbula JAW_INK, boca em 1544.5 mm, olhos e sobrancelhas masculinas nítidas, franja anime em camadas deixando olhos e sobrancelhas visíveis, perfil e expressões 3D validados.",
+      "provas": [
+        {
+          "arquivo": "experiments/masculino-pipeline/provas/04-rosto.jpg",
+          "sha256": "902de8b96f3bcfadd347ef61fc1182030577de614c2c7adb0d7eb8d94b02432c"
+        }
+      ]
+    },
+    {
+      "etapa": "extremos",
+      "nota": "Mãos com 5 dedos, palma, dorso e unhas; pés com 5 dedos, arco e calcanhar em ambos os lados.",
+      "provas": [
+        {
+          "arquivo": "experiments/masculino-pipeline/provas/05-extremos.jpg",
+          "sha256": "975c60e25c4b3717a91754be2ae18de4f1aeca68dc581887bf2569095d60fbbe"
+        }
+      ]
+    },
+    {
+      "etapa": "pintura",
+      "nota": "Pintura 100% procedural 360° (zero PNG) com contorno DepthTexture 32-bit estilo Ana/Maya, blazer borda lisa + lapelas entalhadas 3D + 2 botões + bolsos, camiseta, cinto, chino e tênis com cadarço.",
+      "provas": [
+        {
+          "arquivo": "experiments/masculino-pipeline/provas/06-pintura.jpg",
+          "sha256": "aa733d20e15c3cc1310c1e51fbb22d1ed10ab935b05e74c998381d774d30f9ce"
+        }
+      ]
+    },
+    {
+      "etapa": "camadas",
+      "nota": "Separação completa em camadas independentes (base nua, Folha 1 regata+bermuda+chinelo, Folha 2 sem cabelo e visual completo).",
+      "provas": [
+        {
+          "arquivo": "experiments/masculino-pipeline/provas/07-camadas.jpg",
+          "sha256": "8f3e84f49e646d47558b5dc7ea259b484e8e0b2b95c97fe46fa7a29ed153362f"
+        }
+      ]
+    },
+    {
+      "etapa": "movimento",
+      "nota": "Rig universal enxuto (Andar, Falar, Braços, Sorrir e flexão dos 5 dedos) com retorno exato ao neutro/repouso.",
+      "provas": [
+        {
+          "arquivo": "experiments/masculino-pipeline/provas/08-movimento.jpg",
+          "sha256": "0e00be55075635adbeea50061cfaaf6e77ea45219604cbdf81269052b9a9badb"
+        }
+      ]
+    },
+    {
+      "etapa": "entrega",
+      "nota": "Entrega final 100% procedural offline (1.810.511 gotas), reproduzida byte a byte e aprovada no anti-burla.",
+      "provas": [
+        {
+          "arquivo": "experiments/masculino-pipeline/MasculinoPipeline.html",
+          "sha256": "7d5760edf7f3127538cf3e5eb18f66cb8fe7d715498c1fc20e42933d23b871cb"
+        },
+        {
+          "arquivo": "experiments/masculino-pipeline/provas/painel.jpg",
+          "sha256": "4ef7730c263f572aaa53ce45ca97e8e6ee263485dccc599a79d425468f3fc279"
+        },
+        {
+          "arquivo": "experiments/masculino-pipeline/README.md",
+          "sha256": "0da7161c2b610c7615992a553fba5fcf05a7bbb7fec7f6d5de096efa1fbacd74"
+        }
+      ]
+    }
+  ]
+}

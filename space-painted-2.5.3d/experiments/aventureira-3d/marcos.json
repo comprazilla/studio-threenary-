@@ -1,0 +1,166 @@
+{
+  "folhas": {
+    "frente": "../assets/aventureira3d_frente.png",
+    "perfil": "../assets/aventureira3d_perfil.png",
+    "largura": 1080,
+    "altura": 1920,
+    "sentido_perfil": "direita (+z = u - axisPerfil)",
+    "pose": "A-pose com braços abertos ~20°, careca, descalça, traje aventureira completo",
+    "altura_estimada_m": 1.66,
+    "vistas_ocultas": [
+      "costas (estimada pela silhueta do perfil e paleta amostrada)",
+      "topo"
+    ]
+  },
+  "eixos": {
+    "frontX": 531,
+    "profU": 536,
+    "crownY": 301,
+    "soleY": 1698
+  },
+  "rosto": {
+    "crownY": 301,
+    "chinY": 514,
+    "browY": [
+      391,
+      386,
+      381,
+      390
+    ],
+    "browDx": [
+      17,
+      31,
+      49,
+      65
+    ],
+    "eyeInner": [
+      20,
+      417
+    ],
+    "eyeOuter": [
+      59,
+      410
+    ],
+    "eyeTopY": 401,
+    "eyeBotY": 422,
+    "irisCenter": [
+      38,
+      413
+    ],
+    "noseBridgeY": 408,
+    "noseTipY": 446,
+    "noseTipZ": 108,
+    "noseBaseY": 458,
+    "mouthCenterY": 474.5,
+    "mouthCornerDx": 24,
+    "upperLipTopY": 468,
+    "lowerLipBotY": 486,
+    "earY": [
+      403,
+      454
+    ],
+    "earDx": [
+      66,
+      88
+    ],
+    "earZ": [
+      -34,
+      1
+    ]
+  },
+  "juntas": {
+    "Quadril": [
+      0,
+      940,
+      -10
+    ],
+    "Tronco": [
+      0,
+      800,
+      2
+    ],
+    "Peito": [
+      0,
+      660,
+      0
+    ],
+    "Pescoco": [
+      0,
+      545,
+      -10
+    ],
+    "Cabeca": [
+      0,
+      480,
+      -8
+    ],
+    "Ombro": [
+      128,
+      590,
+      -10
+    ],
+    "Cotovelo": [
+      194,
+      785,
+      -36
+    ],
+    "Pulso": [
+      262,
+      956,
+      -18
+    ],
+    "Coxa": [
+      78,
+      1020,
+      -6
+    ],
+    "Joelho": [
+      78,
+      1308,
+      -14
+    ],
+    "Tornozelo": [
+      86,
+      1595,
+      -38
+    ]
+  },
+  "traje": {
+    "tunicaY": [
+      550,
+      902
+    ],
+    "cintoY": [
+      796,
+      868
+    ],
+    "fivelaX": [
+      472,
+      508
+    ],
+    "fivelaY": [
+      825,
+      864
+    ],
+    "bolsaX": [
+      618,
+      700
+    ],
+    "bolsaY": [
+      876,
+      972
+    ],
+    "saiaY": [
+      890,
+      1122
+    ],
+    "shortsY": [
+      1040,
+      1148
+    ],
+    "faixaPulsoY": [
+      894,
+      968
+    ]
+  }
+}

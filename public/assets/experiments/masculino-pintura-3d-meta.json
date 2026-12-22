@@ -1,0 +1,19 @@
+{
+  "title": "Masculino \u00b7 Pintura 3D (Grease Pencil)",
+  "strokeCount": 84263,
+  "inkStrokeCount": 471,
+  "meshCount": 0,
+  "posScale": 12000.0,
+  "heightMeters": 1.76,
+  "passCounts": [
+    40002,
+    16269,
+    16342,
+    11650
+  ],
+  "binUrl": "/assets/experiments/masculino-pintura-3d.bin",
+  "inkUrl": "/assets/experiments/masculino-pintura-3d-ink.json",
+  "blendUrl": "/assets/experiments/masculino-pintura-3d.blend",
+  "frontRefUrl": "/assets/experiments/masculino-ref-front.png",
+  "sideRefUrl": "/assets/experiments/masculino-ref-side.png"
+}

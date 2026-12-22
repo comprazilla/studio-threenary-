@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:;">
+<title>Masculino Pipeline · 9 Etapas Oficiais</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;width:100%;max-width:100vw;overflow-x:hidden}
+body{background:#1a1d26;color:#f5ede3;font:14px system-ui;display:grid;grid-template-columns:1fr 336px;height:100dvh;overflow:hidden}
+main{position:relative;min-width:0;height:100%;background:#1e222c}
+canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+header,footer{position:absolute;left:0;width:100%;display:flex;justify-content:center;flex-wrap:wrap;gap:6px;padding:0 8px;z-index:4;pointer-events:none}
+header{top:12px}footer{bottom:12px}
+header>*,footer>*{pointer-events:auto}
+aside{padding:16px 16px 24px;border-left:1px solid #2e3444;background:#171a22;overflow-y:auto;min-width:0}
+small{display:block;color:#f48c6a;letter-spacing:1.6px;font-size:11px;font-family:monospace;text-transform:uppercase}
+h1{font:600 24px/1.15 Georgia,serif;margin:4px 0 8px}
+p{color:#9ca8b8;font-size:12px;line-height:1.45;margin:4px 0 12px}
+h2{font-size:11.5px;text-transform:uppercase;letter-spacing:1px;color:#aeb9c8;margin:14px 0 8px;border-top:1px solid #2a303f;padding-top:11px}
+nav{display:flex;gap:5px;flex-wrap:wrap}
+button{font:500 12px system-ui;cursor:pointer;padding:6px 10px;border-radius:8px;background:#242937;color:#eef2f7;border:1px solid #3c4459;transition:border-color .15s}
+button:hover{border-color:#f48c6a}
+button[aria-pressed="true"],button.active{background:#f45831;border-color:#f45831;color:#fff}
+label{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0;font-size:12.5px;color:#dce2ea}
+input[type=range]{accent-color:#f45831;width:54%;min-width:0}
+#status{font:11px monospace;color:#8c98a8;margin-top:12px;word-break:break-word}
+@media(max-width:780px){
+  body{grid-template-columns:1fr;grid-template-rows:52dvh 1fr}
+  aside{border-left:0;border-top:1px solid #2e3444;padding:12px}
+  h1{font-size:19px}
+  button{padding:5px 8px;font-size:11.5px}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <button data-a="0" aria-pressed="true">Frente</button>
+    <button data-a="45">¾</button>
+    <button data-a="90">Perfil</button>
+    <button data-a="180">Costas</button>
+  </header>
+  <footer>
+    <button id="modePaint" class="active">Pintado</button>
+    <button id="modeClay">Relevo</button>
+    <button id="modeDots">Gotas</button>
+    <button id="toggleOutfit" aria-pressed="true">Roupa</button>
+    <button id="toggleHair" aria-pressed="true">Cabelo</button>
+  </footer>
+</main>
+<aside>
+  <small>PIPELINE OFICIAL · 9 ETAPAS · 100% REPINTADO</small>
+  <h1>Masculino Pipeline</h1>
+  <p>Arraste para girar 360° e use a roda para aproximar. Construído do zero a partir dos marcos medidos das 2 folhas, sem recortes raster.</p>
+
+  <h2>Folha / Visual</h2>
+  <nav id="sheetNav">
+    <button data-sheet="1">01 · Corpo Base</button>
+    <button data-sheet="2" class="active">02 · Visual</button>
+  </nav>
+
+  <h2>Câmera &amp; Isolamento</h2>
+  <nav id="focusNav">
+    <button data-f="corpo" class="active">Corpo</button>
+    <button data-f="face">Rosto</button>
+    <button data-f="maos">Mão</button>
+    <button data-f="pes">Pé</button>
+    <button id="other" hidden>Trocar lado</button>
+  </nav>
+
+  <h2>Rig Universal</h2>
+  <nav id="actionNav">
+    <button data-act="repouso" class="active">Repouso</button>
+    <button data-act="andar">Andar</button>
+    <button data-act="falar">Falar</button>
+    <button data-act="bracos">Braços</button>
+  </nav>
+  <nav style="margin-top:6px">
+    <button id="demoBtn">Demonstrar rosto</button>
+    <button id="resetBtn">Neutro</button>
+  </nav>
+
+  <h2>Rosto &amp; Mãos</h2>
+  <label>Abrir boca <input id="mouthOpen" type="range" min="0" max="100" value="0"></label>
+  <label>Sorrir <input id="smile" type="range" min="-100" max="100" value="0"></label>
+  <label>Olhar ↔ <input id="lookX" type="range" min="-100" max="100" value="0"></label>
+  <label>Piscar <input id="blink" type="range" min="0" max="100" value="0"></label>
+  <label>Fechar dedos <input id="fingerCurl" type="range" min="0" max="100" value="8"></label>
+
+  <div id="status">Carregando gotas…</div>
+</aside>
+<script id="ink" type="text/plain">/*INK*/</script>
+<script id="meta" type="application/json">/*META*/</script>
+<script>/*APP*/</script>
+</body>
+</html>

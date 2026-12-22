@@ -1,0 +1,134 @@
+{
+  "sourceVideo": "/assets/aistudio/test_video_to_3d__6ee62e8d.mp4",
+  "videoResolution": [
+    720,
+    1280
+  ],
+  "captureResolution": [
+    720,
+    1280
+  ],
+  "totalFrames": 240,
+  "loopFrame": 231,
+  "viewsUsed": 40,
+  "voxelStepMm": 4,
+  "multiViewPoints": 766844,
+  "singleImagePoints": 21312,
+  "bytesPerPoint": 16,
+  "posScale": 10000,
+  "heightMeters": 1.522,
+  "boneCount": 16,
+  "joints": [
+    [
+      0,
+      0.82,
+      0
+    ],
+    [
+      0,
+      0.96,
+      0
+    ],
+    [
+      0,
+      1.15,
+      0
+    ],
+    [
+      0,
+      1.28,
+      0
+    ],
+    [
+      0.165,
+      1.164,
+      -0.032
+    ],
+    [
+      0.255,
+      1.018,
+      -0.01
+    ],
+    [
+      0.355,
+      0.889,
+      0.049
+    ],
+    [
+      -0.165,
+      1.17,
+      -0.036
+    ],
+    [
+      -0.255,
+      1.011,
+      -0.013
+    ],
+    [
+      -0.355,
+      0.915,
+      0.027
+    ],
+    [
+      0.1,
+      0.78,
+      0
+    ],
+    [
+      0.1,
+      0.44,
+      0.01
+    ],
+    [
+      0.1,
+      0.11,
+      -0.01
+    ],
+    [
+      -0.1,
+      0.78,
+      0
+    ],
+    [
+      -0.1,
+      0.44,
+      0.01
+    ],
+    [
+      -0.1,
+      0.11,
+      -0.01
+    ]
+  ],
+  "skinColor": [
+    215,
+    170,
+    139
+  ],
+  "sleeveCuffs": {
+    "left": [
+      -0.245,
+      1.0188,
+      -0.0163
+    ],
+    "right": [
+      0.245,
+      1.0235,
+      -0.0131
+    ]
+  },
+  "faceLandmarks": {
+    "eyeX": 0.0351,
+    "eyeY": 1.3822,
+    "eyeZL": 0.0827,
+    "eyeZR": 0.0827,
+    "browY": 1.4082,
+    "browZ": 0.0827,
+    "noseY": 1.3505,
+    "noseZ": 0.1114,
+    "mouthY": 1.3101,
+    "mouthZ": 0.0888
+  },
+  "multiUrl": "/assets/experiments/video-boy-pigment.bin",
+  "singleUrl": "/assets/experiments/video-boy-single-pigment.bin"
+}

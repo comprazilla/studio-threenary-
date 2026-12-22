@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:;">
+<title>Masculino Integral · Pintura Espacial 3D</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#1a1d26;color:#f5ede3;font:14px system-ui;display:grid;grid-template-columns:1fr 336px;height:100dvh;overflow:hidden}
+main{position:relative;min-width:0;height:100%;background:#1e222c}
+canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+header,footer{position:absolute;left:0;width:100%;display:flex;justify-content:center;gap:6px;z-index:4;pointer-events:none}
+header{top:14px}footer{bottom:14px}
+header>*,footer>*{pointer-events:auto}
+aside{padding:18px 18px 24px;border-left:1px solid #2e3444;background:#171a22;overflow-y:auto}
+small{display:block;color:#f48c6a;letter-spacing:1.8px;font-size:11px;font-family:monospace;text-transform:uppercase}
+h1{font:600 26px/1.15 Georgia,serif;margin:4px 0 8px}
+p{color:#9ca8b8;font-size:12px;line-height:1.45;margin:4px 0 12px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#aeb9c8;margin:14px 0 8px;border-top:1px solid #2a303f;padding-top:12px}
+nav{display:flex;gap:5px;flex-wrap:wrap}
+button{font:500 12px system-ui;cursor:pointer;padding:7px 10px;border-radius:8px;background:#242937;color:#eef2f7;border:1px solid #3c4459;transition:border-color .15s}
+button:hover{border-color:#f48c6a}
+button[aria-pressed="true"],button.active{background:#f45831;border-color:#f45831;color:#fff}
+label{display:flex;align-items:center;justify-content:space-between;margin:8px 0;font-size:12.5px;color:#dce2ea}
+input[type=range]{accent-color:#f45831;width:54%}
+#status{font:11px monospace;color:#8c98a8;margin-top:12px}
+@media(max-width:780px){
+  body{grid-template-columns:1fr;grid-template-rows:54dvh 1fr}
+  aside{border-left:0;border-top:1px solid #2e3444;padding:12px}
+  h1{font-size:20px}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <button data-a="0">Frente</button>
+    <button data-a="45">¾</button>
+    <button data-a="90">Perfil</button>
+    <button data-a="180">Costas</button>
+  </header>
+  <footer>
+    <button id="modePaint" class="active">Pintado</button>
+    <button id="modeClay">Relevo</button>
+    <button id="modeDots">Gotas</button>
+    <button id="toggleOutfit" aria-pressed="true">Roupa</button>
+    <button id="toggleHair" aria-pressed="true">Cabelo</button>
+  </footer>
+</main>
+<aside>
+  <small>DUAS FOLHAS · PCHIP + RIG</small>
+  <h1>Masculino Integral</h1>
+  <p>Arraste para girar 360° e use a roda para aproximar. Folha 1 (base) e Folha 2 (blazer) no mesmo corpo.</p>
+
+  <h2>Folha / Visual</h2>
+  <nav id="sheetNav">
+    <button data-sheet="1">01 · Corpo Base</button>
+    <button data-sheet="2" class="active">02 · Visual</button>
+  </nav>
+
+  <h2>Câmera & Isolamento</h2>
+  <nav id="focusNav">
+    <button data-f="corpo" class="active">Corpo</button>
+    <button data-f="face">Rosto</button>
+    <button data-f="maos">Mão</button>
+    <button data-f="pes">Pé</button>
+    <button id="other" hidden>Trocar lado</button>
+  </nav>
+
+  <h2>Rig Universal</h2>
+  <nav id="actionNav">
+    <button data-act="repouso" class="active">Repouso</button>
+    <button data-act="andar">Andar</button>
+    <button data-act="falar">Falar</button>
+    <button data-act="bracos">Braços</button>
+  </nav>
+  <nav style="margin-top:6px">
+    <button id="demoBtn">Demonstrar rosto</button>
+    <button id="resetBtn">Neutro</button>
+  </nav>
+
+  <h2>Rosto & Mãos</h2>
+  <label>Abrir boca <input id="mouthOpen" type="range" min="0" max="100" value="0"></label>
+  <label>Sorrir <input id="smile" type="range" min="-100" max="100" value="0"></label>
+  <label>Olhar ↔ <input id="lookX" type="range" min="-100" max="100" value="0"></label>
+  <label>Piscar <input id="blink" type="range" min="0" max="100" value="0"></label>
+  <label>Fechar dedos <input id="fingerCurl" type="range" min="0" max="100" value="8"></label>
+
+  <div id="status">Carregando gotas…</div>
+</aside>
+<script id="ink" type="text/plain">/*INK*/</script>
+<script id="meta" type="application/json">/*META*/</script>
+<script>/*APP*/</script>
+</body>
+</html>
