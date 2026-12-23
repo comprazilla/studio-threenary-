@@ -1,0 +1,8 @@
+# RBF contínuo: eliminar marcas de grade e sobreposição
+Mantém a captura do rosto e o campo RBF já existente. Diagnóstico: a interpolação linear entre as fatias do campo 3D pode realçar planos discretos; a trama senoidal das roupas causa interferência em certos ângulos; superfícies separadas nas junções e na roupa podem competir em profundidade.
+- Convolução 3D normalizada exclusivamente na faixa de pigmentos; vizinhança preenchida sem contaminar cor com o vazio. Preserva detalhes das extremidades. 1.341.014 amostras ativas.
+- B-spline cúbica 3D (16 amostras bilineares) em coordenadas de repouso em vez da interpolação linear entre fatias. Sem trama senoidal fina na roupa.
+- Antialiasing e deslocamento de profundidade da roupa; a pele sob regiões fechadas da roupa deixa de disputar profundidade. As camadas continuam separadas e os controles continuam ativos.
+- Ajuste pequeno das tampas sobrepostas de punhos e tornozelos e reaproveitamento da união do pescoço já extraída das duas superfícies originais. Pigmento do rosto preservado e mesclado ao campo do pescoço somente na região da união. As linhas de pigmentação e competição de profundidade foram reduzidas; pequenas marcas geométricas ainda podem existir no contorno das articulações. Não é retopologia final.
+## Reproduzir
+As pastas irmãs gaussian-captura-rbf-integral (field.json) e gaussian-captura-rbf-hd (Aventureira-captura-RBF-HD.html) precisam estar presentes. Executar `python deband.py && python build.py`. A junção local do pescoço está em neck-join.json. Teste offline com `node prove.cjs`. O comparativo usa os screenshots da versão anterior e do teste atual.

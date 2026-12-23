@@ -1,0 +1,9 @@
+# Correção dos contornos internos — textura volumétrica real
+As imagens do usuário mostraram anéis traçados em regiões da pele (costas, braços, pescoço). A versão anterior usava atlas 2D de fatias, amostras esparsas e mistura com pintura antiga segundo a cobertura alfa. Isso introduzia um caminho para contornos de cobertura, particularmente na junção do pescoço. No Chromium de teste não reproduzimos todos os anéis da GPU do usuário; a linha clara no pescoço foi reproduzida.
+A correção remove esse mecanismo do shader, não apenas o desfoca:
+- Reconstrói o campo RGB esparso original em uma textura WebGL2 3D real com 11.648.910 amostras válidas. Extensão separável preenche o interior sem substituir valores já capturados.
+- Todas as células são opacas (0 vazias na verificação). O shader amostra usando sampler3D e oito leituras trilineares com pesos cúbicos; não calcula máscara de cobertura, divisão por alfa, nem escolhe entre duas tintas por distância. Preserva o pigmento das unhas.
+- Utiliza a mesma textura facial HD na face e mistura na junção do pescoço. A linha branca do teste de perfil desapareceu.
+- Mantém as malhas, rig e camadas da versão corrigida anterior, sem reconstruir o rosto, roupas ou anatomia.
+## Reproduzir
+Manter gaussian-captura-rbf-hd/Aventureira-captura-RBF-HD.html e gaussian-rbf-sem-linhas/field.json, neck-join.json. Copiar neck-join.json no diretório deste projeto, executar `python fuse-hidden.py && python build.py`. O script funde gradualmente a região ocultada pelo shorts com a tonalidade da coxa observada, sem faixa brusca ao desligar a roupa. A extensão opaca acontece na abertura do HTML, antes do envio para a GPU. `verify.cjs` testa as vistas sem roupa, ¾, braços com roupa, perfil ampliado, piscar, mãos, pés, argila e wireframe. `board.py` monta a prova com as imagens de execução.

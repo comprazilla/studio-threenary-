@@ -1,0 +1,8 @@
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),{pathToFileURL}=require('url'),assert=require('assert/strict');
+(async()=>{const cli=(await import('/tmp/browser-install/node_modules/@sparticuz/chromium/build/index.js')).default;const b=await chromium.launch({executablePath:await cli.executablePath(),headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-angle=swiftshader','--disable-dev-shm-usage']});try{
+const p=await b.newPage({viewport:{width:1160,height:880},offline:true});let errors=[];p.on('pageerror',e=>{errors.push(e.message);console.log('ERROR',e.message)});p.on('console',m=>{if(m.type()==='error'){errors.push(m.text());console.log('ERROR',m.text().slice(0,800));}});await p.goto(pathToFileURL(path.resolve(__dirname,'Aventureira-roupa-git.html')).href);await p.waitForFunction(()=>typeof window.rigPose==='function',{},{timeout:120000});
+ console.log('RIG',await p.evaluate(()=>window.rigInfo()));
+ const list=[['neutral',{action:'arms',time:0,yaw:0}],['neutral34',{action:'arms',time:0,yaw:.65}],['neutral-back',{action:'arms',time:0,yaw:Math.PI}],['crouch',{action:'crouch',time:2,yaw:.65}],['crouch-front',{action:'crouch',time:2,yaw:0}],['crouch-side',{action:'crouch',time:2,yaw:1.57}],['walk1',{action:'walk',time:.1333,yaw:.65}],['walk2',{action:'walk',time:.2666,yaw:.65}],['walk4',{action:'walk',time:.5333,yaw:.65}],['arms',{action:'arms',time:2,yaw:0}]];
+ for(const [n,o] of list){let a=await p.evaluate(o=>window.rigPose(o),o);fs.writeFileSync(path.join(__dirname,n+'.png'),Buffer.from(a.image,'base64'));delete a.image;console.log(n,JSON.stringify(a));}
+ assert.deepEqual(errors,[]);console.log('PASS');
+}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)})

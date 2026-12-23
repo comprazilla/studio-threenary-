@@ -1,0 +1,20 @@
+{
+  "method": "direct anisotropic Gaussian initialization from two silhouette masks and original pixel samples; no existing 3D data used; no triangle extraction",
+  "counts": {
+    "head": 70222,
+    "ear-1": 2491,
+    "ear1": 2465,
+    "neck": 4516,
+    "torso": 63871,
+    "arm-1": 23750,
+    "arm1": 23544,
+    "leg-1": 25291,
+    "leg1": 25279
+  },
+  "total": 241429,
+  "sourceSha256": {
+    "frente": "c97017e55a65ec4f350d479e23ffc6d6b923d296f7d3acfa33294fd605d35f6b",
+    "perfil": "45867dfbcfa7927a648e1f35c30b74d82c0a8243f8d2ebcf4531b97006a4c254"
+  },
+  "limits": "Back/occlusions inferred; direct initialization only, no trained 3DGS optimizer; no hair because input is bald."
+}

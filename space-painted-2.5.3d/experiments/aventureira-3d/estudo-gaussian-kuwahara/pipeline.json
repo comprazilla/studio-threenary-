@@ -1,0 +1,743 @@
+{
+  "id": "aventureira-gaussian-kuwahara-rig",
+  "data": "2026-12-23",
+  "status": "estudo experimental independente",
+  "commit_fonte_roupa": "ad4c68bab22ad484ccd1d6d8ee5d4879d8e04173",
+  "escopo": {
+    "ui_studio_alterada": false,
+    "original_preservado": true,
+    "saida": "Aventureira-roupa-git.html"
+  },
+  "referencias": {
+    "frente": {
+      "arquivo": "historico/01-gaussian-direto/gaussian-aventureira/frente.png",
+      "sha256": "c97017e55a65ec4f350d479e23ffc6d6b923d296f7d3acfa33294fd605d35f6b"
+    },
+    "perfil": {
+      "arquivo": "historico/01-gaussian-direto/gaussian-aventureira/perfil.png",
+      "sha256": "45867dfbcfa7927a648e1f35c30b74d82c0a8243f8d2ebcf4531b97006a4c254"
+    },
+    "unidade": "referencia px, sola Y=1699 na rota do rig"
+  },
+  "historico_captura": [
+    {
+      "etapa": "gaussian-direto",
+      "fontes": "historico/01-gaussian-direto",
+      "depositos": 241429,
+      "observacao": "Inicialização anisotrópica a partir de duas vistas; não treinamento 3DGS."
+    },
+    {
+      "etapa": "camadas-e-malha",
+      "fontes": [
+        "historico/02-camadas",
+        "historico/03-malha-rig",
+        "historico/04-repintura"
+      ],
+      "observacao": "Superfície extraída, corpo/roupas separados, perdas e oclusões inferidas."
+    },
+    {
+      "etapa": "olhos-pálpebra",
+      "fontes": [
+        "historico/05-olhos",
+        "historico/06-palpebra"
+      ],
+      "observacao": "Íris e pálpebras independentes, boca e olhos animados."
+    },
+    {
+      "etapa": "RBF-volumetrico",
+      "fontes": [
+        "historico/07-rbf-hd-rosto",
+        "historico/08-rbf-corpo",
+        "historico/09-transicoes",
+        "historico/10-volume-3d"
+      ],
+      "amostras_volume": 11648910,
+      "observacao": "Textura 3D opaca; extensão separável de lacunas."
+    },
+    {
+      "etapa": "Kuwahara",
+      "fontes": [
+        "historico/11-kuwahara",
+        "historico/12-kuwahara-pele",
+        "historico/13-kuwahara-rosto"
+      ],
+      "amostras_volume": 3495240,
+      "octantes": 8,
+      "bytes_buffers_rbf": 60751416,
+      "bytes_buffers_kuwahara": 20272416,
+      "observacao": "Comparação de buffers, não de memória total nem garantia de FPS."
+    }
+  ],
+  "checkpoint_aceito": {
+    "arquivo": "inputs/Aventureira-Kuwahara-rosto-corrigido.html.gz",
+    "sha256_html_descompactado": "2d498a9bbc9ef88706ddbfb0ed3eb479d94ada905b5a246cea841b8fbb553016",
+    "justificativa": "Recuperar a identidade facial anterior à intervenção rejeitada na mandíbula."
+  },
+  "pipeline_executavel": [
+    {
+      "ordem": 1,
+      "nome": "identidade, roupa e cabelo",
+      "fontes": [
+        "stages/roupa-original/garments.js",
+        "stages/roupa-original/garments.json",
+        "stages/cabelo/hair-runtime.js",
+        "stages/identidade/anchors.json",
+        "stages/identidade/local-pigment.js",
+        "stages/identidade/prova-runtime.js"
+      ],
+      "criterio": "Preservar o queixo, olhos, boca e malha; suavizar apenas pigmento da marca."
+    },
+    {
+      "ordem": 2,
+      "nome": "pintura integral",
+      "fontes": [
+        "body-paint/skin-runtime.js",
+        "body-paint/proof-runtime.js"
+      ],
+      "criterio": "Pigmentação XYZ em repouso na pele toda; sem trocar o rosto ou geometria."
+    },
+    {
+      "ordem": 3,
+      "nome": "ombros e rig",
+      "fontes": [
+        "rig-aventureira/shoulder-runtime.js",
+        "rig-aventureira/rig-runtime.js",
+        "rig-aventureira/garment-skin.js",
+        "rig-aventureira/rig-bones.js",
+        "rig-aventureira/garment-bind.json",
+        "rig-aventureira/walk-cycle.json"
+      ],
+      "criterio": "Caminhada real retargetada, IK de pés, gesto de braços e agachamento."
+    },
+    {
+      "ordem": 4,
+      "nome": "traje do Git e adaptação",
+      "fontes": [
+        "git-roupa-study/generate-git-garments.mjs",
+        "git-roupa-study/git-lower-garments.json",
+        "git-roupa-study/git-drape-runtime.js"
+      ],
+      "criterio": "Nove elementos originais de saia/shorts, pesos regionais, forro e cobertura reversível."
+    }
+  ],
+  "movimento": {
+    "captura": "CMU 08_03, frames 6–38, 30 fps",
+    "fonte": "https://huggingface.co/datasets/gbionics/cmu-fbx",
+    "atribuicao": "CMU Graphics Lab Motion Capture Database, NSF EIA-0196217",
+    "regras": [
+      "captura importada apenas para movimento",
+      "bonecos originais preservados",
+      "IK de apoio",
+      "camadas independentes"
+    ],
+    "expressoes": [
+      "susto",
+      "sorriso",
+      "piscar esquerdo",
+      "piscar direito",
+      "bico",
+      "contracao nasal",
+      "tristeza"
+    ]
+  },
+  "reproducao": {
+    "comando": "python build-study.py --verify",
+    "saida": "build/Aventureira-roupa-git.html",
+    "verificacao": "sha256 normalizado do HTML e payload descompactado",
+    "sha256_normalizado": "d3e30c354cc8f65464f9267665ec88a507a18ecda789c0ee15c76f06ad9e45ca",
+    "sha256_arquivo_publicado": "62f16c01143cfe51db0153a65acb3561ab81081038213e9f08b95f6ffb6a06b0",
+    "sha256_modulo_descompactado": "abd45bc52c367cbb7e425dbdce257c6ae3a1b29dc6c3b7beba10c8415a54a48d",
+    "resultado": "PASS",
+    "limite": "A história inicial possui fontes, mas intermediários de todas as tentativas não foram preservados; a reconstrução certificada parte do checkpoint Kuwahara."
+  },
+  "provas": [
+    "provas/Aventureira-Gaussian-prova.jpg",
+    "provas/Aventureira-identidade-comparacao.jpg",
+    "provas/Aventureira-pele-comparacao.jpg",
+    "provas/Aventureira-rig-auditoria.jpg",
+    "provas/Aventureira-demonstracao-rig.mp4",
+    "provas/Aventureira-comparacao-movimento-roupa.mp4"
+  ],
+  "testes": {
+    "rebuild_normalizado": "PASS",
+    "navegador_offline_versao_entregue": "PASS",
+    "sete_expressoes": "PASS",
+    "play_pause_timeline": "PASS",
+    "roupa": "9 elementos Git, cobertura dos shorts desativável, movimento testado. Não é solver físico completo.",
+    "contato_apoio": "Pés plantados no agachamento e nas amostras de apoio verificadas, não garantia geral."
+  },
+  "arquivos": {
+    ".gitignore": {
+      "sha256": "48b9b7148d830b8b492709558b79ac484fdd5e01b29a46dcf5e47d019b11ba64",
+      "bytes": 315
+    },
+    "Aventureira-roupa-git.html": {
+      "sha256": "62f16c01143cfe51db0153a65acb3561ab81081038213e9f08b95f6ffb6a06b0",
+      "bytes": 20337188
+    },
+    "README.md": {
+      "sha256": "2166be8d3c05d114cf78fc14404c83320a60a5a622a8dae16b5e15f6fcc4e0e6",
+      "bytes": 4269
+    },
+    "body-paint/LEIA-ME.md": {
+      "sha256": "6dbe7c854e037be77e5b4d05e3c52875b8d94fdcba20a233b8f17dbdbed3bfbc",
+      "bytes": 1169
+    },
+    "body-paint/build.py": {
+      "sha256": "8b1809983134506a7df4fdde70db7c8a7ee086f9f248a3ead7fb959ac95d8755",
+      "bytes": 558
+    },
+    "body-paint/final-proof.cjs": {
+      "sha256": "063ce853be21678a1b5c46328cc06f26da9141b55dd5b9ea47f865fe779e185e",
+      "bytes": 2837
+    },
+    "body-paint/proof-runtime.js": {
+      "sha256": "de4b340c5db72b965fdf87f1106f775ba7c062ae432fbe23eae9ec98dd966a5c",
+      "bytes": 1030
+    },
+    "body-paint/prove.cjs": {
+      "sha256": "07a533d54f2158e69c43e285497b6512dc20ed918f3c0529e293efe1745d11dd",
+      "bytes": 1982
+    },
+    "body-paint/skin-runtime.js": {
+      "sha256": "f184606e24a320a2b33265480eda2a7e3a7c16d6f00f961bc53e6a5458b51894",
+      "bytes": 8192
+    },
+    "build-study.py": {
+      "sha256": "7c706e082fff913943afe65cf930c14392aa837c8996c5d6c6b60826a4a0e40b",
+      "bytes": 3295
+    },
+    "git-roupa-study/LEIA-ME.md": {
+      "sha256": "874e57eec44145ec3ac731f49c5577bc33dc314ec4c805f11dce516112768cc8",
+      "bytes": 2119
+    },
+    "git-roupa-study/build-git-drape.py": {
+      "sha256": "8a05b6f86f982793799653d5f6257e3e7358dcee897e634fc2a8ecca25fe275e",
+      "bytes": 802
+    },
+    "git-roupa-study/compare-proof.cjs": {
+      "sha256": "a8d423241abe67dde23ada189444aa44e87a00e555aaf1c81ccf5fa1081d0a92",
+      "bytes": 1756
+    },
+    "git-roupa-study/controls-check.cjs": {
+      "sha256": "a7ca020392e9db169eef647aa1a44535afdc2798cf421ff972ba8b566fcb9192",
+      "bytes": 1500
+    },
+    "git-roupa-study/generate-git-garments.mjs": {
+      "sha256": "45a3c800508be7ccfae3d81d639644a1ad0ebfb6745f78acb3af95ac677b09a4",
+      "bytes": 1448
+    },
+    "git-roupa-study/git-drape-runtime.js": {
+      "sha256": "fa24462586365e313ed3af5d14927e41bd08d0fcfe0daffbe10713e3c91068e8",
+      "bytes": 4468
+    },
+    "git-roupa-study/git-lower-garments.json": {
+      "sha256": "e4402d732d6dfb00a3c94e31b2137af93531eaca269879532c90a3429977cfc7",
+      "bytes": 396572
+    },
+    "git-roupa-study/video.cjs": {
+      "sha256": "dd4f5a0807838faaceba507c5567e6912cf62fb72301e1696ee94eac8a26454d",
+      "bytes": 1757
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/README.md": {
+      "sha256": "02ddeb3db0438a61e77fbbe4263f4d358f3a1dc30c3af26e357bcccc3598c11c",
+      "bytes": 2606
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/frente-mask.png": {
+      "sha256": "87f59a50b23c52eac65d7d543ed768c3001c758e26d104ee3087ce3714fc4b6d",
+      "bytes": 9959
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/frente.png": {
+      "sha256": "c97017e55a65ec4f350d479e23ffc6d6b923d296f7d3acfa33294fd605d35f6b",
+      "bytes": 1701437
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/gerar_splats.py": {
+      "sha256": "cdba984f01de39c11ae824aa16a5d7d001fa0465651f410ef6174942465b34b8",
+      "bytes": 9502
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/masks.py": {
+      "sha256": "aba7f8760a5eba471f7549c6ff3a3f24dd701859fbc8d61d2b9eb823f329810c",
+      "bytes": 1415
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/meta.json": {
+      "sha256": "9ca793fed52f5e6768f7dffb8bb2b7fc14a5b5f16e8bd499a18fcf927fefce6b",
+      "bytes": 687
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/montar-html.py": {
+      "sha256": "6c07a2147202d6bccff84ba71619363b118be6f0698ba4ba65fb2388c9b5f966",
+      "bytes": 269
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/pack.py": {
+      "sha256": "9709c30748a607c79390319c201297ab4cf620abf6751d0f3f3be04b052c09c5",
+      "bytes": 1520
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/package-lock.json": {
+      "sha256": "9e2db4d02bbcbbe2417c6ebc621e44f08c86d1249f40df29e25a0f0c3159b944",
+      "bytes": 15542
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/package.json": {
+      "sha256": "b7c004ab29d30537de4fc41f51a339be36d6a7b86b0a935f7e9f92c302cbd7ab",
+      "bytes": 405
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/perfil-mask.png": {
+      "sha256": "0148b1b7edb36e7fdcc3ea042daee48710c223ee53db5b2311798af5d412f264",
+      "bytes": 7557
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/perfil.png": {
+      "sha256": "45867dfbcfa7927a648e1f35c30b74d82c0a8243f8d2ebcf4531b97006a4c254",
+      "bytes": 1071980
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/provar-final.cjs": {
+      "sha256": "572044a3e1784acae8627cd2102cbcad149fa592ed52267a79b354a7d97f0567",
+      "bytes": 1470
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/template.html": {
+      "sha256": "46450d31f61be5b52fc3d5c8078823ef5d755fefdddaf5412f3a370ed501c583",
+      "bytes": 1409
+    },
+    "historico/01-gaussian-direto/gaussian-aventureira/viewer.mjs": {
+      "sha256": "1a019a580dfd8a605b4592498daadd160d0f6c6f948619f21c37104a9058859a",
+      "bytes": 3954
+    },
+    "historico/02-camadas/gaussian-aventureira/package-lock.json": {
+      "sha256": "9e2db4d02bbcbbe2417c6ebc621e44f08c86d1249f40df29e25a0f0c3159b944",
+      "bytes": 15542
+    },
+    "historico/02-camadas/gaussian-aventureira/package.json": {
+      "sha256": "b7c004ab29d30537de4fc41f51a339be36d6a7b86b0a935f7e9f92c302cbd7ab",
+      "bytes": 405
+    },
+    "historico/02-camadas/gaussian-camadas/README.md": {
+      "sha256": "f02bd650f0d31d2b8349ec8cba0e33d6657e93a9006bcb9329d19a42c7968f3b",
+      "bytes": 2461
+    },
+    "historico/02-camadas/gaussian-camadas/camadas.py": {
+      "sha256": "6ccd6b270293414e3fdc203814a829606c32614dc291b5b6d5e06f4386562a6f",
+      "bytes": 7385
+    },
+    "historico/02-camadas/gaussian-camadas/meta.json": {
+      "sha256": "543ebb550ccc674a6d9ea2c62895526e2e34b78b95557642351987d7dfeba124",
+      "bytes": 639
+    },
+    "historico/02-camadas/gaussian-camadas/montar-html.py": {
+      "sha256": "5049d20d6cc96c877c916a0f729e0caf803527a6a0e2ab1a86323be72caa55a4",
+      "bytes": 329
+    },
+    "historico/02-camadas/gaussian-camadas/provar-final.cjs": {
+      "sha256": "41c8c31144c4b23155a550bdaee1f96ceebbb8ba8d739f8f6ce8e266f51fcf11",
+      "bytes": 1566
+    },
+    "historico/02-camadas/gaussian-camadas/template.html": {
+      "sha256": "57223030dd321de23ea960eb230a8b0716b4524398e0bf021b294a78fbfc9ae8",
+      "bytes": 1937
+    },
+    "historico/02-camadas/gaussian-camadas/viewer.mjs": {
+      "sha256": "90a51a36c430f6f511d52fa0ea10b07cd0021ee38b8d91f78a0c6108cf0952c4",
+      "bytes": 11114
+    },
+    "historico/03-malha-rig/README.md": {
+      "sha256": "388b35bf9a26e5a565bb902599ccf2c4cbe75b928a1b7ec29c2daa12e4f6d398",
+      "bytes": 2244
+    },
+    "historico/03-malha-rig/anim.js": {
+      "sha256": "33539e2bc61e3461144b635bd191cc29dd419260e046fdabda4a20b9782a426a",
+      "bytes": 8444
+    },
+    "historico/03-malha-rig/bind.py": {
+      "sha256": "49f9bbe5032d2321f71f7531c1afa8cb75fbab7ba28e486e238419fb6956f907",
+      "bytes": 4625
+    },
+    "historico/03-malha-rig/bound.json": {
+      "sha256": "3c955532c7f89e56553a2b2c79b76a5bed4220f8723797440eddf62f2c7872d1",
+      "bytes": 1500983
+    },
+    "historico/03-malha-rig/patch.py": {
+      "sha256": "32987df0b6114cf858c0a2be410ac19203e26dc190fed9d9c81359aeceaabdfd",
+      "bytes": 1369
+    },
+    "historico/03-malha-rig/prove.cjs": {
+      "sha256": "0330c63275a39c431e31cb18f35d84a8ed2c3e76eb3ebd4c6305ee131ee5189b",
+      "bytes": 2504
+    },
+    "historico/04-repintura/README.md": {
+      "sha256": "00c48d0e709b4803f8dece108007ac4bc317340aeb15b384c88c962198387610",
+      "bytes": 2777
+    },
+    "historico/04-repintura/board.py": {
+      "sha256": "d338c2644fc30868e12363ed6cb293c217dfcd1ec788e997654fbd0f894cbb9c",
+      "bytes": 1368
+    },
+    "historico/04-repintura/body.json": {
+      "sha256": "e91aa5c7739adaf7a7e0d8d54404d5b7a436ea4fa0817a9e0d67a00a9926b5a5",
+      "bytes": 2333440
+    },
+    "historico/04-repintura/body.py": {
+      "sha256": "be7fbc76b63d8f3b2a5dad5e4d542c8ab69a5fc13b70e2273f7c60b5831402d5",
+      "bytes": 10562
+    },
+    "historico/04-repintura/build.py": {
+      "sha256": "d9f4584646fa0a6bc2833cfc1c348eaf318e349824847f5f2456c68edb823730",
+      "bytes": 774
+    },
+    "historico/04-repintura/face-paint.json": {
+      "sha256": "cd03a17b1009b6700be74ba924b0b0870383e7998bae7ac2fc815fec921c1100",
+      "bytes": 804711
+    },
+    "historico/04-repintura/face.py": {
+      "sha256": "6b7b2c49c95e4871e70aea3f2a08ebed6673773621b5a9ecb48d2e4ca03154c9",
+      "bytes": 6704
+    },
+    "historico/04-repintura/paint-all.js": {
+      "sha256": "7d66c651a303b11e797830c2d9749adb8d33f98b16e07e6e9224f90bf51b53f8",
+      "bytes": 11515
+    },
+    "historico/04-repintura/prove.cjs": {
+      "sha256": "cd0e6cb2c4e25d236e099f50f17354439e78ed7784718243b4750dad8b7f31ce",
+      "bytes": 2337
+    },
+    "historico/05-olhos/README.md": {
+      "sha256": "67729fb56ad34645c8cb1a418ed1b962bd65de162b954ae94151771b0eab2e5c",
+      "bytes": 1640
+    },
+    "historico/05-olhos/build.py": {
+      "sha256": "49638dc161185448afad53c80a7da5888449e7840ca4968a2fe482ba3835e498",
+      "bytes": 811
+    },
+    "historico/05-olhos/face-corrected.json": {
+      "sha256": "0ee6dbd3a4a6d97dd9ff611f4394df168cf58ac76164a236a4c17d374ef2d704",
+      "bytes": 979271
+    },
+    "historico/05-olhos/measure.py": {
+      "sha256": "0921a3b35fcff39f9e612097989f5c081987a9d9d3393d34f0e3d66f77bc88c7",
+      "bytes": 3655
+    },
+    "historico/05-olhos/paint-corrected.js": {
+      "sha256": "aa13d9c03f3654410cd60a4e4d0109c5d36897e35fc3a1b550bc1ac29a59ac10",
+      "bytes": 13030
+    },
+    "historico/05-olhos/prove.cjs": {
+      "sha256": "08de2a067872c23a4139bf1b49219104e0229ad5261dada8e40970620b155651",
+      "bytes": 2169
+    },
+    "historico/06-palpebra/README.md": {
+      "sha256": "16037d935cc0525db06d8775af063a62061f291753b35bdfa3ce84dadc6e5b0f",
+      "bytes": 2029
+    },
+    "historico/06-palpebra/build.py": {
+      "sha256": "dd96896370eb1c0e05f99fb1f38a2130825c7d32b43c56e5b97d6c184f48a491",
+      "bytes": 1279
+    },
+    "historico/06-palpebra/paint-lids.js": {
+      "sha256": "ad95dc629577b5993b137137cb6d96e2e27a6a781326975bc8349bc3495d2536",
+      "bytes": 17058
+    },
+    "historico/06-palpebra/prove.cjs": {
+      "sha256": "9e61265ce44fd8af244d504ba7373a74fe9e8e8538c17ef0b0c504f7f4721b4e",
+      "bytes": 3174
+    },
+    "historico/07-rbf-hd-rosto/README.md": {
+      "sha256": "99161b88580a98ff8526eecd2b8d3e6da4b6dc8e16ae351b82ca19274c5ef628",
+      "bytes": 1283
+    },
+    "historico/07-rbf-hd-rosto/board.py": {
+      "sha256": "54fecb53ac584d32891bb96e6169794dce49e260dc1de97eab5c4cf1bbf539c2",
+      "bytes": 1012
+    },
+    "historico/07-rbf-hd-rosto/build.py": {
+      "sha256": "29c93ca60c8a8b4ef68c77e40ecb6f6a365e2c02bd06a4347a65d6ff1ef3e45f",
+      "bytes": 2615
+    },
+    "historico/07-rbf-hd-rosto/prove.cjs": {
+      "sha256": "73d2e216f3bff0e5bd2327f5ae8418c8f6f6ae9a518107a7c69be4718c4737c9",
+      "bytes": 1632
+    },
+    "historico/07-rbf-hd-rosto/refine.py": {
+      "sha256": "cee03fe8a88e72cb44dedb45cf9daf2a8cef34ae837c12d5fbe11e6ebf38799b",
+      "bytes": 4247
+    },
+    "historico/08-rbf-corpo/README.md": {
+      "sha256": "6a73a3291c3b77e07ec0af58862ec3a5d524a50d7656a6f11c1dfa9e2a626bd9",
+      "bytes": 1360
+    },
+    "historico/08-rbf-corpo/board.py": {
+      "sha256": "9534671ba6013db8d0d0bd37b819935f690ccc5252e5fb127ca2176de3952817",
+      "bytes": 900
+    },
+    "historico/08-rbf-corpo/build.py": {
+      "sha256": "d7bceec54282a236c207991d1c98fec58d0d4cc28b8064ebc84ad0841289aa38",
+      "bytes": 1139
+    },
+    "historico/08-rbf-corpo/field.py": {
+      "sha256": "03016976b9f5bd36bbe33592721a2e879ce7295cd70296c520a2c8edd5f2676c",
+      "bytes": 8690
+    },
+    "historico/08-rbf-corpo/prove.cjs": {
+      "sha256": "3db470c52aeea8ef46551b29ab4ce26ed97d299805417953a7146b798da60ac6",
+      "bytes": 1760
+    },
+    "historico/08-rbf-corpo/runtime.js": {
+      "sha256": "f368fbe67485d6479437c6237f871efcb5b772bedb6a7993d8ad20e3d3a9684d",
+      "bytes": 3745
+    },
+    "historico/09-transicoes/README.md": {
+      "sha256": "3e975cba770514513294563ec5f77175d0b9f679dd9d6d25ecd09bbbc6e9d583",
+      "bytes": 1685
+    },
+    "historico/09-transicoes/board.py": {
+      "sha256": "3cb41f5aff24fde011ca38fff93e8fabce4e923b09b99516cd7ca78b39925290",
+      "bytes": 912
+    },
+    "historico/09-transicoes/build.py": {
+      "sha256": "29d0bfa82d241dee646a13f7064eab0ef39ffb081bbc68e476b21ff1dec1b4ce",
+      "bytes": 1415
+    },
+    "historico/09-transicoes/deband.py": {
+      "sha256": "b03deca6a5fad32003d6e0b764109b2c16f1543f3f735b3f62d913d16420b76b",
+      "bytes": 2264
+    },
+    "historico/09-transicoes/neck-join.json": {
+      "sha256": "ca92c9bb75afb17e12ab12bc427a0f29af74f20cda0559680e66353daf121ae4",
+      "bytes": 362983
+    },
+    "historico/09-transicoes/prove.cjs": {
+      "sha256": "028bb346a681bfdb3c5f8ec1672ead64a85b7c5341fb353fff5b8349322eb629",
+      "bytes": 1878
+    },
+    "historico/09-transicoes/runtime.js": {
+      "sha256": "0098b7c598c6bceb64b87f185c2317cedd19a8b3411434b582ad8e6ad8a498d0",
+      "bytes": 11292
+    },
+    "historico/10-volume-3d/README.md": {
+      "sha256": "2ec5de6f086632d7d830df8f8c4bd0eca7be53b2fcafc1d75af9f0988ec68cdc",
+      "bytes": 1885
+    },
+    "historico/10-volume-3d/board.py": {
+      "sha256": "cca6503cdac8e00d7775f7b0de5fd117ea06668d336eb6e8e37f6202dc033435",
+      "bytes": 1110
+    },
+    "historico/10-volume-3d/build.py": {
+      "sha256": "e32493a1059a1b85d45552e5aac873ccaee6032585a6e7dca53634f3f011854a",
+      "bytes": 1405
+    },
+    "historico/10-volume-3d/diagnose.cjs": {
+      "sha256": "e144449208f430c37c48283ab976875171e5f2b4590544192594c076ab76a782",
+      "bytes": 1744
+    },
+    "historico/10-volume-3d/fuse-hidden.py": {
+      "sha256": "44bf38053982cafead5508be11ef3833c94b2592274513da6ccc2fd590b17c37",
+      "bytes": 2108
+    },
+    "historico/10-volume-3d/runtime.js": {
+      "sha256": "55060dcc61b2e7e8c386cdc1c0508cb1d5763335406a212c800700cbe035d5ae",
+      "bytes": 12806
+    },
+    "historico/10-volume-3d/verify.cjs": {
+      "sha256": "dba70dab2cb7bea6f8bdc10ddce059af31d836b966d3f9187b6a07b78c2434c6",
+      "bytes": 2103
+    },
+    "historico/11-kuwahara/README.md": {
+      "sha256": "5cb484d5a9e6604d9e19fc905d21424432fc560a59ca291827bd9d669ff3bcd9",
+      "bytes": 2123
+    },
+    "historico/11-kuwahara/benchmark.json": {
+      "sha256": "16935123168493fdda9a911a3a52f134e54dc2d25bd24fb4630b91a44abd1d49",
+      "bytes": 888
+    },
+    "historico/11-kuwahara/board.py": {
+      "sha256": "86fdd4dac8678e756f9a4dd60c38659003674b89d86efdd9c620dc599bbfc2ab",
+      "bytes": 950
+    },
+    "historico/11-kuwahara/build.py": {
+      "sha256": "a6ed3612004e0379ff9babfecad5d050e11659bad3465edc8510a77967ae0eb6",
+      "bytes": 2659
+    },
+    "historico/11-kuwahara/kuwahara.py": {
+      "sha256": "c92a50a4120c9a3dea17b8bcaf32c8ba183a2822cb3ce4e95cf1320a93c9f258",
+      "bytes": 5235
+    },
+    "historico/11-kuwahara/prove.cjs": {
+      "sha256": "5639d1aff3d39413600b71059593d03357570c94a25383cf2b64349e625213cf",
+      "bytes": 2523
+    },
+    "historico/12-kuwahara-pele/README.md": {
+      "sha256": "c0782e78d8b4429df40ff0a832d9bc9bc197b272308ec6e1cab17127cca5fc66",
+      "bytes": 1366
+    },
+    "historico/12-kuwahara-pele/board.py": {
+      "sha256": "4132d20d3c9cd23c5e0eafaf989549e78d0a5f11b08d0019b9516a83605163d6",
+      "bytes": 1093
+    },
+    "historico/12-kuwahara-pele/build.py": {
+      "sha256": "362768ea7d1fd78be42d208c6853f4e8d686d20bdcdda6cee842a32f10e8cce7",
+      "bytes": 1440
+    },
+    "historico/12-kuwahara-pele/prove.cjs": {
+      "sha256": "6a29d77761cc19268cfc449a945f415b3e09e9d15610812729cc694cb1be14b0",
+      "bytes": 2169
+    },
+    "historico/12-kuwahara-pele/recolor.py": {
+      "sha256": "6c1e4caa43edc4f7becc0ea2365c1f215317cfc66d8b18fc7c9075bc3b65ea17",
+      "bytes": 5781
+    },
+    "historico/13-kuwahara-rosto/README.md": {
+      "sha256": "b5ef486896246b46777c8453477eeb77d922a31ea8eaa6e3c32b4457384d9f6d",
+      "bytes": 1326
+    },
+    "historico/13-kuwahara-rosto/board.py": {
+      "sha256": "1b7851f1d9b73663b73c9ea1c72ef84e9af937767b7e2649d649b2e1cdc3e2f9",
+      "bytes": 969
+    },
+    "historico/13-kuwahara-rosto/build.py": {
+      "sha256": "8c75d64056cf0f7bce5806c21bf4477660721caf529c48f7e675268a331018da",
+      "bytes": 615
+    },
+    "historico/13-kuwahara-rosto/prove.cjs": {
+      "sha256": "22f9733c209da10a48eefbbae5294a0d1bc3969978f413204a46d8dfbb65c478",
+      "bytes": 1846
+    },
+    "historico/13-kuwahara-rosto/recolor-face.py": {
+      "sha256": "32837b513ba47767604009d29bdf519733b9311ce2594b829024bc9a4c2284d3",
+      "bytes": 7318
+    },
+    "inputs/Aventureira-Kuwahara-rosto-corrigido.html.gz": {
+      "sha256": "eb7284ef2eebf83d7a881022e84e634500d89498d6137eacb5638d365ee92d9a",
+      "bytes": 14071622
+    },
+    "provas/Aventureira-Gaussian-prova.jpg": {
+      "sha256": "c1d344f15710a8e2cf5f17c7366cb56c6c89badbc2f88864087252327b7e366a",
+      "bytes": 168418
+    },
+    "provas/Aventureira-comparacao-movimento-roupa.mp4": {
+      "sha256": "40a4477c5931cf8f6ee540cf7438c0353c3d60d3bf2f9e8087d654d903c06f9a",
+      "bytes": 492305
+    },
+    "provas/Aventureira-demonstracao-rig.mp4": {
+      "sha256": "9738d86ccab323daf05ac4aca2b2c9637fdaca74c5742fd0263950d9d42614a4",
+      "bytes": 295132
+    },
+    "provas/Aventureira-identidade-comparacao.jpg": {
+      "sha256": "8b42acc4b65b2dbac8a440faa4d82e83512c00e118ed75653f972ec099172c0b",
+      "bytes": 221500
+    },
+    "provas/Aventureira-pele-comparacao.jpg": {
+      "sha256": "5e0ca8a65f138a9c4acb14e9dba63b8fc4ea8ee079a793052478840e2ccc98d2",
+      "bytes": 267171
+    },
+    "provas/Aventureira-rig-auditoria.jpg": {
+      "sha256": "e8e412316a0e4174ca8bbf1581544eccb93e3cccbb8a248914d92a36db75bff7",
+      "bytes": 216824
+    },
+    "rig-aventureira/LEIA-ME.md": {
+      "sha256": "b6f9bf5ba176d480094c4d6284b3280cdffb4286806108087c2cf870a8125a6a",
+      "bytes": 2399
+    },
+    "rig-aventureira/bones-check.cjs": {
+      "sha256": "72ba882c904f7ed823858c5215cebacddd0db533e8cb64e11c0bd4cd3f9cab1b",
+      "bytes": 1052
+    },
+    "rig-aventureira/build-rig.py": {
+      "sha256": "b716644b4558dabf818caaa6d7ff6b67cbedab76a9954b82b87d2abb87223bd2",
+      "bytes": 930
+    },
+    "rig-aventureira/extract-motion.py": {
+      "sha256": "321a32416e6ae5247c01731201155e38ddb4b210aa952b35ed7f393bd5b0be17",
+      "bytes": 917
+    },
+    "rig-aventureira/garment-bind.json": {
+      "sha256": "3aa86074e041778806405955423a221966dac2a945305c833172b09487949c4e",
+      "bytes": 152948
+    },
+    "rig-aventureira/garment-bind.py": {
+      "sha256": "7be1817d84f917a4aec04d621b9e6f9657e1843f4c311a3257b678ea727f87e5",
+      "bytes": 1118
+    },
+    "rig-aventureira/garment-skin.js": {
+      "sha256": "2f3ef037a540658a22291de850305294f59937a315e9422493e84f11a18468ac",
+      "bytes": 4333
+    },
+    "rig-aventureira/prepare-cycle.py": {
+      "sha256": "b33c5f650d05e5876dd179e0fd4ba9afdb4bddea38d81d5b63e2b1d5e8744173",
+      "bytes": 2031
+    },
+    "rig-aventureira/rig-bones.js": {
+      "sha256": "f8723ac18096ce161eccc16d177056e6f43673524bae98d07a2cbfd3ed2a43aa",
+      "bytes": 2120
+    },
+    "rig-aventureira/rig-proof.cjs": {
+      "sha256": "8328566564fa04a5acf8d5c52e1ea023d8cd8e889cc89b0eac7adfde45dbcd22",
+      "bytes": 1871
+    },
+    "rig-aventureira/rig-runtime.js": {
+      "sha256": "5af0dce2468c6e56b2fe206b6261c4b62f0dab89c8af650ae998200782cdd353",
+      "bytes": 16054
+    },
+    "rig-aventureira/shoulder-runtime.js": {
+      "sha256": "ff2b453e580f53960963631bc695b0580e45d239f5211e593663449759a7a108",
+      "bytes": 2704
+    },
+    "rig-aventureira/ui-check.cjs": {
+      "sha256": "45b9d71f6a6ff5b63030b2e22adad2e76e4d8b4010d4ff1fc4c834a657be337b",
+      "bytes": 1684
+    },
+    "rig-aventureira/walk-cycle.json": {
+      "sha256": "6bbd5733d53d19aeebf5cd6d6382076e07e035c5805ea8f17b2b8238221bb105",
+      "bytes": 8037
+    },
+    "rig-aventureira/walk-raw.json": {
+      "sha256": "0972fa81bee86dffe5803db433b724298b83cec9305ace1d0e6577acfda17bdf",
+      "bytes": 226199
+    },
+    "rig-aventureira/walk.fbx": {
+      "sha256": "956689a3adab584a1473a9f535be2d0579a3a5bebc2893db3185ce2c60982a62",
+      "bytes": 127356
+    },
+    "stages/cabelo/README.md": {
+      "sha256": "c64da8d6024ac8b13085d701a79dd3964f9ab7b9740690f43597fe01a0af8f00",
+      "bytes": 1353
+    },
+    "stages/cabelo/hair-runtime.js": {
+      "sha256": "1ceaffccd189d8cba37d966b6ce2303ef449becbb3d22d09c779ff65807cdb67",
+      "bytes": 9821
+    },
+    "stages/identidade/LEIA-ME.md": {
+      "sha256": "3adf2bae5c91f18625d7fc8076c92c8e82b8f8004dbadc668719b31a91b7e8d9",
+      "bytes": 1021
+    },
+    "stages/identidade/anchors.json": {
+      "sha256": "78b7740d817e7585de6c08227c308d509643e54faa608016bd3aa227f1ea2898",
+      "bytes": 89337
+    },
+    "stages/identidade/anchors.py": {
+      "sha256": "ec66fc9e1df49b77db2da0d7837161733a6d4056d58816f80c4c68dcc868ab53",
+      "bytes": 1739
+    },
+    "stages/identidade/final-proof.cjs": {
+      "sha256": "331902388cf2cdda21c70eccc06ce7c9dbf87ec394c0e748dac0977391d29029",
+      "bytes": 2108
+    },
+    "stages/identidade/local-pigment.js": {
+      "sha256": "5f4175dfb8322bd3c72f412e67450339bc8d587b53c9dd09dadbdeb4c348dc11",
+      "bytes": 2973
+    },
+    "stages/identidade/prova-runtime.js": {
+      "sha256": "f60efb4cf6c775300799925f88c47fcd235c85080114e2f8111ef312eddbdae4",
+      "bytes": 355
+    },
+    "stages/roupa-original/README.md": {
+      "sha256": "0ac7efe9e7804712924a2c274008bcdfc867a0676d1948064bce90abafffc77b",
+      "bytes": 1456
+    },
+    "stages/roupa-original/garments.js": {
+      "sha256": "2cd837cfe14a35e9ed4cc2e54e7b766290452c4eb93d4114a858582062b75c50",
+      "bytes": 4474
+    },
+    "stages/roupa-original/garments.json": {
+      "sha256": "c6c097a804e2f46d52969036f701a0ec1b9dcdc97738cef6ff23b3b89e42aaea",
+      "bytes": 1030966
+    },
+    "stages/roupa-original/generate.py": {
+      "sha256": "b07270cac5915f37df5845a2c63c54f20485f3071ff1ab37388df581737d2422",
+      "bytes": 9628
+    }
+  }
+}

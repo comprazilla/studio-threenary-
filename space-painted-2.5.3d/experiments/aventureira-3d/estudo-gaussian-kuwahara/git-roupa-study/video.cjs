@@ -1,0 +1,8 @@
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),{pathToFileURL}=require('url'),assert=require('assert/strict');
+(async()=>{const cli=(await import('/tmp/browser-install/node_modules/@sparticuz/chromium/build/index.js')).default;const b=await chromium.launch({executablePath:await cli.executablePath(),headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-angle=swiftshader','--disable-dev-shm-usage']});try{
+const p=await b.newPage({viewport:{width:900,height:850},offline:true});let errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(m.type()==='error')errors.push(m.text());});await p.goto(pathToFileURL(path.resolve(__dirname,'Aventureira-roupa-git.html')).href);await p.waitForFunction(()=>typeof window.drawRigBones==='function',{},{timeout:120000});
+const clips=[{action:'walk',duration:32/30*2,yaw:.80,travel:true},{action:'arms',duration:4,yaw:.45,travel:false},{action:'crouch',duration:4,yaw:1.05,travel:false}];
+let k=0;for(const clip of clips){let frames=Math.round(clip.duration*12);for(let i=0;i<frames;i++){let a=await p.evaluate(o=>window.rigPose(o),{action:clip.action,yaw:clip.yaw,travel:clip.travel,time:i/12});fs.writeFileSync(path.join(__dirname,'video-frames',String(k++).padStart(4,'0')+'.png'),Buffer.from(a.image,'base64'));}console.log(clip.action,k);}
+let a=await p.evaluate(async()=>{let c=document.getElementById('rigBones');c.checked=true;c.dispatchEvent(new Event('change'));return window.rigPose({action:'crouch',time:2,yaw:.65,style:'clay'})});fs.writeFileSync(path.join(__dirname,'bones.png'),Buffer.from(a.image,'base64'));
+assert.deepEqual(errors,[]);console.log('PASS',k);
+}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)})

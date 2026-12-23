@@ -1,0 +1,12 @@
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),{pathToFileURL}=require('url'),assert=require('assert/strict');
+(async()=>{const cli=(await import('/tmp/browser-install/node_modules/@sparticuz/chromium/build/index.js')).default;const b=await chromium.launch({executablePath:await cli.executablePath(),headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-angle=swiftshader','--disable-dev-shm-usage']});try{
+ const results={};for(const [mode,file] of [['rbf','RBF-benchmark.html'],['oil','Aventureira-Kuwahara-leve.html']]){
+  const p=await b.newPage({viewport:{width:1400,height:900},offline:true});let errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+  const begun=Date.now();await p.goto(pathToFileURL(path.resolve(__dirname,file)).href);await p.waitForFunction(()=>typeof window.measurePaint==='function',{},{timeout:120000});const load=Date.now()-begun;console.log(mode,'ready',load);
+  for(const [nm,covered,o] of [['face',true,{v:'face',zoom:1.8}],['face34',true,{v:'face',yaw:.62,zoom:1.35}],['neck',true,{v:'face',yaw:1.48,zoom:1.5}],['arms',true,{v:'body',zoom:2.0}],['body',true,{v:'body'}],['back',false,{v:'body',yaw:Math.PI,zoom:1.13}],['hands',true,{v:'hand',zoom:1.3,yaw:.3}],['feet',true,{v:'feet',zoom:1.3,yaw:.4}],['blink',true,{v:'face',manual:{left:1,open:.65}}],['clay',true,{v:'body',style:'clay'}]]){
+   const a=await p.evaluate(async([covered,o])=>{for(const id of ['shirtCheck','shortCheck']){const el=document.getElementById(id);el.checked=covered;el.dispatchEvent(new Event('change'));}return await window.bodyHDProof({hd:true,style:'paint',...o})},[covered,o]);assert.equal(a.blankVolume,0);assert.ok(a.eyeGeometry.every(e=>e.maxVertexDelta===0));if(nm==='blink')assert.ok(a.oralVisible);fs.writeFileSync(path.join(__dirname,mode+'-'+nm+'.png'),Buffer.from(a.image,'base64'));console.log(mode,nm,a.fieldSamples);
+  }
+  const timing=await p.evaluate(async()=>{for(const id of ['shirtCheck','shortCheck']){const el=document.getElementById(id);el.checked=true;el.dispatchEvent(new Event('change'));}return await window.measurePaint({v:'body',zoom:1.6,yaw:.5})});results[mode]={loadMs:load,...timing};console.log(mode,JSON.stringify(results[mode]));assert.deepEqual(errors,[]);await p.close();
+ }
+ fs.writeFileSync(path.join(__dirname,'benchmark.json'),JSON.stringify(results,null,2));console.log('PASS')
+}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)})

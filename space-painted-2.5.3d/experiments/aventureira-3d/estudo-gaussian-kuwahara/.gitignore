@@ -1,0 +1,12 @@
+/build/
+/body-paint/before.html
+/body-paint/after.html
+/body-paint/*.png
+/rig-aventureira/base.html
+/rig-aventureira/Aventureira-rig-movimentos.html
+/rig-aventureira/*.png
+/rig-aventureira/video-frames/
+/git-roupa-study/Aventureira-roupa-git.html
+/git-roupa-study/*.png
+/git-roupa-study/video-frames/
+/__pycache__/
