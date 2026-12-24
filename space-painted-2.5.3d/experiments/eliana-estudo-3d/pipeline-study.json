@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "name": "Eliana",
+  "version": "princesa v1 / integração v7",
+  "status": "estudo autônomo, não integrado; não aprovado em todos os gates",
+  "method": "Base otimizada, roupa e cabelo procedurais",
+  "artifacts": [
+    {
+      "path": "Eliana-casual-e-princesa.html",
+      "bytes": 2270640,
+      "sha256": "d23a504b034fac218d833c39f9d78acabc3ec7394d3d42c0dedf5960f4a69e98"
+    },
+    {
+      "path": "checkpoints/Spatial-Paint-Agachamento-elastico-v4.zip",
+      "bytes": 27664297,
+      "sha256": "12a7773fd5fd29b90c490b2633e44083170adb0c640d65032b90540fda4032d5",
+      "storage": "ordered_parts",
+      "parts": [
+        {
+          "path": "checkpoints/Spatial-Paint-Agachamento-elastico-v4.zip.part-000",
+          "bytes": 6000000,
+          "sha256": "cbbc2f8fde720eeef0b4d93dfcf5dc650df4da699e6aab0de7fcbc375baceda5"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Agachamento-elastico-v4.zip.part-001",
+          "bytes": 6000000,
+          "sha256": "0858c30176db2812bd749a7c11a289537b5cca7fc550055c75e1de7b07860853"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Agachamento-elastico-v4.zip.part-002",
+          "bytes": 6000000,
+          "sha256": "c2034113b5eecba9d1201ddf6edfd244091e262f2cfb41b7d80a2fe952a5f808"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Agachamento-elastico-v4.zip.part-003",
+          "bytes": 6000000,
+          "sha256": "240617b357987e54e16a8c6de4e9000767e777cb260ba4a5b3a4236e36a25424"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Agachamento-elastico-v4.zip.part-004",
+          "bytes": 3664297,
+          "sha256": "cdf5dcee33420ec136f316fd9eca82cd4b793b2eeb3ab0bb2856c4e596119348"
+        }
+      ]
+    },
+    {
+      "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip",
+      "bytes": 56199448,
+      "sha256": "4ef33ad8596d1aa29f2f86f0bcdc63dfb8d9ae765fcdc9e553df992667f60355",
+      "storage": "ordered_parts",
+      "parts": [
+        {
+          "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip.part-000",
+          "bytes": 6000000,
+          "sha256": "89e622cf7bcb4a57a3e4140e6038da2d0c8468689c067a68af268f051a1dccf7"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip.part-001",
+          "bytes": 6000000,
+          "sha256": "ce6066ca0ca75adf0916fb8cb4abd6f37844079c239e76732c249e5736cefae2"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip.part-002",
+          "bytes": 6000000,
+          "sha256": "d37f1be6254213512dd3898405c7d8b609b5092a5481d308db6b95174ed8d63d"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip.part-003",
+          "bytes": 6000000,
+          "sha256": "01bbbf345ddc553f8f9326f25cc1318e26edd04c0d2e55987fa416cee0dd95a2"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip.part-004",
+          "bytes": 6000000,
+          "sha256": "e3d305f73d50f5f4c27c0064af9b627c72d6bdb8895eef1f1f7ac0a8c2dfb70e"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip.part-005",
+          "bytes": 6000000,
+          "sha256": "3f559f830b3e372f79855433589bc7a8a6cb2eeb9e940375ed8105d38b9c6b38"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip.part-006",
+          "bytes": 6000000,
+          "sha256": "2a50cd36730b6451389bf47d67b5919bc23a58ffedd8c8fdd8cd239ba69be4e5"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip.part-007",
+          "bytes": 6000000,
+          "sha256": "4d298e08ed78686291eaef550e516cafc01e8ba4fb120d102120ce32a0fbb788"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip.part-008",
+          "bytes": 6000000,
+          "sha256": "004d0a9218099b22cefb7ea65c4fc98778abf6d4d2f4cc4ae28fc27e9ee51ddd"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Correcoes-v2.zip.part-009",
+          "bytes": 2199448,
+          "sha256": "fb2a6f3a604bb0b414b0c228eed07cc0f6e972e606f7149ac68e315d8fff118e"
+        }
+      ]
+    },
+    {
+      "path": "checkpoints/Spatial-Paint-Eliana-Princesa-v1.zip",
+      "bytes": 5648570,
+      "sha256": "c286ac94be5ec366d3b1ae39c6ff2da9a9dcb3b7b9738afbc54e29eb42f01a61"
+    },
+    {
+      "path": "checkpoints/Spatial-Paint-Otimizacao-v6.zip",
+      "bytes": 17305875,
+      "sha256": "5d054d8be79ce89d7868b2c6bbeec4020715e1daf26b2d5684266423f1406fa7",
+      "storage": "ordered_parts",
+      "parts": [
+        {
+          "path": "checkpoints/Spatial-Paint-Otimizacao-v6.zip.part-000",
+          "bytes": 6000000,
+          "sha256": "791b8293d1ac2a699d33e74338f21fbb116b72356507669e3d523c8083cf6e20"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Otimizacao-v6.zip.part-001",
+          "bytes": 6000000,
+          "sha256": "2b0f3a6d56851e3195d309d37771302c234c778c1307d85311f26ab7bdf3fd8f"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Otimizacao-v6.zip.part-002",
+          "bytes": 5305875,
+          "sha256": "3d67cdb84adb814720c6359875454a23ee58db69c9e2e7b7e6ca190040a300fb"
+        }
+      ]
+    }
+  ],
+  "known_limitations": [
+    "Interseções residuais do corpete/manga",
+    "WebGPU via SwiftShader"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "name": "Sora",
+  "version": "V6",
+  "status": "estudo autônomo, não integrado; não aprovado em todos os gates",
+  "method": "Medição ocular e Kuwahara 3D",
+  "artifacts": [
+    {
+      "path": "Sora-recorte-ocular.html",
+      "bytes": 2977005,
+      "sha256": "11517521c055d4ffe8fa42ab255cc7b50947f88a4ad083f863c36a69b9ddcd29"
+    },
+    {
+      "path": "checkpoints/Spatial-Paint-Sora-2D-Revisao-v12.zip",
+      "bytes": 11688189,
+      "sha256": "c221b3bdde7b91ffca563062e3c44c3d407776e5bfd8a47116d9d40aff3c8ed5",
+      "storage": "ordered_parts",
+      "parts": [
+        {
+          "path": "checkpoints/Spatial-Paint-Sora-2D-Revisao-v12.zip.part-000",
+          "bytes": 6000000,
+          "sha256": "15ea593ffb85e45e092538efa08c53f11fc80d67055f8a66a01da9e7c188ffa0"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Sora-2D-Revisao-v12.zip.part-001",
+          "bytes": 5688189,
+          "sha256": "883212cb1cbb1c3cb2b5d019d587e65ae8b059cdf3051161cd8684ba28c076e7"
+        }
+      ]
+    },
+    {
+      "path": "checkpoints/Spatial-Paint-Sora-Oleo-v5.zip",
+      "bytes": 6934985,
+      "sha256": "d8d352a4460fb003593b5e2063696f979fd875db4b296f03ab47804d8df44c1a",
+      "storage": "ordered_parts",
+      "parts": [
+        {
+          "path": "checkpoints/Spatial-Paint-Sora-Oleo-v5.zip.part-000",
+          "bytes": 6000000,
+          "sha256": "e533f759b3def5be84fcc07c1d310335498f7dae957f36fa16cd020543274525"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Sora-Oleo-v5.zip.part-001",
+          "bytes": 934985,
+          "sha256": "763ebdf7e93bc603c0998ca8d0c4e7977ddfaed609ec5e84d033c8cfd5882220"
+        }
+      ]
+    },
+    {
+      "path": "checkpoints/Spatial-Paint-Sora-Recorte-v6.zip",
+      "bytes": 9065842,
+      "sha256": "8b692501ffefc8afc42e3d7cc599b2b89ac4004b0187a3f0547d39ef66b39ac4",
+      "storage": "ordered_parts",
+      "parts": [
+        {
+          "path": "checkpoints/Spatial-Paint-Sora-Recorte-v6.zip.part-000",
+          "bytes": 6000000,
+          "sha256": "db6b80781302e9a1e3019787eb43a5edcca45e34555658f890926aaf3597a490"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Sora-Recorte-v6.zip.part-001",
+          "bytes": 3065842,
+          "sha256": "fab763358a4149998aeba9dfa06deb9993c935a6a3e897fcac4219ddcc12db62"
+        }
+      ]
+    },
+    {
+      "path": "checkpoints/Spatial-Paint-Sora-Rosto-v4.zip",
+      "bytes": 6114481,
+      "sha256": "ada0305e105d5693a57c215830ce42212e0b43f91c4ee1e101d9cdd831678fc8",
+      "storage": "ordered_parts",
+      "parts": [
+        {
+          "path": "checkpoints/Spatial-Paint-Sora-Rosto-v4.zip.part-000",
+          "bytes": 6000000,
+          "sha256": "56722cdb68621d3ec35cc696b806c2c17aee203ae90c2ad91736f5faf2c2a816"
+        },
+        {
+          "path": "checkpoints/Spatial-Paint-Sora-Rosto-v4.zip.part-001",
+          "bytes": 114481,
+          "sha256": "237d462a0d36624bab2fc7f7464bf48f2a5b1c888afdeb6d8980757f3f62360f"
+        }
+      ]
+    }
+  ],
+  "known_limitations": [
+    "Perfil do nariz e franja pendentes",
+    "IoU mede somente abertura frontal"
+  ]
+}

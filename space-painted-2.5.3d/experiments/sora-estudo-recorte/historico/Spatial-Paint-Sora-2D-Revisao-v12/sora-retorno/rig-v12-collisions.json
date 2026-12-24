@@ -1,0 +1,70 @@
+{
+  "neutral": {
+    "top": {
+      "pairs": 0
+    },
+    "shorts": {
+      "pairs": 0
+    }
+  },
+  "raise50": {
+    "top": {
+      "pairs": 0
+    },
+    "shorts": {
+      "pairs": 0
+    }
+  },
+  "raise100": {
+    "top": {
+      "pairs": 0
+    },
+    "shorts": {
+      "pairs": 0
+    }
+  },
+  "squat50": {
+    "top": {
+      "pairs": 0
+    },
+    "shorts": {
+      "pairs": 0
+    }
+  },
+  "squat100": {
+    "top": {
+      "pairs": 10,
+      "bounds": [
+        [
+          -76.3681,
+          969.696,
+          101.647
+        ],
+        [
+          67.496,
+          976.093,
+          106.981
+        ]
+      ]
+    },
+    "shorts": {
+      "pairs": 0
+    }
+  },
+  "walk25": {
+    "top": {
+      "pairs": 0
+    },
+    "shorts": {
+      "pairs": 0
+    }
+  },
+  "walk65": {
+    "top": {
+      "pairs": 0
+    },
+    "shorts": {
+      "pairs": 0
+    }
+  }
+}

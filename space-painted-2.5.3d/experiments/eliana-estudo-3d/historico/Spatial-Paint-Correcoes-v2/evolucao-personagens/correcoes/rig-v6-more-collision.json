@@ -1,0 +1,200 @@
+{
+  "neutral": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  },
+  "raise25": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  },
+  "raise50": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  },
+  "raise75": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  },
+  "raise100": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  },
+  "crouch125": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  },
+  "crouch375": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  },
+  "crouch625": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  },
+  "crouch875": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  },
+  "walk1": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  },
+  "walk3": {
+    "top": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 99072,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    },
+    "shorts": {
+      "triangle_pairs": 0,
+      "triangles_a": 622904,
+      "triangles_b": 196920,
+      "degenerate_a": 0,
+      "degenerate_b": 0,
+      "examples": []
+    }
+  }
+}

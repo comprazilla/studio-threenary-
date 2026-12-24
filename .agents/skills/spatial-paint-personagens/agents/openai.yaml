@@ -1,0 +1,14 @@
+interface:
+  display_name: Spatial Paint — Personagens 3D
+  short_description: Reconstrução 3D, pintura espacial, rig e auditoria de identidade
+  default_prompt: Use $spatial-paint-personagens para reconstruir ou corrigir a personagem,
+    testar identidade, pintura e rig antes de entregar.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

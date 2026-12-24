@@ -1,0 +1,50 @@
+{
+  "0": {
+    "hip_height_ref": 800.0,
+    "knee_height_ref": 514.0451848055362,
+    "knee_flex_deg": 6.904869321592145,
+    "thigh_below_horizontal_deg": 87.20537350155031,
+    "knee_z_ref": 11.397734714708285,
+    "ankle_z_ref": -16.0
+  },
+  "0.125": {
+    "hip_height_ref": 764.375,
+    "knee_height_ref": 500.04035435177565,
+    "knee_flex_deg": 38.903433149836474,
+    "thigh_below_horizontal_deg": 67.41244834973435,
+    "knee_z_ref": 88.55835840235261,
+    "ankle_z_ref": -16.0
+  },
+  "0.25": {
+    "hip_height_ref": 728.75,
+    "knee_height_ref": 490.19315029499177,
+    "knee_flex_deg": 54.61262731232695,
+    "thigh_below_horizontal_deg": 56.43452021498974,
+    "knee_z_ref": 117.53935561558342,
+    "ankle_z_ref": -16.0
+  },
+  "0.5": {
+    "hip_height_ref": 657.5,
+    "knee_height_ref": 478.6220491190113,
+    "knee_flex_deg": 76.86734887348344,
+    "thigh_below_horizontal_deg": 38.667675105916565,
+    "knee_z_ref": 143.9557641405841,
+    "ankle_z_ref": -16.0
+  },
+  "0.75": {
+    "hip_height_ref": 586.25,
+    "knee_height_ref": 477.1505920301739,
+    "knee_flex_deg": 93.60849448008074,
+    "thigh_below_horizontal_deg": 22.400162227795924,
+    "knee_z_ref": 146.07618071177643,
+    "ankle_z_ref": -16.0
+  },
+  "1": {
+    "hip_height_ref": 515.0,
+    "knee_height_ref": 485.0585499838009,
+    "knee_flex_deg": 106.93776955911166,
+    "thigh_below_horizontal_deg": 6.003107421679127,
+    "knee_z_ref": 126.72971379281427,
+    "ankle_z_ref": -16.0
+  }
+}

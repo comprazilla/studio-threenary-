@@ -1,0 +1,34 @@
+{
+  "errors": [],
+  "checks": {
+    "blinkL": true,
+    "blinkR": true,
+    "surprise": true,
+    "smile": true,
+    "gaze": true,
+    "pucker": true,
+    "wrinkle": true,
+    "sad": true
+  },
+  "paintGeometryUnchanged": true,
+  "info": {
+    "meshes": 6,
+    "vertices": 117561,
+    "state": {
+      "blinkL": 0,
+      "blinkR": 0,
+      "smile": 0,
+      "open": 0,
+      "gaze": 0,
+      "surprise": 0,
+      "pucker": 0,
+      "wrinkle": 0,
+      "sad": 0,
+      "raise": 0,
+      "head": 0,
+      "walk": 0,
+      "crouch": 0,
+      "grip": 0
+    }
+  }
+}

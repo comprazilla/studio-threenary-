@@ -1,0 +1,23 @@
+# Agachamento e tecido adaptável — Eliana
+
+Base exata: Eliana-repintada.html. Preserva pintura e todas as malhas neutras/índices. O movimento anterior era um meio-agachamento com joelhos flexionados aproximadamente 74°, coxas inclinadas ~45° e braços pendurados; a blusa e cintura mantinham comportamento de peça rígida.
+
+## Evolução reusável
+1. pose-agachar.py: IK de perna com polo do joelho projetado no plano normal ao eixo quadril/tornozelo, leve componente lateral, pés não deslizam; quadril desloca 285 unidades para baixo e 155 para trás no máximo; tronco inclina 0,54 rad, braços flexionam para contrapeso, pescoço e cabeça compensam para manter o olhar. Flexão de joelho ~107°; coxa ~6° abaixo da horizontal. Volume de joelho preservado por interpolação de quatérnions ao redor do pivô, não apenas mix linear de duas posições. Controle manual preservado, botão de ciclo contínuo agachar/voltar.
+2. pose-dobra-angular.py: **mesmo campo de dobra angular contínuo** na pele e no shorts. Em vez de pesos diferentes ou expansão global, mapeia o setor anterior da articulação com função angular monotônica (compressão frontal, alongamento atrás), preserva separação, espessura material e continuidade. O tecido rouba menos volume e acompanha a flexão. O campo é mesclado suavemente ao rig fora do quadril até as articulações já validadas. A versão final alargou a transição para além do cós, evitando contatos da borda.
+3. elasticidade-top.py + elastic-runtime-top.js: resposta elástica da blusa em tempo de execução, contato local com pele deformada, relaxamento por adjacência do tecido e limitação de deformação de arestas; cascas interna/externa mantêm espessura pareada. Não oculta pele. É resposta elástica quase estática por pose e não simulação temporal de tecido, atrito, gravidade física ou colisão contínua certificada.
+4. avaliar-agachar.cjs, export-pose.cjs e qualidade-pose.py: testes em visor real, exportação dos triângulos de cada pose, métricas de geometria/sola. collision.cpp e cuff-regressao.py do estudo anterior seguem como barreira de regressão.
+
+## O que não funcionou
+V2 aprofundou a pose, mas pesos de roupa diferentes produziram milhares de interseções no tecido. Tentar só empurrar a roupa por normais estáticas, pontos mais próximos ou restrições locais sem corrigir a função de deformação do quadril piorou o número e o contorno. Foi descartado, assim como alargamento radial e offsets específicos. O problema foi resolvido no campo contínuo de deformação e na adaptação elástica, não na ocultação da pele. As versões reprovadas não são o novo padrão.
+
+## Reproduzir
+python pose-agachar.py Eliana-repintada.html pose-v2.html
+python pose-dobra-angular.py pose-v2.html pose-v6.html
+python elasticidade-top.py pose-v6.html Eliana-agachamento-elastico.html
+Em cada nova personagem, os pivôs e os parâmetros devem ser obtidos dos marcos próprios; estas coordenadas são específicas da Eliana. O procedimento comum de deformação, teste e contato é reutilizável, não as dimensões de seu corpo.
+
+## Revisão final V8
+A V6 chegou a zero cruzamentos, mas foi REPROVADA pelo auditor visual: um degrau na transição quadril/coxa da pele. V7 prolongou a mescla angular para 240px, com curva monotônica mais suave; o degrau desapareceu. Em V8 aplicou-se uma folga elástica local máxima de 2,5 mm no trecho frontal das barras do shorts de forma contínua com o agachamento, preservando o corpo e o restante do tecido. Esse é um ajuste de contato específico do molde e da pose, não expansão uniforme. Execute após elasticidade-top.py: python folga-elastica-cuff.py pose-com-top.html Eliana-agachamento-elastico.html.
+
+Teste da versão V8: 11 poses (neutro, braços elevados, 8 amostras de agachamento de 12,5 a 100%, e uma fase de marcha). Zero pares de triângulos em interseção nas três interfaces pele/blusa, pele/shorts, blusa/shorts. Em todas as posições de agachamento, a maior alteração na posição dos vértices dos tênis em relação ao repouso foi menor que 1e-12 mm, portanto numericamente estacionários. As barras de perna do shorts variam aproximadamente −1,1% na circunferência, o cós −5,2%, em vez de travadas rigidamente; a área envolvente apresenta compressão e alongamento coordenados com o corpo. A estimativa geométrica de centro de volume (densidade uniforme, não biomecânica clínica) projeta-se dentro da área de apoio dos pés em todas amostras. Auditoria independente aprovou a resolução do degrau e os bloqueios críticos nas vistas reais; reset preservou neutral, permanecem pequenas ondulações e estilo simplificado. A detecção testa poses discretas e não prova ausência de colisão em todos os frames possíveis. 

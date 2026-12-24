@@ -1,0 +1,39 @@
+{
+  "skin": {
+    "spaceQuantizationMaxMM": 0.012218390591442585,
+    "positionBytesPacked": 239932,
+    "indexBytesPacked": 418280
+  },
+  "top": {
+    "spaceQuantizationMaxMM": 0.003533814335241914,
+    "positionBytesPacked": 44140,
+    "indexBytesPacked": 48212
+  },
+  "shorts": {
+    "spaceQuantizationMaxMM": 0.0032259293366223574,
+    "positionBytesPacked": 97892,
+    "indexBytesPacked": 134532
+  },
+  "shoes": {
+    "spaceQuantizationMaxMM": 0.0027946357149630785,
+    "positionBytesPacked": 28244,
+    "indexBytesPacked": 41292
+  },
+  "laces--1": {
+    "spaceQuantizationMaxMM": 0.0007656717789359391,
+    "positionBytesPacked": 10220,
+    "indexBytesPacked": 6116
+  },
+  "laces-1": {
+    "spaceQuantizationMaxMM": 0.0008056709775701165,
+    "positionBytesPacked": 10212,
+    "indexBytesPacked": 6032
+  },
+  "nails": {
+    "spaceQuantizationMaxMM": 0.0030345090199261904,
+    "positionBytesPacked": 8912,
+    "indexBytesPacked": 5916
+  },
+  "faceGridMaxErrorReferencePx": 0.0007359559488548939,
+  "bytes": 2614022
+}

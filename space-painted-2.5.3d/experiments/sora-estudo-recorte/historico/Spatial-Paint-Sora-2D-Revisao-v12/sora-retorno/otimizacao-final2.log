@@ -1,0 +1,42 @@
+skin-body {
+  from: 390054,
+  to: 100000,
+  vertices: 49998,
+  locked: 16742,
+  error: 0.0004350195231381804
+}
+top {
+  from: 71200,
+  to: 20000,
+  vertices: 9996,
+  locked: 2042,
+  error: 0.0005024396814405918
+}
+shorts {
+  from: 69300,
+  to: 24000,
+  vertices: 11998,
+  locked: 3832,
+  error: 0.0007039288757368922
+}
+ear-1 {
+  from: 5000,
+  to: 2200,
+  vertices: 1102,
+  locked: 0,
+  error: 0.00015526398783549666
+}
+ear1 {
+  from: 5000,
+  to: 2200,
+  vertices: 1102,
+  locked: 0,
+  error: 0.00015172256098594517
+}
+hair-profile-rebuild {
+  from: 151220,
+  to: 38000,
+  vertices: 20857,
+  locked: 3645,
+  error: 0.00028624350670725107
+}

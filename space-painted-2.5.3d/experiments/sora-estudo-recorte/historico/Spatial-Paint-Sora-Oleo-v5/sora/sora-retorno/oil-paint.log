@@ -1,0 +1,101 @@
+{
+  "method": "Kuwahara 3D, 36 neighbors, tangent sectors with normal and distance rejection, 4 soft variance-minimizing sectors, calibrated native pigment",
+  "reference": [
+    "view0 face sheet",
+    "view2 front body",
+    "view3 rear body"
+  ],
+  "eyesOrbitRecessVertices": 51,
+  "meshes": [
+    {
+      "mesh": "skin-body",
+      "vertices": 49998,
+      "oldMedian": [
+        240.0,
+        212.0,
+        193.0
+      ],
+      "newMedian": [
+        251.0,
+        223.0,
+        203.0
+      ],
+      "oilMeanAbs": 0.06396255850234009
+    },
+    {
+      "mesh": "top",
+      "vertices": 9996,
+      "oldMedian": [
+        45.0,
+        72.0,
+        145.0
+      ],
+      "newMedian": [
+        52.0,
+        86.0,
+        166.0
+      ],
+      "oilMeanAbs": 0.5452514339068961
+    },
+    {
+      "mesh": "shorts",
+      "vertices": 11998,
+      "oldMedian": [
+        45.0,
+        67.0,
+        84.0
+      ],
+      "newMedian": [
+        56.0,
+        80.0,
+        105.0
+      ],
+      "oilMeanAbs": 0.958826471078513
+    },
+    {
+      "mesh": "ear-1",
+      "vertices": 1102,
+      "oldMedian": [
+        251.0,
+        222.0,
+        200.0
+      ],
+      "newMedian": [
+        251.0,
+        222.0,
+        200.0
+      ],
+      "oilMeanAbs": 0.18179068360556563
+    },
+    {
+      "mesh": "ear1",
+      "vertices": 1102,
+      "oldMedian": [
+        251.0,
+        222.0,
+        200.5
+      ],
+      "newMedian": [
+        251.0,
+        222.0,
+        200.0
+      ],
+      "oilMeanAbs": 0.20356926799758016
+    },
+    {
+      "mesh": "hair-profile-rebuild",
+      "vertices": 20857,
+      "oldMedian": [
+        61.0,
+        59.0,
+        96.0
+      ],
+      "newMedian": [
+        80.0,
+        78.0,
+        116.0
+      ],
+      "oilMeanAbs": 0.9264036055041472
+    }
+  ]
+}

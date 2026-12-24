@@ -1,0 +1,266 @@
+{
+  "neutral": {
+    "Vestido · corpete de veludo": {
+      "n": 479,
+      "bounds": [
+        [
+          -128.319,
+          1236.55,
+          -56.194
+        ],
+        [
+          124.352,
+          1325.51,
+          35.328
+        ]
+      ]
+    },
+    "Vestido · saia inteira com pregas": {
+      "n": 0
+    },
+    "Vestido · sobre-saia esquerda": {
+      "n": 0
+    },
+    "Vestido · manga bufante esquerda": {
+      "n": 111,
+      "bounds": [
+        [
+          -129.515,
+          1241.17,
+          2.94321
+        ],
+        [
+          -100.245,
+          1318.3,
+          30.9653
+        ]
+      ]
+    },
+    "Vestido · punho bordado esquerdo": {
+      "n": 0
+    },
+    "Vestido · sobre-saia direita": {
+      "n": 0
+    },
+    "Vestido · manga bufante direita": {
+      "n": 142,
+      "bounds": [
+        [
+          99.106,
+          1180.93,
+          -41.6366
+        ],
+        [
+          129.312,
+          1318.3,
+          32.4072
+        ]
+      ]
+    },
+    "Vestido · punho bordado direito": {
+      "n": 0
+    }
+  },
+  "raise50": {
+    "Vestido · corpete de veludo": {
+      "n": 583,
+      "bounds": [
+        [
+          -121.869,
+          1253.19,
+          -54.9836
+        ],
+        [
+          121.098,
+          1319.65,
+          39.1771
+        ]
+      ]
+    },
+    "Vestido · saia inteira com pregas": {
+      "n": 0
+    },
+    "Vestido · sobre-saia esquerda": {
+      "n": 0
+    },
+    "Vestido · manga bufante esquerda": {
+      "n": 0
+    },
+    "Vestido · punho bordado esquerdo": {
+      "n": 0
+    },
+    "Vestido · sobre-saia direita": {
+      "n": 0
+    },
+    "Vestido · manga bufante direita": {
+      "n": 0
+    },
+    "Vestido · punho bordado direito": {
+      "n": 0
+    }
+  },
+  "raise100": {
+    "Vestido · corpete de veludo": {
+      "n": 561,
+      "bounds": [
+        [
+          -124.923,
+          1249.57,
+          -54.636
+        ],
+        [
+          124.952,
+          1317.43,
+          37.24
+        ]
+      ]
+    },
+    "Vestido · saia inteira com pregas": {
+      "n": 0
+    },
+    "Vestido · sobre-saia esquerda": {
+      "n": 0
+    },
+    "Vestido · manga bufante esquerda": {
+      "n": 4,
+      "bounds": [
+        [
+          -124.881,
+          1275.82,
+          32.3609
+        ],
+        [
+          -123.159,
+          1280.45,
+          33.4139
+        ]
+      ]
+    },
+    "Vestido · punho bordado esquerdo": {
+      "n": 0
+    },
+    "Vestido · sobre-saia direita": {
+      "n": 0
+    },
+    "Vestido · manga bufante direita": {
+      "n": 0
+    },
+    "Vestido · punho bordado direito": {
+      "n": 0
+    }
+  },
+  "squat50": {
+    "Vestido · corpete de veludo": {
+      "n": 522,
+      "bounds": [
+        [
+          -127.385,
+          910.252,
+          -66.2261
+        ],
+        [
+          124.314,
+          1163.43,
+          74.7185
+        ]
+      ]
+    },
+    "Vestido · saia inteira com pregas": {
+      "n": 0
+    },
+    "Vestido · sobre-saia esquerda": {
+      "n": 0
+    },
+    "Vestido · manga bufante esquerda": {
+      "n": 0
+    },
+    "Vestido · punho bordado esquerdo": {
+      "n": 0
+    },
+    "Vestido · sobre-saia direita": {
+      "n": 0
+    },
+    "Vestido · manga bufante direita": {
+      "n": 0
+    },
+    "Vestido · punho bordado direito": {
+      "n": 0
+    }
+  },
+  "squat100": {
+    "Vestido · corpete de veludo": {
+      "n": 702,
+      "bounds": [
+        [
+          -127.813,
+          749.983,
+          -99.3996
+        ],
+        [
+          123.222,
+          973.846,
+          105.843
+        ]
+      ]
+    },
+    "Vestido · saia inteira com pregas": {
+      "n": 0
+    },
+    "Vestido · sobre-saia esquerda": {
+      "n": 0
+    },
+    "Vestido · manga bufante esquerda": {
+      "n": 0
+    },
+    "Vestido · punho bordado esquerdo": {
+      "n": 0
+    },
+    "Vestido · sobre-saia direita": {
+      "n": 0
+    },
+    "Vestido · manga bufante direita": {
+      "n": 0
+    },
+    "Vestido · punho bordado direito": {
+      "n": 0
+    }
+  },
+  "walk2": {
+    "Vestido · corpete de veludo": {
+      "n": 496,
+      "bounds": [
+        [
+          -125.474,
+          1255.18,
+          -40.533
+        ],
+        [
+          126.626,
+          1320.04,
+          56.0897
+        ]
+      ]
+    },
+    "Vestido · saia inteira com pregas": {
+      "n": 0
+    },
+    "Vestido · sobre-saia esquerda": {
+      "n": 0
+    },
+    "Vestido · manga bufante esquerda": {
+      "n": 0
+    },
+    "Vestido · punho bordado esquerdo": {
+      "n": 0
+    },
+    "Vestido · sobre-saia direita": {
+      "n": 0
+    },
+    "Vestido · manga bufante direita": {
+      "n": 0
+    },
+    "Vestido · punho bordado direito": {
+      "n": 0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+raise100 {"ready":true,"wanted":true,"count":1,"software":true,"adapter":"google / swiftshader","reason":"Compute de posição/normais executado em emulação WebGPU. Leitura para o WebGL e contato elástico da blusa na CPU.","lastMs":108.5}
+crouch50 {"ready":true,"wanted":true,"count":2,"software":true,"adapter":"google / swiftshader","reason":"Compute de posição/normais executado em emulação WebGPU. Leitura para o WebGL e contato elástico da blusa na CPU.","lastMs":70.89999999990687}
+crouch100 {"ready":true,"wanted":true,"count":3,"software":true,"adapter":"google / swiftshader","reason":"Compute de posição/normais executado em emulação WebGPU. Leitura para o WebGL e contato elástico da blusa na CPU.","lastMs":109.80000000004657}
+walk2 {"ready":true,"wanted":true,"count":4,"software":true,"adapter":"google / swiftshader","reason":"Compute de posição/normais executado em emulação WebGPU. Leitura para o WebGL e contato elástico da blusa na CPU.","lastMs":95.19999999995343}
+errors []

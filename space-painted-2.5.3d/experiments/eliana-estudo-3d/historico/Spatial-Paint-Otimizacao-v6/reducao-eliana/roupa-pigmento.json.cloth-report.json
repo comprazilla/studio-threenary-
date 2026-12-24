@@ -1,0 +1,28 @@
+{
+  "top": {
+    "oldVertices": 49536,
+    "newVertices": 7678,
+    "oldTriangles": 99072,
+    "newTriangles": 15356,
+    "percent": 15.49983850129199,
+    "outerTriangles": 7294,
+    "rimTriangles": 768,
+    "lockedPairs": 2134,
+    "nonManifoldEdges": 0,
+    "appearanceError": 0.003190093208104372,
+    "extent": 0.29962438344955444
+  },
+  "shorts": {
+    "oldVertices": 98458,
+    "newVertices": 15258,
+    "oldTriangles": 196920,
+    "newTriangles": 30520,
+    "percent": 15.498679666869794,
+    "outerTriangles": 13275,
+    "rimTriangles": 3970,
+    "lockedPairs": 5022,
+    "nonManifoldEdges": 0,
+    "appearanceError": 0.0025371648371219635,
+    "extent": 0.3172013759613037
+  }
+}

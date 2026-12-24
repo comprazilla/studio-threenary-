@@ -1,0 +1,47 @@
+{
+  "skin": {
+    "before": 622904,
+    "after": 82000,
+    "verticesBefore": 311452,
+    "verticesAfter": 41001,
+    "attributeError": 0.0008775669848546386,
+    "locked": 31096,
+    "target": 82000
+  },
+  "shoes": {
+    "before": 117036,
+    "after": 8000,
+    "verticesBefore": 58522,
+    "verticesAfter": 4004,
+    "attributeError": 0.000629129761364311,
+    "locked": 0,
+    "target": 8000
+  },
+  "laces--1": {
+    "before": 15240,
+    "after": 2400,
+    "verticesBefore": 7880,
+    "verticesAfter": 1460,
+    "attributeError": 0.0005158131243661046,
+    "locked": 0,
+    "target": 2400
+  },
+  "laces-1": {
+    "before": 15240,
+    "after": 2400,
+    "verticesBefore": 7880,
+    "verticesAfter": 1460,
+    "attributeError": 0.0005164270405657589,
+    "locked": 0,
+    "target": 2400
+  },
+  "nails": {
+    "before": 5760,
+    "after": 2200,
+    "verticesBefore": 3250,
+    "verticesAfter": 1470,
+    "attributeError": 0.00010709866182878613,
+    "locked": 0,
+    "target": 2200
+  }
+}
