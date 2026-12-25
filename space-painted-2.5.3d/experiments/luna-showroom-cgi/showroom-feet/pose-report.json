@@ -1,0 +1,20 @@
+{
+  "-1": {
+    "flex_test_deg": [
+      -22,
+      -28
+    ],
+    "other_distal_vertex_motion_px": 5.883e-05,
+    "moved_toe_max_displacement_px": 26.982290528156216,
+    "edge_stretch_95th": 1.2929938980282067
+  },
+  "1": {
+    "flex_test_deg": [
+      -22,
+      -28
+    ],
+    "other_distal_vertex_motion_px": 5.886e-05,
+    "moved_toe_max_displacement_px": 26.923830613900243,
+    "edge_stretch_95th": 1.2982317648291934
+  }
+}

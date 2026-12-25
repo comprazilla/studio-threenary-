@@ -1,0 +1,10 @@
+node_modules/
+.deps/
+__pycache__/
+*.pyc
+capture/*.npy
+checkpoints/
+results/*.npz
+results/asset.json
+showroom-feet/body.npz
+Luna-CGI-Identidade.html

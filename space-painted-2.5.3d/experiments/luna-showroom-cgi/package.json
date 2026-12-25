@@ -1,0 +1,20 @@
+{
+  "name": "luna-cgi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "bundle": "esbuild viewer.mjs --bundle --format=esm --outfile=viewer.js --minify",
+    "test": "node smoke-showroom.cjs",
+    "inspect": "node inspect-showroom-final.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "three": "^0.188.0"
+  }
+}

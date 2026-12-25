@@ -1,0 +1,59 @@
+{
+  "feet": [
+    {
+      "side": -1,
+      "cut": 1808.0,
+      "ankle_center": [
+        -150.79129028320312,
+        -39.492252349853516
+      ],
+      "toe_count": 5,
+      "foot_vertices": 7900,
+      "foot_triangles": 15585,
+      "ankle_boundary": 127,
+      "stitch": 340
+    },
+    {
+      "side": 1,
+      "cut": 1808.0,
+      "ankle_center": [
+        150.47424697875977,
+        -39.63238289952278
+      ],
+      "toe_count": 5,
+      "foot_vertices": 7864,
+      "foot_triangles": 15492,
+      "ankle_boundary": 122,
+      "stitch": 356
+    }
+  ],
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "vertices": 82799,
+  "triangles": 165594,
+  "preservation": "Upper body untouched above 1808 px",
+  "seconds": 6.518,
+  "skin_components": 1,
+  "oriented_edge_violations": 0,
+  "toe_bones": 20,
+  "toe_weight_sum_error": 5.960464477539063e-08,
+  "distal_gaps_px": {
+    "-1": [
+      3.647,
+      4.64,
+      3.558,
+      4.0
+    ],
+    "1": [
+      3.167,
+      4.237,
+      3.597,
+      4.214
+    ]
+  },
+  "nails_closed": 10,
+  "shoe_radial_occupancy": {
+    "-1": 0.8413,
+    "1": 0.8452
+  }
+}

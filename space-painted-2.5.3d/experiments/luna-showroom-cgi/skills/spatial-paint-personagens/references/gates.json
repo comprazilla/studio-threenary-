@@ -1,0 +1,325 @@
+[
+  {
+    "id": "REF",
+    "title": "referência e identidade",
+    "regions": [
+      "ref",
+      "capture"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Fonte e identidade corretas; criação independente ou patch no checkpoint correto."
+  },
+  {
+    "id": "CAP",
+    "title": "captura e medidas",
+    "regions": [
+      "capture",
+      "face",
+      "body"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Folhas alinhadas, origem e contorno/landmarks reais; hipótese e oclusões registradas."
+  },
+  {
+    "id": "SCALE",
+    "title": "proporções e crânio",
+    "regions": [
+      "face",
+      "eyes",
+      "body"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Frente/perfil/piso alinhados, crânio e proporções, sem escala global que altere identidade."
+  },
+  {
+    "id": "FACE",
+    "title": "face e nariz/boca",
+    "regions": [
+      "face"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Contorno perfil e ¾, nariz/lábios/queixo em argila/pintura, sem máscara ou papa."
+  },
+  {
+    "id": "EYE",
+    "title": "recorte e identidade ocular",
+    "regions": [
+      "face",
+      "eyes"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Abertura e tinta medidas separadamente; forma/paleta/profundidade; máscara visível e visual."
+  },
+  {
+    "id": "LID",
+    "title": "pálpebras e piscadas",
+    "regions": [
+      "face",
+      "eyes",
+      "rig"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Piscadas separadas sem vazamento; globo/íris invariantes em espaço local."
+  },
+  {
+    "id": "EAR",
+    "title": "orelhas",
+    "regions": [
+      "face",
+      "body"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Concha, helix e posição corretas sem massa exagerada."
+  },
+  {
+    "id": "JAW-NECK",
+    "title": "maxilar e pescoço",
+    "regions": [
+      "face",
+      "body",
+      "paint"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Sem costura/linha, papa ou degrau; perfil e giro."
+  },
+  {
+    "id": "BODY",
+    "title": "anatomia geral",
+    "regions": [
+      "body"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Corpo contínuo com proporções da referência; argila frente, costas, perfil."
+  },
+  {
+    "id": "SHOULDER",
+    "title": "ombros e busto",
+    "regions": [
+      "body",
+      "rig",
+      "clothes"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "A/V/elevar/abaixar sem ponta ou arraste de busto."
+  },
+  {
+    "id": "HAND",
+    "title": "mãos e dedos",
+    "regions": [
+      "hands",
+      "body",
+      "rig"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Palma/dorso/polegar, cinco dedos, unhas e flexão."
+  },
+  {
+    "id": "FOOT",
+    "title": "pés, calcanhar e arco",
+    "regions": [
+      "feet",
+      "body",
+      "rig"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Frente/perfil/arco/sola, dedos, calcanhar e apoio."
+  },
+  {
+    "id": "MESH",
+    "title": "volume e malha",
+    "regions": [
+      "body",
+      "face",
+      "eyes",
+      "hands",
+      "feet",
+      "hair",
+      "clothes",
+      "capture"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Malha/volume real, wireframe/argila sem interseção/degrau excessivo."
+  },
+  {
+    "id": "PAINT",
+    "title": "pintura 360 e zoom",
+    "regions": [
+      "paint",
+      "face",
+      "eyes",
+      "body",
+      "hair",
+      "clothes",
+      "hands",
+      "feet"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Paleta da referência, pintura completa, zoom sem máscara/nevoeiro."
+  },
+  {
+    "id": "PAINT-EDGE",
+    "title": "pintura regiões esquecidas",
+    "regions": [
+      "paint",
+      "body",
+      "face",
+      "hands",
+      "feet"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Dentro/fora braço, laterais dos pés, nuca/costas sem cinza/linhas."
+  },
+  {
+    "id": "HAIR",
+    "title": "cabelo separado",
+    "regions": [
+      "hair",
+      "face",
+      "eyes"
+    ],
+    "evidence_kind": "visual",
+    "criterion": "Peruca/mechas frente/perfil/costas, franja e oclusão corretas; cabelo desligável."
+  },
+  {
+    "id": "CLOTH",
+    "title": "camadas de roupa",
+    "regions": [
+      "clothes",
+      "body"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Roupa fora da pele, separada, aberturas/espessura e traje fiel."
+  },
+  {
+    "id": "CLOTH-DYN",
+    "title": "elasticidade roupa",
+    "regions": [
+      "clothes",
+      "rig",
+      "body"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Contato e dobras em movimento/pose, sem rigidez ou penetração."
+  },
+  {
+    "id": "RIG",
+    "title": "rig semântico",
+    "regions": [
+      "rig",
+      "body",
+      "face",
+      "eyes",
+      "hands",
+      "feet",
+      "clothes"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Mapeamento/ossos, pesos e independência de partes, registro do rig."
+  },
+  {
+    "id": "EXP",
+    "title": "sete expressões nativas",
+    "regions": [
+      "rig",
+      "face",
+      "eyes"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Sete expressões e transições (~10s) sem deformação indevida e retorno neutro."
+  },
+  {
+    "id": "WALK",
+    "title": "caminhada",
+    "regions": [
+      "rig",
+      "body",
+      "feet",
+      "clothes"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Passadas, contato pés e equilíbrio, movimento natural; não rígido."
+  },
+  {
+    "id": "SQUAT",
+    "title": "agachamento",
+    "regions": [
+      "rig",
+      "body",
+      "feet",
+      "clothes"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Flexão / pés apoiados / quadril / tronco / roupa sem degraus e pontas."
+  },
+  {
+    "id": "COLL",
+    "title": "colisões em poses",
+    "regions": [
+      "rig",
+      "body",
+      "clothes",
+      "hair"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Amostras de poses, localização de interseções e inspeção visual."
+  },
+  {
+    "id": "REGRESS",
+    "title": "regressão e regiões preservadas",
+    "regions": [
+      "all"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Same-scale A/B, comparação de formas/material/rig, nenhuma regressão conhecida crítica."
+  },
+  {
+    "id": "PERF",
+    "title": "desempenho e peso",
+    "regions": [
+      "performance",
+      "rig",
+      "body",
+      "capture",
+      "paint"
+    ],
+    "evidence_kind": "automatic",
+    "criterion": "Triângulos/vértices/splats/bytes/backend medidos, comparação justa."
+  },
+  {
+    "id": "VIEW",
+    "title": "visor funcional",
+    "regions": [
+      "all"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Abre entrypoint real, zoom/giro/modos, zero erros, controles testados."
+  },
+  {
+    "id": "AUDIT",
+    "title": "auditoria visual independente",
+    "regions": [
+      "all"
+    ],
+    "evidence_kind": "independent",
+    "criterion": "Parecer independente confronta referência e controle e não identifica defeito crítico."
+  },
+  {
+    "id": "REPRO",
+    "title": "reprodutibilidade",
+    "regions": [
+      "all"
+    ],
+    "evidence_kind": "automatic",
+    "criterion": "Fontes, inputs, parâmetros, versões e execução documentados; saída verificável."
+  },
+  {
+    "id": "LEARN",
+    "title": "correção cumulativa",
+    "regions": [
+      "all"
+    ],
+    "evidence_kind": "mixed",
+    "criterion": "Falha registrada, fonte reutilizável e gate/regressão atualizados."
+  }
+]
+

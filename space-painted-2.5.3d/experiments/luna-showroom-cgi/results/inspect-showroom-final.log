@@ -1,0 +1,33 @@
+face
+profile
+clay-neck
+quarter
+body
+hands
+hand-dorsal
+shoes
+mannequin
+mannequin-profile
+mannequin-back
+feet-clay
+feet-paint
+feet-front
+feet-profile
+hand-clay
+finger-flex
+toe-big-flex
+toe-independent
+TOE [{"digit":"toe-1_0","vertices":465,"otherVertices":3210,"maxTravelMM":26.35875141139106,"meanTravelMM":16.341836500289066,"otherMaxMM":0},{"digit":"toe-1_1","vertices":401,"otherVertices":3274,"maxTravelMM":23.1727072289231,"meanTravelMM":13.986681943018988,"otherMaxMM":0},{"digit":"toe-1_2","vertices":384,"otherVertices":3291,"maxTravelMM":21.603634889064484,"meanTravelMM":12.697821018734322,"otherMaxMM":0},{"digit":"toe-1_3","vertices":316,"otherVertices":3359,"maxTravelMM":19.63478165480568,"meanTravelMM":12.157432165715877,"otherMaxMM":0},{"digit":"toe-1_4","vertices":275,"otherVertices":3400,"maxTravelMM":17.8991499559316,"meanTravelMM":11.764263158083327,"otherMaxMM":0},{"digit":"toe1_0","vertices":456,"otherVertices":3219,"maxTravelMM":26.334455862983017,"meanTravelMM":16.0591307329591,"otherMaxMM":0},{"digit":"toe1_1","vertices":390,"otherVertices":3285,"maxTravelMM":23.121116271141098,"meanTravelMM":13.792204187156125,"otherMaxMM":0},{"digit":"toe1_2","vertices":376,"otherVertices":3299,"maxTravelMM":21.60241629643364,"meanTravelMM":12.733085328642225,"otherMaxMM":0},{"digit":"toe1_3","vertices":337,"otherVertices":3338,"maxTravelMM":19.684037208358518,"meanTravelMM":12.11281646490624,"otherMaxMM":0},{"digit":"toe1_4","vertices":275,"otherVertices":3400,"maxTravelMM":17.95081887167191,"meanTravelMM":11.853001413524218,"otherMaxMM":0}]
+raise
+squat
+walk
+blink
+surprise
+anime-face
+anime-body
+anime-profile
+anime-hair
+anime-hair-body
+anime-light
+cgi-reverted
+PASS {"info":{"meshes":70,"vertices":294987,"triangles":583492,"bones":65,"state":{"toe":0,"blinkL":0,"blinkR":0,"smile":0,"open":0,"gaze":0,"surprise":0,"pucker":0,"wrinkle":0,"sad":0,"raise":0,"head":0,"walk":0,"squat":0,"finger":0}},"errors":[]}

@@ -1,0 +1,6 @@
+Showroom hands: [{'side': -1, 'old_loop': 86, 'new_loop': 168, 'new_vertices': 7199, 'new_triangles': 14228}, {'side': 1, 'old_loop': 83, 'new_loop': 172, 'new_vertices': 7195, 'new_triangles': 14216}] manifold boundary=0 nonmanifold=0
+fit [0.6287405270493398, 0.2586783202118159, 0.2487291540291427] samples 913
+Shoe coverage -1 max radial occupancy 0.8413
+Shoe coverage 1 max radial occupancy 0.8452
+Ten closed nails, actual triangle-ray fitted: [[-1, 0, 794, 1584, 0], [-1, 1, 794, 1584, 0], [-1, 2, 794, 1584, 0], [-1, 3, 794, 1584, 0], [-1, 4, 794, 1584, 0], [1, 0, 794, 1584, 0], [1, 1, 794, 1584, 1], [1, 2, 794, 1584, 0], [1, 3, 794, 1584, 0], [1, 4, 794, 1584, 0]]
+asset 70 523396 20.021854888999997

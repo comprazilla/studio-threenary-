@@ -1,0 +1,223 @@
+{
+  "asset_sha256": "35d853aedf20df389e483cc40d2b71439522fb237c89e65c67d593cea20fc1c7",
+  "skin": {
+    "vertices": 90221,
+    "triangles": 180438,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "finite": true,
+    "invalid_indices": 0
+  },
+  "bones": 65,
+  "weights_max_sum_error": 1.1920928955078125e-07,
+  "invalid_bone_indices": 0,
+  "anime_pigment": true,
+  "toe_bone_influence": {
+    "toe-1_0_0": 394,
+    "toe-1_0_1": 414,
+    "toe-1_1_0": 313,
+    "toe-1_1_1": 353,
+    "toe-1_2_0": 231,
+    "toe-1_2_1": 335,
+    "toe-1_3_0": 195,
+    "toe-1_3_1": 296,
+    "toe-1_4_0": 201,
+    "toe-1_4_1": 252,
+    "toe1_0_0": 396,
+    "toe1_0_1": 405,
+    "toe1_1_0": 310,
+    "toe1_1_1": 335,
+    "toe1_2_0": 218,
+    "toe1_2_1": 330,
+    "toe1_3_0": 205,
+    "toe1_3_1": 310,
+    "toe1_4_0": 197,
+    "toe1_4_1": 254
+  },
+  "nails": [
+    {
+      "vertices": 578,
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "toe-nail-1-0"
+    },
+    {
+      "vertices": 578,
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "toe-nail-1-1"
+    },
+    {
+      "vertices": 578,
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "toe-nail-1-2"
+    },
+    {
+      "vertices": 578,
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "toe-nail-1-3"
+    },
+    {
+      "vertices": 578,
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "toe-nail-1-4"
+    },
+    {
+      "vertices": 578,
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "toe-nail1-0"
+    },
+    {
+      "vertices": 578,
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "toe-nail1-1"
+    },
+    {
+      "vertices": 578,
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "toe-nail1-2"
+    },
+    {
+      "vertices": 578,
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "toe-nail1-3"
+    },
+    {
+      "vertices": 578,
+      "triangles": 1152,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "toe-nail1-4"
+    },
+    {
+      "vertices": 794,
+      "triangles": 1584,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "nail-hand-1-0"
+    },
+    {
+      "vertices": 794,
+      "triangles": 1584,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "nail-hand-1-1"
+    },
+    {
+      "vertices": 794,
+      "triangles": 1584,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "nail-hand-1-2"
+    },
+    {
+      "vertices": 794,
+      "triangles": 1584,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "nail-hand-1-3"
+    },
+    {
+      "vertices": 794,
+      "triangles": 1584,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "nail-hand-1-4"
+    },
+    {
+      "vertices": 794,
+      "triangles": 1584,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "nail-hand1-0"
+    },
+    {
+      "vertices": 794,
+      "triangles": 1584,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "nail-hand1-1"
+    },
+    {
+      "vertices": 794,
+      "triangles": 1584,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "nail-hand1-2"
+    },
+    {
+      "vertices": 794,
+      "triangles": 1584,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "nail-hand1-3"
+    },
+    {
+      "vertices": 794,
+      "triangles": 1584,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "finite": true,
+      "invalid_indices": 0,
+      "name": "nail-hand1-4"
+    }
+  ],
+  "capture_sha256": "9a307864d15879f1a2bfe7e08d86a015f99ba0d299309481d546458a1db43a6f",
+  "errors": [],
+  "status": "PASS_ESTRUTURAL",
+  "limite": "Ainda requer auditoria artística, pose e colisões verificadas no visor."
+}

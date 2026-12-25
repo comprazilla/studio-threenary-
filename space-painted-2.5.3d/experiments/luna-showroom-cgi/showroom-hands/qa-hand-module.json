@@ -1,0 +1,16 @@
+{
+  "method": "measured independent front contours + own profile-informed phalange depth; new continuous volume and wrist stitch",
+  "body_test_vertices": 88265,
+  "body_test_triangles": 176526,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "new_hand_vertices": [7174,7181],
+  "new_hand_triangles_without_stitch": [14169,14187],
+  "closed_nail_count": 10,
+  "nail_vertices_each": 794,
+  "nail_triangles_each": 1584,
+  "missing_nail_rays": 0,
+  "mesh_reconstruction_seconds": 6.24,
+  "visual_isolated_views": ["palm.jpg","quarter.jpg","profile.jpg","dorsal.jpg"],
+  "limitation": "anatomical depth inferred from aligned profile landmarks; full rig integration must be tested separately"
+}

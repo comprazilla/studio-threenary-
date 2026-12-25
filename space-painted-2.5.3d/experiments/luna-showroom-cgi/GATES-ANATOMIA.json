@@ -1,0 +1,22 @@
+{
+  "before_clothes": [
+    "capture_identity_locked",
+    "front_profile_alignment",
+    "skull_eyes_jaw_neck",
+    "shoulder_relaxed_and_elevated",
+    "upper_arm_elbow_forearm_wrist_anatomic_contour",
+    "five_distinct_hand_digits_and_nails",
+    "continuous_chest_waist_hip_groin_no_garment_imprints",
+    "five_toes_heel_arch_ankle_nails_before_shoe",
+    "integral_skin_pigment_without_garment_mask"
+  ],
+  "after_clothes": [
+    "shoe_fitted_to_foot_with_clearance",
+    "separate_clothing_and_accessory_layers",
+    "neutral_raise_squat_walk_finger_flex",
+    "independent_blinks_7_expressions",
+    "visual_reference_compare_front_profile_quarter_back",
+    "artistic_review_and_correction_before_delivery"
+  ],
+  "policy": "Inspect each gate in actual argila, tinta and poses; do not mark pass solely because code compiled."
+}
