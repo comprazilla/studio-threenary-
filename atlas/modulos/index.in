@@ -1,0 +1,12 @@
+<!doctype html><html lang=pt-BR><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Atlas • Estudo de anatomia</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3ee;color:#232b29;font:14px system-ui;display:flex;flex-direction:column;height:100dvh}header,footer,nav,aside{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,footer{padding:16px 3%;justify-content:space-between}header{border-bottom:1px solid #d5d5cd}b{font:italic 36px Georgia}small{font:11px monospace;letter-spacing:1px;color:#59665e}button,select{background:transparent;border:1px solid #cecec5;border-radius:7px;color:inherit;padding:9px 14px;font:inherit;cursor:pointer}button:hover,select:hover{border-color:#226960}.on{background:#174f46;color:white;border-color:#174f46}main{flex:1;min-height:250px;position:relative}canvas{width:100%;height:100%;touch-action:none;display:block}section{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);pointer-events:none}article{text-align:center;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:20px 0;border-right:1px solid #dddcd6}article button{pointer-events:auto}h2{font:25px Georgia;margin:4px}footer{border-top:1px solid #d5d5cd}input{accent-color:#174f46;width:125px}#note{width:100%;text-align:center;font-size:12px;color:#56645d}@media(max-width:800px){header,footer{padding:8px}button,select{padding:6px;font-size:12px}nav,aside{gap:4px}h2{font-size:17px}b{font-size:23px}article{padding:10px 0}}
+</style>
+<header><div><b>Atlas</b>　<small>ESTUDO 01</small></div>
+<nav id=part><button>Pés</button><button>Mãos</button></nav>
+<nav id=sex><button>Feminino · E</button><button>Masculino · D</button></nav>
+<nav id=mat><button>Pintura</button><button>Argila</button><button>Malha</button></nav></header>
+<main><canvas></canvas><section></section></main>
+<footer><aside><select id=angle></select><button id=reset>Recentrar</button><select id=focus><option>Comparar 3</option><option>Peça 01</option><option>Peça 02</option><option>Peça 03</option></select></aside>
+<aside><select id=digit></select><input type=range min=0 max=100 value=0 aria-label="Flexão" id=amount><button id=play>Animar</button><button id=save>Baixar GLB</button></aside>
+<div id=note>Arraste para girar　·　Botão direito para deslocar　·　Roda para zoom　·　Clique no número para ampliar</div></footer>

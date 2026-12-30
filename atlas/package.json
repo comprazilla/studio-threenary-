@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "meshoptimizer": "^1.3.0",
+    "three": "^0.180.0"
+  },
+  "name": "atlas-corpo",
+  "private": true,
+  "scripts": {
+    "build": "cd bases && node build.mjs && cd ../nara && node build.mjs && cd ../modulos && node rostos.mjs",
+    "modulos": "cd modulos && node build.mjs && node integrar.mjs"
+  }
+}

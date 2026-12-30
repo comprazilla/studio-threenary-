@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.html
+*.glb
+nara/dependencias.json
+/node_modules

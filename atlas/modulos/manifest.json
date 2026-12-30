@@ -1,0 +1,40 @@
+{
+  "mode": "study",
+  "regions": [
+    "hands",
+    "feet",
+    "paint"
+  ],
+  "version": 1,
+  "reference": "Dante (método e controle visual), anatomias autorais",
+  "method": "SDF + Marching Cubes + cor por vértice + morph targets",
+  "evidence": {
+    "pecas/Mao-MD2.glb": "f94b36dbc652f7587af49e199209d608eaeb8691e8a6392cf5f2cf910fda7af0",
+    "pecas/Mao-FE3.glb": "8dce33ab1b9c652ddeb3b0584e9ea96e50b4aa8f937ce4a84d6db5f304c97f89",
+    "pecas/Mao-MD3.glb": "d51eebafb64d490cec26aa78287d05f9b418bf73d7e61c4ec70e2387c2bf2285",
+    "pecas/Pe-FE1.glb": "213840bca5a714f7e30342b1aaa6df61f25ae29b571d4a3d8085b7e6aea7edb8",
+    "pecas/Mao-MD1.glb": "019503ae96fe6bc55f1f9bb5419766626ff5337df817044bf8ad6aa1c3eff573",
+    "pecas/Mao-FE1.glb": "1fb9d30720e5814e0915c10c97117074fef1b87d6c58812c70414471f499dac5",
+    "pecas/Pe-FE2.glb": "440bb80d5c97a41e179b0b368144dcb700f302f7f7ff76e4d22c7d78c0e711a3",
+    "pecas/Pe-MD1.glb": "962473489e6b72f0e694e39ada9d317a7b6c1b36867dbefa75bcebe138f3bd6c",
+    "pecas/Pe-FE3.glb": "bcc19ebf2a768e1c13a0f89347d95830fc1373ef95935981d226f2b039a69110",
+    "pecas/Pe-MD3.glb": "c6c2b654b520c403c19ad10c44af92abafe2c679e70c8df107e7f910db0b7261",
+    "pecas/Mao-FE2.glb": "b9ed44e6cd4d4353295a42f0b601b803bbd82fd0d461068f69a1ec5c74eaefa8",
+    "pecas/Pe-MD2.glb": "de71fd1faa2aad924b96487aa990503afd050af6d2f126e76c87dee41ac79104",
+    "Atlas.jpg": "a10bbd5f899ec50bda154a3ee518f76e57780c0ed60514d236cd21dfed0a0776",
+    "Volumes.jpg": "8ac0ce59680352581267866b23596085b2a0d8f29f80781fc8cacc77016f614b",
+    "checks.txt": "8deaa7d18bdff0b15cd66f6d65ae318ea5f4e54de51dd21dd3984b52882759dd",
+    "LEIA-ME.md": "c2351cce91718bffdfbf8a6fa62fca5ec507d75be38602fe68b8b176bf2d2060",
+    "gerar.py": "90d859f2266e4bce1af02c3ff27ebe84f4a53283157e4028738fdbe5c592ff24",
+    "view.js": "b533e5d0c60e662e8307aab9a192f39c8332ef744abaa1a7335f75b0ef0786c1",
+    "index.in": "15e65e861a1bd070b2d8c8fbe9ea692b29452496c68d8937cdb6fce16cedd2ef",
+    "build.mjs": "68856c88f9091fc3ea5e854cd6d87a35c521984b76d477da5b98c6c10e0cb568",
+    "package.json": "201c84541769e916fc1ff0f829d8e0cf0d8eb74bcf7f46bc088518d70fbdecd7",
+    "package-lock.json": "63c766fda902660ab7ee94871db2eb7b04c816fd91fd3aa08d3eb63bed44a47c",
+    "THREE-LICENSE": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "test.py": "96284ba8e3dbea2f7737c67306a2bd005d088a829cb2960b61a509616d05c7d5",
+    "audit.py": "cad678b38f2dc22af78407f7f3c61a779ade8954e0af155418beacfb6790bfec",
+    "validar.mjs": "7306ed6753d29ec8a90ef3178cc0b7f8ad805977b87ef6307903ccfc08a2d07e",
+    "Atlas.html": "185d161099e27568807edbc9fd25280d55e1b56f2d0e2bb4202d2d5d845e46cf"
+  }
+}
