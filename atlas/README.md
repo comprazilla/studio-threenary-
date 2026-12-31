@@ -2,6 +2,12 @@
 
 O Atlas compartilha a base paramétrica, o esqueleto e o encaixe de módulos entre personagens. A Nara demonstra como aplicar um desenho próprio, um traje e animações sobre essa base.
 
+## Skill de personagens
+
+Siga a [skill Atlas Personagens](.agents/skills/atlas-personagens/SKILL.md) para criar ou revisar uma personagem. O [pipeline](.agents/skills/atlas-personagens/references/pipeline.md) inclui captura de 19 quadros, conferência do rig e comparação de identidades.
+
+[Como usar](Como-usar.md) · [Pacote portátil para o Dot](Atlas-Personagens.zip)
+
 ## Construção
 
 Dentro de `atlas/`, use Node.js 22 e execute `npm ci` e `npm run build`. Abra o HTML desejado no navegador. Repita o build após alterar os fontes.

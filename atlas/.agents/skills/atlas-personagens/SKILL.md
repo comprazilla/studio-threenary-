@@ -1,0 +1,30 @@
+---
+name: atlas-personagens
+description: Criar, adaptar ou revisar personagens 3D no Atlas e Spatial Paint, com referência ou prompt. Usar em pedidos de personagem, identidade facial, anatomia, cabelo, pintura, traje, rig, expressão e correções neste projeto.
+---
+
+# Personagens do Atlas
+
+**Se houver imagem, siga a imagem.** O rosto e a silhueta vêm da referência atual. Mesmo estilo não implica mesmos olhos, nariz, queixo, tom de pele, cabelo ou proporções. Reutilize os geradores e as ferramentas já desenvolvidas. Nunca escolha uma cabeça pronta pela conveniência de já estar animada. As instruções atuais do usuário prevalecem.
+
+## Antes de criar
+
+1. Localize a última versão funcional, as referências e o código. Leia [o mapa das ferramentas](references/ferramentas.md). Aplique também a skill Spatial Paint Personagens quando disponível. Preserve uma cópia anterior. Em correções, delimite a região. Se o pedido é sobre pele ou rosto, preserve traje, acessórios e movimento. Inspecione o restante e sinalize defeitos fora do escopo.
+2. Inicie uma ficha conforme [o pipeline](references/pipeline.md). Preencha você mesmo a partir da conversa. Registre o que distingue a identidade, o que fica intacto e o que precisou inferir. Em criação por prompt, defina primeiro a silhueta, as proporções e a paleta. Evite pedir ao usuário dados já disponíveis.
+3. Uma prancha com rosto ampliado e roupa separada normalmente pede uma personagem completa no corpo Atlas. Dispense uma segunda imagem careca ou descalça. Entregue só o busto quando o escopo pedir. Para um estudo de parte, use apenas as verificações relevantes e declare a cobertura.
+
+## Construção
+
+- Oriente os volumes pela arte. Meça testa, órbitas, cantos internos e externos, abertura de cada pálpebra, íris, sobrancelhas, ponte, base e perfil nasal, lábios, zigomáticos, mandíbula, queixo e orelhas. Preserve assimetrias, formato e atitude em repouso. Teste sem cabelo e sem pintura. A expressão neutra pertence à personagem. Retargete a sequência sobre ela.
+- Aplique medidas próprias ao gerador feminino ou masculino. Ajuste estatura, proporção cabeça/corpo, pescoço, inclinação e arco dos ombros, tórax, cintura, costas, quadril, membros e distribuição de volume. Reconstrua volumes a partir do repouso ao mudar parâmetros. Evite achatar o busto. Use mãos e pés da biblioteca quando coerentes, variando escala, forma e inserção. Confira as junções em movimento e diferencie sobreposição de solda.
+- Use a paleta da imagem sob luz neutra. Pinte do couro cabeludo à sola, incluindo orelhas, pescoço, dorso, palmas, unhas e dobras. Para acabamento inspirado na Fortiche, modele planos de luz e sombra e pinceladas direcionadas por região. Evite ruído uniforme, brilho plástico e filamentos. Construa mechas a partir das raízes com massas, vazios e pontas. Verifique perfil e nuca.
+- Reaproveite a construção modular do Atlas. Se o traje estiver em escopo, separe peças, deixe mangas abertas e siga a silhueta. Ajuste pesos, molas e retenção no tórax. Mantenha a base inspecionável. As botas seguem o pé. Confira a cintura, o corretivo da dorsal, ombro e antebraço, punhos e dedos. Nas personagens femininas, mantenha a cena da Cobre de 8 s e os controles individuais, salvo direção diferente.
+- Preserve pan com botão direito, giro, zoom, câmera livre, base, cabelo, argila e malha. Verifique todos esses modos diretamente.
+
+## Revisão antes de entregar
+
+Compare render frontal e referência alinhados, depois a versão anterior e uma identidade diferente do acervo sob a mesma câmera. Inspecione sem cabelo e em argila para detectar rostos ou corpos reciclados. Sem imagem digital acessível, registre os pontos manuais e a incerteza. Nunca apresente DoG como captura automática, ou uma imagem frontal sobreposta como volume resolvido.
+
+Abra as capturas individuais. Confira fundo dos olhos, sorriso, boca sem bordas espúrias, punhos, polegares, indicadores, dedos e perfil baixo do peito do pé. Confira costas, costuras e silhueta durante os movimentos. Corrija defeitos observados dentro do escopo e repita os testes. Cada falha recorrente deve ganhar um teste ou critério de inspeção. Arquivos existentes, contagem de triângulos e distância numérica entre modelos não demonstram qualidade artística.
+
+Entregue o HTML testado, vistas comparáveis, GLB e fontes quando pertinentes. Declare medições manuais, regiões inferidas e diferenças entre HTML e GLB. Deixe explícitos os testes pendentes. Preserve o trabalho sem publicar externamente sem autorização.

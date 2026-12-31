@@ -121,3 +121,8 @@ Este repositório contém o **Female Base Studio V2**, um estúdio interativo 3D
 | `src/engine/soraAnime3DEngine.ts` | Motor 3D procedural contínuo 100% sem emenda da **Sora v1 Anime** (Pose V aberta para cima, olhos côncavos + globos oculares 3D, 5 dedos nas mãos e pés, cabelo curto bob, camiseta preta, moletom até o tornozelo, chinelo em Y e rig vivo facial + braços). |
 | `src/components/SoraAnimeV1Stage.tsx` | Palco Three.js WebGL 3D 360° da **Sora v1 Anime** com sombreamento anime cel-painterly estilo Índigo, shader de íris Genshin e controles de rig ao vivo. |
 | `src/assets/images/character_hair_ref_1796142065326.jpg` | **Folha de referência oficial 3-vistas** (frente, 3/4, perfil) usada como alvo anatômico do rosto e cabelo. |
+
+
+# Projeto Spatial Paint e Atlas
+
+Em tarefas de personagem 3D deste projeto, inclusive continuações e correções, leia e siga [atlas-personagens](atlas/.agents/skills/atlas-personagens/SKILL.md) e os guias vinculados. A referência fornecida comanda a identidade, a cor e as proporções. Reutilize o gerador, as ferramentas de pintura, cabelo, mãos, pés, roupas, rig e animação. Evite repetir cabeças e perfis corporais por conveniência. Preserve o escopo atual do usuário. Essa orientação vale somente para personagens deste projeto.
