@@ -7,7 +7,8 @@
   "name": "atlas-corpo",
   "private": true,
   "scripts": {
-    "build": "cd bases && node build.mjs && cd ../nara && node build.mjs && cd ../modulos && node rostos.mjs",
-    "modulos": "cd modulos && node build.mjs && node integrar.mjs"
+    "build": "cd bases && node build.mjs && cd ../nara && node build.mjs && cd ../modulos && node rostos.mjs && cd ../ayla && node build.mjs",
+    "modulos": "cd modulos && node build.mjs && node integrar.mjs",
+    "ayla": "cd ayla && node build.mjs"
   }
 }

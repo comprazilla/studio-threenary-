@@ -2,6 +2,12 @@
 
 O Atlas compartilha a base paramétrica, o esqueleto e o encaixe de módulos entre personagens. A Nara demonstra como aplicar um desenho próprio, um traje e animações sobre essa base.
 
+## [Ayla · Sentinela do bosque](ayla/)
+
+[HTML interativo](ayla/Ayla.html) · [GLB](ayla/Ayla.glb) · [Fontes portáteis](ayla/Ayla-Fontes.zip) · [19 vistas](ayla/auditoria/prancha.jpg)
+
+![Ayla](ayla/Ayla.jpg)
+
 ## Skill de personagens
 
 Siga a [skill Atlas Personagens](.agents/skills/atlas-personagens/SKILL.md) para criar ou revisar uma personagem. O [pipeline](.agents/skills/atlas-personagens/references/pipeline.md) inclui captura de 19 quadros, conferência do rig e comparação de identidades.
@@ -19,6 +25,7 @@ Dentro de `atlas/`, use Node.js 22 e execute `npm ci` e `npm run build`. Abra o 
 | bases/OrFenn.html | Base externa adaptada |
 | bases/Ametista.html | Encaixe modular sobre o corpo Atlas |
 | modulos/Rostos.html | Seis rostos com e sem cabelo |
+| ayla/Ayla.html | Arqueira, equipamento, cena facial da Cobre e controles de DNA |
 | nara/Nara.html | Traje, quatro controles de DNA, caminhada e aceno |
 
 ## Gerar também a biblioteca de pés e mãos

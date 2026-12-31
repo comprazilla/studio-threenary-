@@ -4,3 +4,8 @@ __pycache__/
 *.glb
 nara/dependencias.json
 /node_modules
+
+!ayla/Ayla.html
+!ayla/Ayla.glb
+ayla/dependencias.json
+ayla/auditoria/revisao-*.json

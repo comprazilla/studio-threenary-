@@ -1,0 +1,67 @@
+{
+  "versao": {
+    "ficha": "8e50c17f35692ac2218bb0270700f2c1a84c972d6efd6514be59d1da5658db97",
+    "html": "8f6c3a1bc5188f37f5463ffcd468be7cd7fd97ec95aece9a0082afd6ff36aeff",
+    "glb": "2d4e8b1869485551494d7ed104c83d8be7e1b6fcc320452582c31a1bde2cc63e",
+    "pontos": "28277f149ea0d787d9d058ff420981dab61f47720eeed46af1a651cd4bd667f1",
+    "capturas": "472318e53c1a1814e13f08d4cbd0439640070b5db1cde2ba1a063529b8b1247a",
+    "comparacao0": "c3d1cb32d8793e14a9f3a90c7345c79cf910aa18117fadac383558322bdb0df2"
+  },
+  "itens": {
+    "identidade": {
+      "quadro": "rosto",
+      "observacao": "Silhueta mais ampla na altura dos olhos, mandíbula afunilada, boca curta e nariz compacto. A vista frontal neutraliza a inclinação do retrato.",
+      "estado": "conferido"
+    },
+    "olhos": {
+      "quadro": "piscada",
+      "observacao": "O olho fecha com linha escura e o outro mantém íris verde e esclera clara. O DoG indica pequeno desvio dos centros, sobretudo no lado esquerdo da imagem.",
+      "estado": "conferido"
+    },
+    "pele": {
+      "quadro": "base",
+      "observacao": "Paleta marfim quente com sombra nas laterais das coxas, clavícula e pescoço. A pele aparece também nos pés e braços.",
+      "estado": "conferido"
+    },
+    "cabelo": {
+      "quadro": "tres-quartos",
+      "observacao": "Franja deslocada, trança na têmpora e raiz alta com volume. A cauda é rígida e tem mechas mais regulares que o desenho.",
+      "estado": "conferido"
+    },
+    "anatomia": {
+      "quadro": "argila",
+      "observacao": "Conferi a cintura, joelhos, ombros e contorno do queixo sem pigmento. A junção da cabeça não é soldada.",
+      "estado": "conferido"
+    },
+    "maos": {
+      "quadro": "mao",
+      "observacao": "Quatro dedos separados e polegar lateral visíveis na palma. A manga termina no punho. O detalhe das pregas é simplificado.",
+      "estado": "conferido"
+    },
+    "pes": {
+      "quadro": "pes",
+      "observacao": "Na base, apoio no chão e silhueta baixa no antepé. No traje, cadarços reposicionados junto à curvatura do cano.",
+      "estado": "conferido"
+    },
+    "rig": {
+      "quadro": "aceno",
+      "observacao": "O cotovelo flexiona e a manga acompanha o aceno. Caminhada conferida na amostra de passo e clipes relidos com GLTFLoader.",
+      "estado": "conferido"
+    },
+    "expressoes": {
+      "quadro": "sorriso",
+      "observacao": "A sequência inclina a cabeça e eleva as comissuras sem faixa branca no lábio. Controle dinâmico exclusivo do HTML.",
+      "estado": "conferido"
+    },
+    "traje": {
+      "quadro": "traje",
+      "observacao": "Gola alta, emblema de folha, peitoral diagonal e bolsa separados visualmente. A bolsa foi deslocada para fora do painel após a inspeção.",
+      "estado": "conferido"
+    },
+    "comparacao": {
+      "quadro": "sem-cabelo",
+      "observacao": "Em comparação com a Eira, olhos mais abertos, mandíbula mais larga, queixo mais pontudo e cintura mais estreita na vista de treino.",
+      "estado": "conferido"
+    }
+  }
+}

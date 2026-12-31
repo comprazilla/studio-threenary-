@@ -1,0 +1,31 @@
+{
+  "nome": "Ayla",
+  "referencia": "Prancha da arqueira verde, enviada na conversa. Centro entre íris (530,348), queixo (539,571). Inclinação da linha dos olhos compensada manualmente.",
+  "estilo": "Fantasia pictórica em planos angulares, castanho, verde floresta, bronze e marfim.",
+  "diferencas": [
+    "Íris verde maçã e olhos mais abertos",
+    "Maxilar largo na altura dos lábios e queixo curto",
+    "Rabo de cavalo alto e trança na têmpora",
+    "Casaco assimétrico com gola alta, ombreiras verdes e folha dourada"
+  ],
+  "escopo": "Personagem completa no Atlas",
+  "preservar": [
+    "Rig Atlas",
+    "Controles de inspeção e DNA",
+    "Cena Cobre"
+  ],
+  "anterior_glb": "",
+  "inferido": [
+    "Anatomia sob a roupa",
+    "Perfil, nuca, costas e fixação do arco"
+  ],
+  "limites": [
+    "O cabelo acompanha a cabeça sem simulação de fios",
+    "Expressões e molas no HTML",
+    "Possíveis interseções entre camadas e pescoço sobreposto"
+  ],
+  "html": "Ayla.html",
+  "glb": "Ayla.glb",
+  "pontos": "referencia.json",
+  "auditoria": "auditoria"
+}

@@ -1,0 +1,26 @@
+{
+  "ossos_exigidos": 79,
+  "clipes": [
+    "Acenar",
+    "Caminhar"
+  ],
+  "malhas": 14,
+  "versao": {
+    "ficha": "8e50c17f35692ac2218bb0270700f2c1a84c972d6efd6514be59d1da5658db97",
+    "html": "8f6c3a1bc5188f37f5463ffcd468be7cd7fd97ec95aece9a0082afd6ff36aeff",
+    "glb": "2d4e8b1869485551494d7ed104c83d8be7e1b6fcc320452582c31a1bde2cc63e",
+    "pontos": "28277f149ea0d787d9d058ff420981dab61f47720eeed46af1a651cd4bd667f1",
+    "capturas": "472318e53c1a1814e13f08d4cbd0439640070b5db1cde2ba1a063529b8b1247a",
+    "comparacao0": "c3d1cb32d8793e14a9f3a90c7345c79cf910aa18117fadac383558322bdb0df2"
+  },
+  "quadros": 19,
+  "distancia_normalizada": {
+    "exemplo-eira.json": 0.065815
+  },
+  "revisao_pendente": [],
+  "limites": [
+    "O cabelo acompanha a cabeça sem simulação de fios",
+    "Expressões e molas no HTML",
+    "Possíveis interseções entre camadas e pescoço sobreposto"
+  ]
+}
