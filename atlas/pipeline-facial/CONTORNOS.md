@@ -12,3 +12,7 @@ Use a convenção de coordenadas do CADERNO, seção 1. Nesta rota os dados de p
 6. Informe rig e sombra como no caderno. Forneça tinta.js autoral com a função tinta() retornando map e uv(x,y,z,m). Os materiais 0 a 5 designam face, superfície ocular, crânio, orelha anterior, pescoço e orelha posterior. Restrinja o pigmento às ilhas apropriadas. O módulo opcional ajustes.py recebe os pontos refinados para compensações locais. Sem ele, não há compensações. Ambos os módulos são código de confiança.
 
 O caso Violeta preserva os traçados, UV e ajustes daquela personagem para reprodução. Não leve os seus arquivos autorais para outra identidade. Se o gerador detectar vértices inesperados, verifique cruzamentos entre os traçados e as bordas antes de aumentar a resolução.
+
+## Pálpebras móveis
+
+Para globos e piscada simétrica ou independente, veja [AJUSTE.md](AJUSTE.md). A decisão aberturas_reais descreve cavidades exigidas na base bruta. As ilhas oculares são removidas posteriormente pelo ajuste.

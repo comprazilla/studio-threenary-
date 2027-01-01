@@ -22,7 +22,10 @@ D.f.forEach((f,i)=>f.forEach(j=>{
  skin.push(0,1,0,0);weights.push(k,1-k,0,0)
 }))
 G.setAttribute('uv',new T.Float32BufferAttribute(uv,2));G.setAttribute('skinIndex',new T.Uint16BufferAttribute(skin,4));G.setAttribute('skinWeight',new T.Float32BufferAttribute(weights,4))
+import {morfes,facial} from "./facial.js"
+morfes(G,D)
 G=mergeVertices(G,1e-5)
+if(D.morfes)G.morphAttributes.position.forEach((a,i)=>a.name=Object.keys(D.morfes)[i])
 const paint=new T.MeshStandardMaterial({map:tex.map,vertexColors:true,roughness:1}),clay=new T.MeshStandardMaterial({color:0xbfb6a9,roughness:1}),flat=clay.clone();flat.flatShading=true
 const head=new T.SkinnedMesh(G,paint),neck=new T.Bone(),pivot=new T.Bone()
 neck.name='Pescoço';pivot.name='Cabeça';head.name='@NOME@';neck.add(pivot);pivot.position.y=384-py;head.add(neck);head.bind(new T.Skeleton([neck,pivot]));scene.add(head)
@@ -32,12 +35,13 @@ import {barba} from './barba.js'
 const beard=barba(D);pivot.add(beard);let show=true
 if(!dna.barba)B[11].hidden=true
 function draw(){r.render(scene,cam)}
-function style(i){mode=i;beard.visible=i===0&&show;head.material=[paint,clay,flat,clay][i];wire.visible=i===3;B.slice(0,4).forEach((b,j)=>b.classList.toggle('on',i===j));if(i===3)move(false);draw()}
+const faceMode=facial(D,head,pivot,py,tex,clay,draw)
+function style(i){faceMode(i);mode=i;beard.visible=i===0&&show;head.material=[paint,clay,flat,clay][i];wire.visible=i===3;B.slice(0,4).forEach((b,j)=>b.classList.toggle('on',i===j));if(i===3)move(false);draw()}
 function move(on){if(on&&mode===3)style(1);moving=on;B[9].classList.toggle('on',on);if(!on){pivot.rotation.set(0,0,0);draw()}}
 function view(a){cam.position.set(1050*Math.sin(a),0,1050*Math.cos(a));orbit.target.set(0,0,0);cam.zoom=1;cam.updateProjectionMatrix();orbit.update();draw()}
 function resize(){let [a,b,c]=dna.camera||[468,306,378];let w=innerWidth,h=innerHeight,s=Math.max(a,b*h/w,c*h/Math.max(50,h-170));cam.top=s;cam.bottom=-s;cam.left=-s*w/h;cam.right=-cam.left;cam.updateProjectionMatrix();r.setSize(w,h);draw()}
 async function save(){
- move(false);style(0);let group=new T.Group();group.scale.setScalar(scale);group.add(head);let data=await new GLTFExporter().parseAsync(group,{binary:true});scene.add(head);draw()
+ move(false);faceMode(-1);style(0);let group=new T.Group();group.scale.setScalar(scale);group.add(head);let data=await new GLTFExporter().parseAsync(group,{binary:true});scene.add(head);draw()
  let copy=await new GLTFLoader().parseAsync(data,'');window.restore=()=>{scene.remove(head);copy.scene.scale.setScalar(1/scale);scene.add(copy.scene);view(-.72)}
  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data]));a.download='@NOME@.glb';a.click()
 }

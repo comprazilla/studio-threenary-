@@ -11,7 +11,7 @@ O agente lê a imagem. O programa escolhe a técnica a partir das respostas do a
 | Campo | Pergunta concreta |
 |---|---|
 | assimetria_estrutural | A diferença entre lados muda o volume ou a silhueta a ponto de impedir o espelhamento? Desconsidere sombras, cabelo e tatuagem. |
-| aberturas_reais | A prova exige cavidades abertas, boca articulada ou pálpebras móveis separadas? As duas rotas atuais produzem superfícies fechadas para estudo. |
+| aberturas_reais | A prova exige cavidades abertas na malha bruta ou boca articulada? Para globos móveis com remoção posterior da ilha ocular, use palpebra_com_borda e consulte [AJUSTE.md](AJUSTE.md). |
 | palpebra_com_borda | A identidade depende de a borda do olho coincidir com um percurso específico na malha? Compare os cantos e a abertura sobre a íris. Um olho pequeno também pode exigir essa borda. |
 | arestas_guiadas | Alguma linha precisa virar aresta contínua para manter um plano? Trace o caminho da asa nasal, da boca ou da quina malar. Uma mudança só de pigmento pede pintura. |
 | secoes_continuas | É possível descrever fielmente a forma por larguras e profundidades em cortes sucessivos, mais relevos locais? Teste na altura dos olhos, base nasal e ângulo da mandíbula. |

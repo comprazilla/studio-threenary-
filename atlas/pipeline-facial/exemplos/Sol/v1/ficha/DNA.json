@@ -1,0 +1,37 @@
+{
+ "decisao": {
+  "palpebra_com_borda": true,
+  "arestas_guiadas": true,
+  "secoes_continuas": false,
+  "assimetria_estrutural": false,
+  "aberturas_reais": false,
+  "evidencias": {
+   "olhos": "Pálpebra superior precisa acompanhar o arco dos olhos amendoados e cobrir a parte alta da íris de cerca de 55 px.",
+   "nariz": "Ponte côncava recua até x1313 e ponta avança a x1260 no perfil.",
+   "mandibula": "Queixo arredondado em x1350 no perfil, linha de mandíbula inclinada e base frontal estreita."
+  }
+ },
+ "nome": "Sol",
+ "amostras": {},
+ "origem": "Leitura manual. Frente sem cabelo da terceira prancha alinhada à primeira pela linha dos olhos. Eixo frontal original 584. Escala 0,68. Perfil z=(1610-X)*0,68 com alinhamento vertical por marcos. Segunda prancha para o corte de cabelo.",
+ "inferido": [
+  "dorso das orelhas",
+  "nuca das mechas",
+  "escala física",
+  "volume em três quartos"
+ ],
+ "frente": {},
+ "cores": {
+  "pele": "",
+  "luz": "",
+  "sombra": "",
+  "boca": "",
+  "iris": "",
+  "esclera": ""
+ },
+ "profundidade": {},
+ "rig": [],
+ "sombra": [],
+ "pintura": [],
+ "barba": false
+}

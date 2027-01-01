@@ -72,7 +72,7 @@ def validar(p,d):
             exigir(re.fullmatch('#[a-fA-F0-9]{6}',d['cores'][k]),'Falta cor '+k)
     exigir(not d['barba'] or (p/'barba.js').is_file(),'Crie barba.js específico ou use barba=false')
 
-def executar(p,d,controle):
+def executar(p,d,controle,identidade=None):
     nome=d['nome']
     pasta=p/'versoes'
     pasta.mkdir(exist_ok=True)
@@ -95,6 +95,11 @@ def executar(p,d,controle):
     def run(*args):
         subprocess.run(args,cwd=out,check=True)
     run(sys.executable,'forma.py')
+    if d.get('ajuste'):
+        exigir(rota=='contornos','Ajuste requer contornos')
+        from ajustar import executar_ajuste
+        (out/'forma.json').rename(out/'bruta.json')
+        executar_ajuste(out,identidade)
     mesh=json.loads((out/'forma.json').read_text())
     v=np.array(mesh['v'])
     if controle:
@@ -125,10 +130,11 @@ def executar(p,d,controle):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    ap.add_argument('acao',choices=['orientar','iniciar','assistir','validar','gerar','rodar'])
+    ap.add_argument('acao',choices=['ajustar','orientar','iniciar','assistir','validar','gerar','rodar'])
     ap.add_argument('pasta',type=Path)
     ap.add_argument('--imagem',type=Path)
     ap.add_argument('--controle',type=Path,help='forma.json de outra identidade, só para comparação')
+    ap.add_argument('--identidade',type=Path,help='DNA.json de outra identidade de contornos, só para auditoria')
     args=ap.parse_args();p=args.pasta.resolve()
     if args.acao=='iniciar':
         p.mkdir(parents=True,exist_ok=False)
@@ -139,6 +145,11 @@ def main():
         print('Preencha',p/'DNA.json');return
     d=json.loads((p/'DNA.json').read_text())
     rota,motivo=decisao.decidir(d)
+    if args.acao=='ajustar':
+        exigir(rota=='contornos','Ajuste ocular requer contornos explícitos')
+        from ajustar import executar_ajuste
+        executar_ajuste(p,args.identidade)
+        return
     print(rota,motivo)
     if args.acao=='orientar':
         m=nova(d['nome'])
@@ -159,7 +170,7 @@ def main():
             salvar(p/'proposta.json',d)
             return
     validar(p,d)
-    if args.acao in ('gerar','rodar'):executar(p,d,args.controle)
+    if args.acao in ('gerar','rodar'):executar(p,d,args.controle,args.identidade)
     else:print('Ficha validada')
 if __name__=='__main__':
     try:main()

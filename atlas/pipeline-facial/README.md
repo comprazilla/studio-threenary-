@@ -4,6 +4,12 @@
 
 Este pipeline é para o agente que recebe a referência. O usuário pode mandar só a imagem e o pedido. O agente identifica o escopo, mede a arte, registra as inferências, roda o processo e revisa o resultado. O objetivo é conseguir reconhecer a pessoa com a barba, o cabelo e a pintura desligados.
 
+## [Sol · três versões do rosto ao cabelo pintado](../pipeline-facial/exemplos/Sol/)
+
+[Visor v1.2](../pipeline-facial/exemplos/Sol/v1.2/Sol-v1.2.html) · [GLB](../pipeline-facial/exemplos/Sol/v1.2/Sol-v1.2.glb) · [Como construir o cabelo](../CABELO.md) · [Ajuste facial](../pipeline-facial/AJUSTE.md)
+
+![Sol de cima e de frente](../pipeline-facial/exemplos/Sol/v1.2/Coroa.jpg)
+
 ## Instrução curta para outra sessão
 
 > Leia o README e o CADERNO deste pacote. Crie uma pasta nova com fluxo.py iniciar. Comece a cabeça vazia. Leia a referência atual antes de abrir exemplos. Preencha as medidas, planos e cores por conta própria. Use rodar para produzir a primeira prova. Confira em argila a frente, três quartos, perfil, nuca e pescoço em movimento. Corrija os volumes antes de finalizar a pintura. Compare com outra identidade, reabra o GLB e entregue a prancha, o HTML, as fontes e as limitações. Não transfira traços de outro personagem para preencher lacunas. Use o Atlas para as demais partes somente quando solicitadas.
@@ -66,3 +72,7 @@ O corpo paramétrico, o rig completo e as roupas continuam no Atlas. Para integr
 Execute `python testes.py` para conferir a recusa da ficha vazia, o cálculo independente do vão ocular e da inclinação, a resposta a uma mudança de marco, a preservação da escala manual e a rejeição da borda de orelha aberta. Os quatro comandos de reprodução acima exercitam o processamento completo.
 
 A pasta provas contém as pranchas e os relatórios desta execução. A reconstrução completa usou a receita autoral da personagem e coincidiu byte por byte com a malha, a imagem de frente e o GLB originais neste ambiente. Versões diferentes de renderizador podem mudar o binário. A reprodução assistida usa medidas da mesma personagem sem os módulos de acabamento.
+
+## Ajuste facial 1.1
+
+Leia [AJUSTE.md](AJUSTE.md) para marcos 2D, comparação de identidade, controles de olhos e expressões e provas após a exportação.

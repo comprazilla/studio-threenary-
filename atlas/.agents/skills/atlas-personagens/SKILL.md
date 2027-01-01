@@ -39,3 +39,11 @@ Compare render frontal e referência alinhados, depois a versão anterior e uma 
 Abra as capturas individuais. Confira fundo dos olhos, sorriso, boca sem bordas espúrias, punhos, polegares, indicadores, dedos e perfil baixo do peito do pé. Confira costas, costuras e silhueta durante os movimentos. Corrija defeitos observados dentro do escopo e repita os testes. Cada falha recorrente deve ganhar um teste ou critério de inspeção. Arquivos existentes, contagem de triângulos e distância numérica entre modelos não demonstram qualidade artística.
 
 Entregue o HTML testado, vistas comparáveis, GLB e fontes quando pertinentes. Declare medições manuais, regiões inferidas e diferenças entre HTML e GLB. Deixe explícitos os testes pendentes. Preserve o trabalho sem publicar externamente sem autorização.
+
+## Ajuste de identidade e expressões
+
+Para contornos com olhos independentes, leia [Ajuste facial](../../../pipeline-facial/AJUSTE.md). Compare a versão anterior e os traços manuais com a mesma câmera. Registre divergências por vista. Use os marcos 2D de MediaPipe ou GNM como diagnóstico quando úteis. Preserve a identidade da prancha. Teste piscada intermediária, olhar, sorriso, giro e reabertura do GLB antes de aprovar.
+
+## Cabelo pintado em camadas
+
+Para cabelo com rede e faixas, siga [Cabelo pintado](../../../CABELO.md). Preserve o rosto conferido. Redesenhe implantação, risca, trajetórias e paleta a partir da referência atual. Capture também o topo. Confira a cobertura da coroa e da nuca, o retorno das pontas e as raízes fixas após exportar.

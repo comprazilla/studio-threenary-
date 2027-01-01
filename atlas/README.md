@@ -2,6 +2,12 @@
 
 O Atlas compartilha a base paramétrica, o esqueleto e o encaixe de módulos entre personagens. A Nara demonstra como aplicar um desenho próprio, um traje e animações sobre essa base.
 
+## [Sol · três versões do rosto ao cabelo pintado](pipeline-facial/exemplos/Sol/)
+
+[Visor v1.2](pipeline-facial/exemplos/Sol/v1.2/Sol-v1.2.html) · [GLB](pipeline-facial/exemplos/Sol/v1.2/Sol-v1.2.glb) · [Como construir o cabelo](CABELO.md) · [Ajuste facial](pipeline-facial/AJUSTE.md)
+
+![Sol de cima e de frente](pipeline-facial/exemplos/Sol/v1.2/Coroa.jpg)
+
 ## [Ayla · Sentinela do bosque](ayla/)
 
 [HTML interativo](ayla/Ayla.html) · [GLB](ayla/Ayla.glb) · [Fontes portáteis](ayla/Ayla-Fontes.zip) · [19 vistas](ayla/auditoria/prancha.jpg)

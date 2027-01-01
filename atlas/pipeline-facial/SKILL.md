@@ -11,3 +11,5 @@ Leia README.md e CADERNO.md neste diretório. Execute as etapas de leitura, gera
 Inicie uma pasta vazia com fluxo.py iniciar antes de consultar exemplos. Use rodar para obter a primeira prova. Compare com a referência e outra identidade próxima, revise em argila e cor, refine em versão nova e confira o relatório, o movimento e o GLB reaberto. Registre a incerteza das vistas ausentes e as limitações de expressão e animação. Não use as receitas do Cinza como base de outro rosto. Para uma continuação da mesma identidade preserve as regiões aprovadas.
 
 Se a anatomia pedir assimetria estrutural ou outra topologia, adapte o motor ou use a ferramenta adequada do Atlas. Documente qual método foi usado. Consulte o fluxo de corpo completo do projeto apenas se estiver em escopo.
+
+Para marcos, globos independentes e piscada, siga [Ajuste facial 1.1](AJUSTE.md).

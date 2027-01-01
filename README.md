@@ -6,6 +6,12 @@ O Atlas reúne o gerador de corpos paramétricos, as bibliotecas de partes, o ri
 
 ![Violeta e Cinza, da pintura à malha e à reabertura do GLB](atlas/pipeline-facial/Rotas.jpg)
 
+## [Sol · três versões do rosto ao cabelo pintado](atlas/pipeline-facial/exemplos/Sol/)
+
+[Visor v1.2](atlas/pipeline-facial/exemplos/Sol/v1.2/Sol-v1.2.html) · [GLB](atlas/pipeline-facial/exemplos/Sol/v1.2/Sol-v1.2.glb) · [Como construir o cabelo](atlas/CABELO.md) · [Ajuste facial](atlas/pipeline-facial/AJUSTE.md)
+
+![Sol de cima e de frente](atlas/pipeline-facial/exemplos/Sol/v1.2/Coroa.jpg)
+
 ## [Elfa de olhos azuis](atlas/pipeline-facial/exemplos/Elfa/)
 
 [Visor 3D](atlas/pipeline-facial/exemplos/Elfa/Elfa.html) · [GLB](atlas/pipeline-facial/exemplos/Elfa/Elfa.glb) · [Inspeção](atlas/pipeline-facial/provas/Elfa.jpg)

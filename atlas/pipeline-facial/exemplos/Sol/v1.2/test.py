@@ -1,0 +1,27 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--enable-unsafe-swiftshader','--use-angle=swiftshader'])
+ t=b.new_page(viewport={'width':690,'height':720})
+ t.on('pageerror',lambda e:print(str(e)[:150]))
+ t.set_content(Path('Sol-v1.2.html').read_text())
+ t.add_style_tag(content='header,footer{display:none}')
+ t.evaluate("document.getElementById('topo').click()");t.screenshot(path="Topo.png")
+ for n,a in enumerate([0,.8,1.57,3.14,-1.57,-.72]):
+  t.evaluate(f'test(0,{a})');t.screenshot(path=f'vista{n}.png')
+ t.evaluate('test(0,0)')
+ t.mouse.move(115,210)
+ t.mouse.move(540,268)
+ t.wait_for_function('balanco().some(a=>Math.abs(a[0])>.05)',timeout=6000)
+ print('Balanço',t.evaluate('balanco()'),flush=True)
+ t.wait_for_function('balanco().every(a=>a.every(x=>x===0))',timeout=25000)
+ t.evaluate('document.querySelectorAll("button")[11].click()');t.screenshot(path='SemCabelo.png')
+ t.evaluate('document.querySelectorAll("button")[11].click();test(1,-.65);document.querySelectorAll("button")[9].click()')
+ t.wait_for_timeout(540);t.screenshot(path='Giro.png')
+ t.evaluate('document.querySelectorAll("button")[9].click();test(3,0)')
+ t.screenshot(path='Malha.png')
+ t.evaluate('test(0,0);poseFacial("Sorriso",.7);poseFacial("Olhar",.65)')
+ t.screenshot(path='Sorriso.png')
+ with t.expect_download(timeout=90000) as d:t.evaluate('document.querySelectorAll("button")[10].click()')
+ d.value.save_as('Sol-v1.2.glb')
+ t.evaluate('restore()');t.screenshot(path='Reaberto.png')

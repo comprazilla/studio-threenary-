@@ -47,3 +47,15 @@ for t in [-.39,.39]:
  from scipy.spatial.transform import Rotation
  pivot=[0,384-json.load(open('DNA.json'))['rig'][0],0]
  check(orig+weights[:,None]*(Rotation.from_euler('YX',[t,.105]).apply(orig-pivot)+pivot-orig))
+if 'morfes' in d:
+ names=j['meshes'][0]['extras']['targetNames']
+ assert set(names)==set(d['morfes'])
+ for name,target in zip(names,p['targets'],strict=True):
+  delta=read(target['POSITION'])
+  assert np.allclose(delta[idx],np.array(d['morfes'][name])[f]*[1,-1,1],atol=.0001)
+ assert sum(set(mesh.get('extras',{}).get('targetNames',[]))=={'left','right','up','down'} for mesh in j['meshes'])==2
+ blink=np.array(d['morfes']['blink_L'])+np.array(d['morfes']['blink_R'])
+ for t in [.5,.98,1.]:
+  print('Piscada',t)
+  check(v+t*blink)
+ print('Morfes conferidos',names)
