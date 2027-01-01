@@ -16,7 +16,7 @@ Siga a [skill Atlas Personagens](.agents/skills/atlas-personagens/SKILL.md) para
 
 ## Pipeline facial v2
 
-Antes de construir uma cabeça nova, [registre as evidências da referência e escolha a topologia](pipeline-facial/ESCOLHA.md). Consulte o [manual de execução](pipeline-facial/README.md) para instalar as dependências e reproduzir os dois exemplos. O estudo isolado tem um rig cervical de dois ossos. Use a auditoria do corpo completo depois da integração.
+Antes de construir uma cabeça nova, [registre as evidências da referência e escolha a topologia](pipeline-facial/ESCOLHA.md). Consulte o [manual de execução](pipeline-facial/README.md) para instalar as dependências e reproduzir os estudos, incluindo a [Elfa](pipeline-facial/exemplos/Elfa/). O estudo isolado tem um rig cervical de dois ossos. Use a auditoria do corpo completo depois da integração.
 
 ## Construção
 

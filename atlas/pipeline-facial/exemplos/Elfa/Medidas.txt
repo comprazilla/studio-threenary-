@@ -1,0 +1,5 @@
+Largura com orelhas · guia 838 · malha 837.1
+Largura do crânio · guia 368 · malha 367.1
+Largura do olho · guia 86 · malha 86.0
+Altura do olho · guia 44 · malha 44.0
+Coroa ao queixo · guia 523 · malha 522.3

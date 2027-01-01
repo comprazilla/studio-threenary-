@@ -29,6 +29,19 @@ def molde():
 
 def conferir(p,d):
     f,z=d['frente'],d['profundidade']
+    if d.get('construcao')=='contornos-secionais':
+        if not (p/'escultura.py').is_file():raise ValueError('Falta escultura.py da receita por seções de orelha')
+        campos_necessarios=molde()['frente']
+        for k in campos_necessarios:
+            if not f.get(k):raise ValueError('Falta frente.'+k)
+        for k in ('face','posterior','tangente','pescoco','pinceladas_X_Y_raioX_raioY_Z','secoesOrelha_X_topo_base_Z_relevo'):
+            if not z.get(k):raise ValueError('Falta profundidade.'+k)
+    else:
+        conferir_padrao(f,z)
+    conferir_comum(p,d,f,z)
+
+def conferir_padrao(f,z):
+    d={'frente':f,'profundidade':z}
     for grupo,campos in molde().items():
         for k in campos:
             if not d[grupo].get(k):raise ValueError(f'Contornos • falta {grupo}.{k}')
@@ -37,6 +50,8 @@ def conferir(p,d):
     igual(f['contorno'],z['tangente'])
     igual(z['orelha'],z['helice'],z['borda'])
     igual(f['contorno'][z['corte']+1:],z['submento'],z['garganta'])
+def conferir_comum(p,d,f,z):
+    if len(f['contorno'])!=len(z['tangente']):raise ValueError('Confira a curva temporal')
     a,b=f['palpebraSuperior'],f['palpebraInferior']
     if a[0]!=b[0] or a[-1]!=b[-1]:raise ValueError('As duas pálpebras devem compartilhar os cantos')
     if not (p/'tinta.js').is_file():raise ValueError('Forneça tinta.js para as ilhas UV de contornos')

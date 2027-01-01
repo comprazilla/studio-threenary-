@@ -6,6 +6,10 @@ O Atlas reúne o gerador de corpos paramétricos, as bibliotecas de partes, o ri
 
 ![Violeta e Cinza, da pintura à malha e à reabertura do GLB](atlas/pipeline-facial/Rotas.jpg)
 
+## [Elfa de olhos azuis](atlas/pipeline-facial/exemplos/Elfa/)
+
+[Visor 3D](atlas/pipeline-facial/exemplos/Elfa/Elfa.html) · [GLB](atlas/pipeline-facial/exemplos/Elfa/Elfa.glb) · [Inspeção](atlas/pipeline-facial/provas/Elfa.jpg)
+
 ## Por onde começar
 
 | Objetivo | Caminho |
@@ -40,6 +44,7 @@ python -m pip install -r requirements.txt
 npm ci
 python -m playwright install chromium
 python testes.py
+python fluxo.py rodar exemplos/Elfa
 python fluxo.py rodar exemplos/Violeta
 python fluxo.py gerar exemplos/Cinza
 ```

@@ -72,4 +72,13 @@ class Teste(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'cantos'):
             validar(p,d)
 
+    def test_elfa(self):
+        p=ROOT/'exemplos/Elfa'
+        d=json.loads((p/'DNA.json').read_text())
+        self.assertEqual(decisao.decidir(d)[0],'contornos')
+        validar(p,d)
+        d['profundidade']['secoesOrelha_X_topo_base_Z_relevo']=[]
+        with self.assertRaisesRegex(ValueError,'secoesOrelha'):
+            validar(p,d)
+
 if __name__=='__main__':unittest.main()

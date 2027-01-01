@@ -84,7 +84,8 @@ def executar(p,d,controle):
     salvar(out/'escolha.json',dict(rota=rota,motivo=motivo,evidencias=d['decisao']['evidencias']))
     autor=['barba.js']
     if rota=='contornos':
-        shutil.copyfile(out/'contornos.py',out/'forma.py')
+        fonte=p/'escultura.py' if d.get('construcao')=='contornos-secionais' else out/'contornos.py'
+        shutil.copyfile(fonte,out/'forma.py')
         autor+=['ajustes.py','tinta.js']
     else:autor+=['pigmento.js']
     for arq in autor:

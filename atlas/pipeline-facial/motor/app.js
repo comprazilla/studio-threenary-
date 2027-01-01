@@ -35,7 +35,7 @@ function draw(){r.render(scene,cam)}
 function style(i){mode=i;beard.visible=i===0&&show;head.material=[paint,clay,flat,clay][i];wire.visible=i===3;B.slice(0,4).forEach((b,j)=>b.classList.toggle('on',i===j));if(i===3)move(false);draw()}
 function move(on){if(on&&mode===3)style(1);moving=on;B[9].classList.toggle('on',on);if(!on){pivot.rotation.set(0,0,0);draw()}}
 function view(a){cam.position.set(1050*Math.sin(a),0,1050*Math.cos(a));orbit.target.set(0,0,0);cam.zoom=1;cam.updateProjectionMatrix();orbit.update();draw()}
-function resize(){let w=innerWidth,h=innerHeight,s=Math.max(468,306*h/w,378*h/Math.max(50,h-170));cam.top=s;cam.bottom=-s;cam.left=-s*w/h;cam.right=-cam.left;cam.updateProjectionMatrix();r.setSize(w,h);draw()}
+function resize(){let [a,b,c]=dna.camera||[468,306,378];let w=innerWidth,h=innerHeight,s=Math.max(a,b*h/w,c*h/Math.max(50,h-170));cam.top=s;cam.bottom=-s;cam.left=-s*w/h;cam.right=-cam.left;cam.updateProjectionMatrix();r.setSize(w,h);draw()}
 async function save(){
  move(false);style(0);let group=new T.Group();group.scale.setScalar(scale);group.add(head);let data=await new GLTFExporter().parseAsync(group,{binary:true});scene.add(head);draw()
  let copy=await new GLTFLoader().parseAsync(data,'');window.restore=()=>{scene.remove(head);copy.scene.scale.setScalar(1/scale);scene.add(copy.scene);view(-.72)}

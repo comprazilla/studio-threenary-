@@ -26,12 +26,17 @@ npm ci
 python -m playwright install chromium
 ```
 
+## [Elfa de olhos azuis](exemplos/Elfa/)
+
+A Elfa é uma segunda aplicação da rota de contornos. Sua receita própria preserva o desenho das pálpebras e as seções alongadas das orelhas. [Ver inspeção](provas/Elfa.jpg).
+
 ## Reproduzir as provas
 
 ```bash
 python fluxo.py rodar exemplos/Leitura
 python fluxo.py gerar exemplos/Cinza
 python fluxo.py rodar exemplos/Violeta
+python fluxo.py rodar exemplos/Elfa
 ```
 
 Cada execução gera uma pasta própria em `versoes/`. O caminho sai no terminal. Abra primeiro `Inspecao.jpg`, depois o HTML offline. Confirme no relatório que a etapa técnica terminou. Uma versão interrompida pode conter arquivos parciais. A pasta sem relatório final não está validada.
@@ -58,6 +63,6 @@ O corpo paramétrico, o rig completo e as roupas continuam no Atlas. Para integr
 
 ## Testes locais
 
-Execute `python testes.py` para conferir a recusa da ficha vazia, o cálculo independente do vão ocular e da inclinação, a resposta a uma mudança de marco, a preservação da escala manual e a rejeição da borda de orelha aberta. Os três comandos de reprodução acima exercitam o processamento completo.
+Execute `python testes.py` para conferir a recusa da ficha vazia, o cálculo independente do vão ocular e da inclinação, a resposta a uma mudança de marco, a preservação da escala manual e a rejeição da borda de orelha aberta. Os quatro comandos de reprodução acima exercitam o processamento completo.
 
-A pasta provas contém as duas pranchas e os relatórios desta execução. A reconstrução completa usou a receita autoral da personagem e coincidiu byte por byte com a malha, a imagem de frente e o GLB originais neste ambiente. Versões diferentes de renderizador podem mudar o binário. A reprodução assistida usa medidas da mesma personagem sem os módulos de acabamento.
+A pasta provas contém as pranchas e os relatórios desta execução. A reconstrução completa usou a receita autoral da personagem e coincidiu byte por byte com a malha, a imagem de frente e o GLB originais neste ambiente. Versões diferentes de renderizador podem mudar o binário. A reprodução assistida usa medidas da mesma personagem sem os módulos de acabamento.
