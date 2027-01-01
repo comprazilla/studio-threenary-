@@ -1,12 +1,24 @@
-# Studio Threenary · Atlas
+# Atlas · personagens 3D
 
-[**Atlas**](atlas/) é o motor principal de personagens 3D do Studio Threenary. O DNA define proporções, postura e volumes. O gerador recalcula a malha e as articulações e permite exportar o resultado em GLB.
+O Atlas reúne o gerador de corpos paramétricos, as bibliotecas de partes, o rig, as ferramentas de pintura e o pipeline facial. A imagem de cada personagem orienta a anatomia e a cor. O mesmo conjunto de ferramentas permite construir identidades diferentes.
 
-![Nara em três vistas](atlas/nara/Nara.jpg)
+[Guia do motor](atlas/README.md) · [Pipeline facial](atlas/pipeline-facial/README.md) · [Pacote para o Dot](atlas/Atlas-Personagens.zip) · [Regras de criação](AGENTS.md)
 
-## Começar
+![Violeta e Cinza, da pintura à malha e à reabertura do GLB](atlas/pipeline-facial/Rotas.jpg)
 
-Com Node.js 22, rode na raiz do repositório
+## Por onde começar
+
+| Objetivo | Caminho |
+|---|---|
+| Abrir um exemplo completo | Baixe [Ayla.html](atlas/ayla/Ayla.html) e abra localmente em um navegador com WebGL 2. [GLB](atlas/ayla/Ayla.glb) · [19 vistas](atlas/ayla/auditoria/prancha.jpg) |
+| Ajustar corpo e postura | [Guia do corpo](atlas/bases/GUIA.md) · [Perfis de DNA](atlas/bases/dna/) |
+| Estudar o traje e o movimento | [Nara](atlas/nara/LEIA-ME.md) |
+| Trabalhar com mãos, pés e rostos | [Módulos](atlas/modulos/LEIA-ME.md) · [Rostos](atlas/modulos/ROSTOS.md) |
+| Criar um rosto por referência | [Escolha da topologia](atlas/pipeline-facial/ESCOLHA.md) · [Contornos](atlas/pipeline-facial/CONTORNOS.md) · [Anéis](atlas/pipeline-facial/CADERNO.md) |
+
+## Compilar o Atlas
+
+Use Node.js 22 ou posterior. Execute na raiz do repositório.
 
 ```sh
 cd atlas
@@ -14,6 +26,30 @@ npm ci
 npm run build
 ```
 
-Abra `bases/Corpo.html` para editar um personagem ou `nara/Nara.html` para testar a personagem vestida. Os visualizadores compilados funcionam offline com WebGL 2.
+Abra `bases/Corpo.html` ou `nara/Nara.html`. Para regenerar a biblioteca de extremidades, consulte a [construção dos módulos](atlas/README.md).
 
-[Guia do Atlas](atlas/README.md) · [Perfis de DNA](atlas/bases/dna/) · [Nara](atlas/nara/LEIA-ME.md) · [Studio e estudos anteriores](space-painted-2.5.3d/)
+## Reproduzir os estudos faciais
+
+O pipeline é um pacote independente dentro do Atlas. Use Python 3.12, Node.js e Chromium. No Linux, a partir da raiz, execute
+
+```sh
+cd atlas/pipeline-facial
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+npm ci
+python -m playwright install chromium
+python testes.py
+python fluxo.py rodar exemplos/Violeta
+python fluxo.py gerar exemplos/Cinza
+```
+
+Cada execução cria uma pasta em `versoes/` com HTML, GLB, vistas de inspeção e relatório. Confira as provas de [Violeta](atlas/pipeline-facial/provas/Violeta.jpg) e [Cinza](atlas/pipeline-facial/provas/Cinza.jpg). A rota de contornos acompanha traçados que precisam coincidir com arestas. A rota por anéis organiza o volume por seções transversais. A decisão depende de medidas e observações registradas pelo agente.
+
+O estudo facial tem dois ossos e olhos e boca estáticos. A animação de demonstração é executada no HTML. Integrar o rosto ao corpo articulado exige adaptar a borda cervical e transferir os pesos. A aprovação artística requer conferir a referência.
+
+## Nova identidade
+
+Dentro de `atlas/pipeline-facial`, rode `python fluxo.py iniciar estudos/Nova --imagem retrato.png`. Preencha a origem e as evidências de olhos, nariz e mandíbula. Execute `python fluxo.py orientar estudos/Nova` e siga o guia indicado. Os exemplos servem para testar o motor. Comece cada identidade com uma ficha vazia.
+
+[Créditos e licenças dos recursos](atlas/README.md) · [Three.js](atlas/THREE-LICENSE)

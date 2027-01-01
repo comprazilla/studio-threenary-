@@ -14,6 +14,10 @@ Siga a [skill Atlas Personagens](.agents/skills/atlas-personagens/SKILL.md) para
 
 [Como usar](Como-usar.md) · [Pacote portátil para o Dot](Atlas-Personagens.zip)
 
+## Pipeline facial v2
+
+Antes de construir uma cabeça nova, [registre as evidências da referência e escolha a topologia](pipeline-facial/ESCOLHA.md). Consulte o [manual de execução](pipeline-facial/README.md) para instalar as dependências e reproduzir os dois exemplos. O estudo isolado tem um rig cervical de dois ossos. Use a auditoria do corpo completo depois da integração.
+
 ## Construção
 
 Dentro de `atlas/`, use Node.js 22 e execute `npm ci` e `npm run build`. Abra o HTML desejado no navegador. Repita o build após alterar os fontes.

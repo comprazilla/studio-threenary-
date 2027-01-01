@@ -1,15 +1,9 @@
-# Atlas Personagens
+# Atlas para o Dot e outros agentes
 
-Neste projeto, a orientação está em AGENTS.md e a skill em atlas/.agents/skills/atlas-personagens. Para usar em outro projeto com Codex, copie a pasta atlas-personagens do ZIP para .agents/skills/ na raiz do projeto. Se houver outro AGENTS.md, preserve o conteúdo e acrescente a orientação abaixo, ajustando o caminho conforme a instalação.
+O pacote Atlas-Personagens.zip reúne a skill de personagens, os guias, o pipeline facial executável e suas provas. Extraia em uma pasta nova e preserve a estrutura. Comece pelo AGENTS.md e por atlas/pipeline-facial/README.md. Os scripts do rosto têm dependências próprias. Para o motor corporal, as bibliotecas e o rig completo, use o [repositório Atlas](https://github.com/comprazilla/studio-threenary-/tree/main/atlas).
 
-> Para criar ou corrigir personagens 3D, siga .agents/skills/atlas-personagens/SKILL.md. A imagem define a identidade. Reutilize os sistemas de construção e animação do Atlas.
+Ao integrar em outro projeto, preserve as regras existentes e ajuste os caminhos para a skill. O pacote não instala uma preferência global. Envie a imagem de referência junto do pedido de uma personagem nova.
 
-Para outro agente, inclusive o Dot, forneça o pacote e o acesso ao código do Atlas e às imagens de referência. Peça para ler SKILL.md e os dois guias. O pacote não inclui a engine nem instala uma skill global na conta.
+Exemplo de pedido
 
-Exemplo de pedido curto
-
-> Use o Atlas para esta personagem. Siga a prancha.
-
-Se a sessão não localizar automaticamente a skill, indique o caminho de SKILL.md. Veja o [pipeline](.agents/skills/atlas-personagens/references/pipeline.md) e o [mapa de ferramentas](.agents/skills/atlas-personagens/references/ferramentas.md).
-
-Para iniciar uma ficha na raiz do repositório, execute `python atlas/.agents/skills/atlas-personagens/scripts/pipeline.py iniciar nova --nome Nova`. O teste de captura exige um HTML com a interface descrita no pipeline. O pacote inclui um exemplo de pontos da Eira. O modelo da Eira e as capturas de teste ficam fora deste pacote.
+> Faça só a cabeça desta referência. Registre as medidas, justifique a topologia, confira em argila e entregue o HTML, o GLB e a prancha de inspeção.

@@ -9,3 +9,9 @@ nara/dependencias.json
 !ayla/Ayla.glb
 ayla/dependencias.json
 ayla/auditoria/revisao-*.json
+
+pipeline-facial/.venv/
+pipeline-facial/**/versoes/
+pipeline-facial/estudos/
+pipeline-facial/**/molde.json
+pipeline-facial/**/proposta.json

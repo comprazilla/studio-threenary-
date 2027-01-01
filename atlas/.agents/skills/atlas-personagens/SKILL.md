@@ -3,9 +3,20 @@ name: atlas-personagens
 description: Criar, adaptar ou revisar personagens 3D no Atlas e Spatial Paint, com referência ou prompt. Usar em pedidos de personagem, identidade facial, anatomia, cabelo, pintura, traje, rig, expressão e correções neste projeto.
 ---
 
+Nos estudos faciais por referência leia [a decisão de topologia](../../../pipeline-facial/ESCOLHA.md) antes dos exemplos. Registre evidências da imagem em decisao e execute fluxo.py orientar. Preserve a rota de contornos quando os traçados exigirem arestas. Não adote anéis por padrão.
+
+
 # Personagens do Atlas
 
 **Se houver imagem, siga a imagem.** O rosto e a silhueta vêm da referência atual. Mesmo estilo não implica mesmos olhos, nariz, queixo, tom de pele, cabelo ou proporções. Reutilize os geradores e as ferramentas já desenvolvidas. Nunca escolha uma cabeça pronta pela conveniência de já estar animada. As instruções atuais do usuário prevalecem.
+
+## Origem da cabeça
+
+Com referência visual, a cabeça começa vazia. Só use uma cabeça pronta, adapte um crânio existente ou gere uma cabeça por conta própria se o usuário pedir isso explicitamente. Descarte a cabeça provisória do manequim. Construa da referência o contorno craniano, as órbitas, o nariz, as bochechas, os lábios, o maxilar, o queixo e as orelhas. Reutilize ferramentas e rig. Registre as vistas inferidas. Em pedidos de pintura espacial, as pinceladas com profundidade definem o volume antes da triangulação. A cabeça e o pescoço devem compartilhar vértices e pesos na junção. Confira a continuidade sem gola, em argila, em movimento e no arquivo exportado.
+
+## Estudo de rosto por referência
+
+Para estudos faciais do tipo Cinza, consulte o [pipeline facial](../../../pipeline-facial/README.md) e o [caderno de construção](../../../pipeline-facial/CADERNO.md). Comece com uma ficha vazia. O agente registra as medidas e inferências da arte atual e executa o fluxo. Os exemplos são provas de reprodução de uma identidade específica. Confira em argila antes de fechar a pintura. O rig de estudo tem dois ossos e exige integração separada para o corpo Atlas.
 
 ## Antes de criar
 
