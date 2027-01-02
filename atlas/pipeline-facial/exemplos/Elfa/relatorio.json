@@ -1,0 +1,24 @@
+{
+  "nome": "Elfa",
+  "versao": 1,
+  "rota": "contornos",
+  "construcao": "contornos-secionais",
+  "vertices": 18565,
+  "faces": 35840,
+  "volume_fechado": true,
+  "euler": 2,
+  "glb_bytes": 6538176,
+  "glb_pele_e_pesos": true,
+  "limites_rig": [
+    "Cabeca base reutilizada integralmente de atlas/pipeline-facial/exemplos/Elfa/Elfa.glb (rig cervical de 2 ossos Pescoco e Cabeca preservado sem alterar o exemplo original).",
+    "Cabelo prata-lavanda pintado pelo motor Atlas (peruca.js + pincel.js): RaizesRede, Cobertura, Coroa, Franja e Pontas acoplados ao osso Cabeca e alternaveis pelo botao Cabelo (em Pintura, Argila e Planos).",
+    "Camadas Coroa, Franja e Pontas possuem alvos de morfe Lateral e Vertical preservados no GLB e acionados por fisica leve de molas ao mover o mouse ou girar a cabeca no visualizador HTML.",
+    "Sem imagem de referencia com cabelo no repositorio: cor, corte e caimento seguem proposta artistica harmonizada com a sobrancelha #bfafbf e iris azul #075cbd.",
+    "Olhos e labios permanecem estaticos neste estudo facial isolado (sem ossos faciais ou blendshapes de expressao)."
+  ],
+  "inferido": [
+    "perfil, nuca, dorso das orelhas, base cervical e escala herdados do estudo original atlas/pipeline-facial/exemplos/Elfa/",
+    "corte em camadas prata-lavanda lunar, risca lateral, franja aberta e vista superior (Topo) criados sem referencia visual de cabelo para a Elfa de olhos azuis"
+  ],
+  "arte": "pendente"
+}

@@ -1,0 +1,63 @@
+{
+  "frente": {
+    "contorno": [],
+    "palpebraSuperior": [],
+    "palpebraInferior": [],
+    "iris": [],
+    "nariz": [],
+    "labio": [],
+    "centro": [],
+    "inferior": [],
+    "orelha": []
+  },
+  "profundidade": {
+    "corte": null,
+    "tangente": [],
+    "face": [],
+    "posterior": [],
+    "arcos": [],
+    "dorso": [],
+    "asas": [],
+    "labios": [],
+    "orelha": [],
+    "helice": [],
+    "pescoco": [],
+    "dobrasOlho": [],
+    "tracos": [],
+    "amostras": [],
+    "dobrasOrelha": [],
+    "borda": [],
+    "submento": [],
+    "garganta": [],
+    "temporal": [],
+    "eixo": [],
+    "esclera": [],
+    "testa": [],
+    "posteriorY": [],
+    "raiz": [],
+    "olho": [],
+    "centroOrelha": [],
+    "furos": [],
+    "excluir": [],
+    "potencias": []
+  },
+  "decisao": {
+    "palpebra_com_borda": true,
+    "arestas_guiadas": true,
+    "secoes_continuas": false,
+    "assimetria_estrutural": false,
+    "aberturas_reais": false,
+    "evidencias": {
+      "olhos": "Olhos grandes estilizados em formato amendoado ascendente, largura ocular cerca de 0.25 da largura facial nos zigomaticos; canto interno baixo e agudo apontando para a ponte nasal, palpebra superior em arco alto com dobra marcada e canto externo elevado/alado; grande iris ambar ocupa quase toda a altura da abertura ocular.",
+      "nariz": "Ponte nasal estreita e concava no perfil (nasion suave abaixo da glabela), dorso curto inclinado para frente terminando em ponta delicada e levemente arrebitada, asas nasais pequenas e compactas com largura proxima a distancia intercantal.",
+      "mandibula": "Rosto feminino juvenil em coracao/V suave: cranio alto e arredondado sem cabelo, temporas lisas convergindo suavemente para bochechas delicadas, angulo mandibular sutil e alto no perfil, linha submentual limpa e queixo pequeno levemente projetado, acompanhado de orelhas elficas longas e pontiagudas inclinadas para cima e para tras."
+    }
+  },
+  "nome": "ElfaLoira",
+  "origem": "Prancha ortografica 8K de frente e perfil carecas (public/assets/aistudio/elfa-cabeca-careca-8k_6b07b359.png), alinhada em altura e escala, complementada pela folha de corpo inteiro (public/assets/aistudio/elfa-datasheet-8k_f987ed24.png) apenas como contexto de identidade; escopo atual restrito a cabeca careca.",
+  "inferido": [
+    "vista de tres quartos e transicao da nuca entre os dois planos ortograficos de frente e perfil carecas",
+    "simetrizacao bilateral das orelhas elficas usando o lado mais longo e limpo da referencia frontal e removendo o brinco da malha base",
+    "curvatura lateral da base do pescoco na juncao inferior em y=780"
+  ]
+}

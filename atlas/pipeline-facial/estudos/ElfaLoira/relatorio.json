@@ -1,0 +1,28 @@
+{
+  "nome": "ElfaLoira",
+  "versao": 11,
+  "rota": "contornos",
+  "construcao": "contornos-secionais",
+  "vertices": 17330,
+  "faces": 34656,
+  "volume_fechado": true,
+  "euler": 2,
+  "area_minima_face": 0.1137,
+  "autointersecao_repouso": 0,
+  "autointersecao_movimento": 0,
+  "glb_bytes": 9276332,
+  "glb_pele_e_pesos": true,
+  "limites_rig": [
+    "Rig cervical de 2 ossos (Pescoco e Cabeca) com vertices e pesos compartilhados na mesma malha continua sem costura aberta.",
+    "Cabelo pixie loiro pintado pelo motor Atlas (peruca.js + pincel.js): RaizesRede, Cobertura, Coroa, Franja e Pontas acoplados rigidamente ao osso Cabeca e alternaveis no visualizador pelo botao Cabelo (em Pintura, Argila e Planos).",
+    "Camadas Coroa, Franja e Pontas possuem alvos de morfe Lateral e Vertical preservados no GLB e acionados por fisica leve de molas ao mover o mouse ou girar a cabeca no visualizador HTML.",
+    "Olhos e labios permanecem estaticos neste estudo facial isolado (sem ossos faciais ou blendshapes de expressao)."
+  ],
+  "inferido": [
+    "vista de tres quartos e transicao da nuca entre os dois planos ortograficos de frente e perfil carecas",
+    "simetrizacao bilateral das orelhas elficas usando o lado mais longo e limpo da referencia frontal e removendo o brinco da malha base",
+    "alinhamento vertical do perfil (~24 unidades de inclinacao leve do rosto entre as duas vistas) ancorado pelos marcos anatomicos de cranio, sobrancelha, olho, nariz, boca e queixo",
+    "transicao volumetrica da nuca e da coroa em vista superior (Topo) do cabelo pixie loiro a partir da combinacao da frente com cabelo e do perfil do datasheet"
+  ],
+  "arte": "pendente"
+}

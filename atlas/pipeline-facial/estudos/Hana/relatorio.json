@@ -1,0 +1,29 @@
+{
+  "nome": "Hana",
+  "rota": "contornos",
+  "arte": "pendente",
+  "vertices": 12706,
+  "faces": 25408,
+  "euler": 2,
+  "bordas_abertas": 0,
+  "nao_manifold": 0,
+  "minArea": 0.0986,
+  "glb_bytes": 5972320,
+  "cabelo_partes": {
+    "RaizesRede": 3105,
+    "Cobertura": 8372,
+    "Coroa": 7672,
+    "Franja": 3857,
+    "Pontas": 2380
+  },
+  "limites_rig": [
+    "Olhos e labios estaticos (pintados/esculpidos sobre a superficie continua)",
+    "Sem piscada, sem movimento de mandibula ou fonemas",
+    "Giro cervical e inclinacao com pesos compartilhados entre cabeca e pescoco",
+    "Balanco de molas (morph targets Lateral/Vertical) restrito as camadas do cabelo"
+  ],
+  "inferido": [
+    "Todas as proporcoes frontais, de perfil, nuca, orelhas pequenas, profundidade suave e paleta derivadas exclusivamente do briefing textual (sem imagem de referencia)",
+    "Bob curto texturizado na altura do queixo com franja fina desfiada em camadas em castanho-espresso projetado para abracar a testa e as bochechas cheias mantendo coroa e nuca fechadas"
+  ]
+}

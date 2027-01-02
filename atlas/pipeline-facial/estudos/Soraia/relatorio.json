@@ -1,0 +1,33 @@
+{
+  "nome": "Soraia",
+  "versao": 1,
+  "rota": "contornos",
+  "construcao": "contornos-secionais",
+  "vertices": 13218,
+  "faces": 26432,
+  "volume_fechado": true,
+  "euler": 2,
+  "area_minima_face": 0.2888,
+  "autointersecao_repouso": 0,
+  "autointersecao_movimento": 0,
+  "glb_bytes": 6728540,
+  "glb_pele_e_pesos": true,
+  "cabelo_partes": {
+    "RaizesRede": 3319,
+    "Cobertura": 16065,
+    "Coroa": 5355,
+    "Franja": 1288,
+    "Pontas": 182
+  },
+  "limites_rig": [
+    "Rig cervical de 2 ossos (Pescoco e Cabeca) com vertices e pesos compartilhados na mesma malha continua sem costura aberta.",
+    "Coque-coroa alto trancado grisalho-prateado pintado pelo motor Atlas (peruca.js + pincel.js): RaizesRede, Cobertura, Coroa, Franja e Pontas acoplados ao osso Cabeca e alternaveis pelo botao Cabelo.",
+    "As camadas Coroa, Franja e Pontas preservam alvos de morfe Lateral e Vertical no GLB com fisica suave de molas no visualizador HTML.",
+    "Olhos e labios permanecem estaticos neste estudo facial isolado (sem ossos faciais ou blendshapes de expressao)."
+  ],
+  "inferido": [
+    "todas as proporcoes frontais, de perfil, nuca, orelhas maiores maduras, marcas de idade, profundidade e paleta derivadas exclusivamente do briefing textual sem imagem de referencia",
+    "coque-coroa alto trancado em fios grisalho-prateado e carvao desenhado para expor integralmente testa, temporas, orelhas e estrutura ossea madura"
+  ],
+  "arte": "pendente"
+}

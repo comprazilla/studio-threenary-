@@ -1,0 +1,24 @@
+{
+  "nome": "Veterano",
+  "versao": 10,
+  "rota": "contornos",
+  "vertices": 10018,
+  "faces": 20032,
+  "volume_fechado": true,
+  "euler": 2,
+  "autointersecao_repouso": 0,
+  "autointersecao_movimento": 0,
+  "glb_bytes": 6482992,
+  "glb_pele_e_pesos": true,
+  "limites_rig": [
+    "Rig cervical de 2 ossos (Pescoco e Cabeca) com pesos compartilhados na mesma malha continua.",
+    "Olhos e labios sao estaticos neste estudo facial isolado (sem ossos faciais ou blendshapes).",
+    "A animacao de giro ocorre no visualizador HTML; o GLB exportado contem a malha com esqueleto e pesos em pose neutra."
+  ],
+  "inferido": [
+    "perfil completo 90 graus, tres quartos e nuca (alinhados aos marcos verticais exatos da referencia frontal original)",
+    "anatomia do queixo, mandibula e labio superior sob a barba (para validar argila limpa e alternancia pelo botao Barba)",
+    "pescoco nu sem gola de couro com proporcao muscular coerente"
+  ],
+  "arte": "pendente"
+}

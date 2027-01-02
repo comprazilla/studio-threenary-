@@ -1,0 +1,187 @@
+{
+  "nome": "Soraia",
+  "construcao": "contornos",
+  "origem": "Estudo facial de planejamento criado exclusivamente a partir de prompt textual (sem imagem de referencia): mulher madura de cerca de 60 anos, rosto retangular-oval alongado e esculpido, testa alta com linhas horizontais, arcada supraciliar marcada, macas altas com leve cova submalar, discreta flacidez natural nas laterais do maxilar e submento suave, olhos estreitos fundos encapuzados castanho-onix, sobrancelhas espessas retas em grisalho-chumbo, nariz aquilino longo e proeminente com leve giba dorsal e ponta cheia levemente caida, labios mais finos em malva-terracota, pele mogno-ebano quente com subtom ambar e marcas reais de idade, orelhas humanas maiores totalmente livres e coque-coroa alto trancado em grisalho-prateado e carvao.",
+  "inferido": [
+    "todas as proporcoes frontais, de perfil, nuca, orelhas maiores maduras, marcas de idade, profundidade e paleta derivadas exclusivamente do briefing textual sem imagem de referencia",
+    "coque-coroa alto trancado em fios grisalho-prateado e carvao desenhado para expor integralmente testa, temporas, orelhas e estrutura ossea madura"
+  ],
+  "decisao": {
+    "palpebra_com_borda": true,
+    "arestas_guiadas": true,
+    "secoes_continuas": false,
+    "assimetria_estrutural": false,
+    "aberturas_reais": false,
+    "evidencias": {
+      "olhos": "Olhos maduros estreitos, fundos e encapuzados (abertura vertical 19 entre y=396 e y=415, largura 78 sobre meia-largura facial 170, canto externo levemente descendente +3) exigem anel palpebral com aresta dedicada ao redor da iris castanho-onix (r=14.4).",
+      "nariz": "Nariz aquilino longo e proeminente (asas largas x=33 em y=482, leve giba dorsal em y=446, projecao maxima 29.8 em y=476 e ponta cheia levemente inclinada para baixo em y=488 com narinas [+-14.2, 489.5]) pedindo arestas guiadas ao longo do dorso e cavidades nasais.",
+      "mandibula": "Rosto maduro retangular-oval alongado (y=98..608, testa alta, macas x=174 em y=424, leve plenitude de maxilar/jowl em x=142 em y=532, submento cheio suave, orelhas maiores livres y=380..484 e pescoco firme rx=98)."
+    }
+  },
+  "frente": {
+    "contorno": [
+      [0, 98], [48, 102], [94, 118], [134, 146], [162, 180], [180, 220],
+      [190, 264], [192, 308], [188, 352], [182, 392], [174, 432], [164, 474],
+      [154, 514], [142, 548], [116, 576], [84, 596], [52, 605], [24, 608], [0, 608]
+    ],
+    "palpebraSuperior": [
+      [48, 405], [60, 399], [74, 396], [89, 396], [103, 398], [116, 402], [126, 408]
+    ],
+    "palpebraInferior": [
+      [48, 405], [62, 412], [76, 415], [91, 415], [105, 414], [117, 412], [126, 408]
+    ],
+    "iris": [87, 405, 14.4],
+    "sobrancelha": [
+      [36, 375], [62, 369], [90, 366], [118, 367], [142, 376],
+      [118, 376], [90, 377], [62, 379], [42, 381]
+    ],
+    "nariz": [
+      [0, 496], [10, 495], [19, 492], [27.5, 487], [33.5, 480], [30, 468], [21.5, 450], [16, 428], [16.5, 402]
+    ],
+    "labio": [
+      [0, 533], [12, 531], [27, 534], [42, 539], [56, 544]
+    ],
+    "centro": [
+      [0, 541], [15, 541], [30, 542], [44, 543], [56, 544]
+    ],
+    "inferior": [
+      [0, 558], [16, 558], [32, 555], [45, 550], [56, 544]
+    ],
+    "orelha": [
+      [172, 382], [196, 372], [206, 390], [208, 420], [203, 452],
+      [194, 476], [182, 486], [174, 466], [167, 434], [171, 406]
+    ]
+  },
+  "cores": {
+    "pele": "#4c2e1f",
+    "luz": "#69412d",
+    "sombra": "#28150d",
+    "blush": "#5f2c26",
+    "boca": "#5d3430",
+    "labioSup": "#482624",
+    "iris": "#26140c",
+    "irisLuz": "#7a4a24",
+    "irisAnel": "#120906",
+    "esclera": "#dfd6cd",
+    "cilios": "#120d0c",
+    "sobrancelha": "#2d2e33",
+    "fioPrata": "#cfd4da",
+    "reflexo": "#f2e2ce",
+    "vinco": "#201009"
+  },
+  "profundidade": {
+    "corte": 12,
+    "tangente": [-12, -8, -4, 0, 4, 8, 12, 16, 18, 20, 22, 24, 22, 42, 68, 98, 128, 152, 162],
+    "face": [
+      [98, -12], [116, 56], [142, 114], [180, 152], [224, 176], [272, 188],
+      [320, 194], [358, 192], [386, 186], [412, 178], [442, 180], [472, 182],
+      [496, 182], [516, 180], [536, 180], [556, 178], [576, 174], [594, 170], [608, 166]
+    ],
+    "posterior": [
+      [98, -12], [110, -76], [136, -134], [172, -172], [216, -196],
+      [266, -210], [316, -212], [364, -204], [410, -184], [452, -152], [486, -122]
+    ],
+    "potencias": [2.0, 0.5, 2.0],
+    "dorso": [
+      [400, 2.5, 13.5], [416, 8.8, 14.5], [434, 17.5, 15.8], [448, 23.0, 16.5],
+      [464, 26.8, 17.2], [478, 30.2, 18.2], [488, 22.0, 16.5], [497, 2.5, 13.5]
+    ],
+    "arcos": [
+      [88, 366, 58, 18, 12.5],
+      [87, 405, 50, 24, -12.0],
+      [104, 444, 56, 36, 12.5],
+      [124, 526, 46, 36, 8.5],
+      [0, 592, 42, 20, 6.5]
+    ],
+    "asas": [
+      [0, 480, 18.0, 12.5, 11.5],
+      [0, 492, 7.8, 4.8, 5.2],
+      [0, 500, 17.0, 4.8, -2.5],
+      [23.5, 482.5, 13.0, 9.5, 11.0],
+      [33.5, 482.0, 6.2, 8.6, -3.2],
+      [14.2, 489.5, 5.4, 3.4, -7.8]
+    ],
+    "labios": [
+      [0, 535, 32, 7.0, 9.5],
+      [0, 543, 38, 4.2, -3.8],
+      [0, 552, 30, 8.5, 9.5],
+      [0, 566, 28, 8.5, -3.6]
+    ],
+    "olho": [87, 405, 0.04, 87, 405, 42, 15, -7],
+    "dobrasOlho": [
+      [0.98, 0.96, -2.4],
+      [1.05, 1.10, 1.4],
+      [1.16, 1.32, 2.8]
+    ],
+    "esclera": [
+      [66, 405], [87, 405], [108, 405], [76, 400], [98, 400], [76, 410], [98, 410]
+    ],
+    "furos": [
+      [87, 405],
+      [-26, 430]
+    ],
+    "tracos": [
+      [[36, 374], [80, 368], [118, 369], [142, 378]],
+      [[33.5, 480], [46, 506], [62, 540], [66, 566]],
+      [[86, 446], [118, 466], [136, 496]]
+    ],
+    "eixo": [122, 154, 188, 226, 266, 306, 344, 374, 396, 408, 424, 442, 458, 472, 480, 486, 491, 496, 508, 520, 533, 541, 558, 576, 592],
+    "testa": [124, 158, 192, 226, 260, 294, 328],
+    "amostras": [
+      [352, [30, 66, 104, 140, 168]],
+      [444, [28, 64, 100, 134, 158]],
+      [476, [10, 38, 70, 106, 136]],
+      [485.0, [7, 14.2, 21.0]],
+      [489.5, [7, 14.2, 20.0]],
+      [506, [22, 50, 86, 122]],
+      [524, [28, 60, 96, 130]],
+      [570, [32, 66, 98]]
+    ],
+    "posteriorY": [124, 158, 192, 226, 260, 294, 328, 362, 398, 434, 466],
+    "excluir": [365, -5],
+    "temporal": [
+      [168, 342, -14], [164, 370, -18], [144, 478, -62], [130, 486, -82]
+    ],
+    "orelha": [
+      [178, 382, -14], [176, 378, -26], [171, 392, -38], [164, 418, -42], [158, 444, -38],
+      [154, 466, -30], [154, 474, -20], [161, 460, -10], [169, 432, -8], [175, 404, -10]
+    ],
+    "helice": [
+      [192, 376, -22], [200, 370, -38], [208, 388, -50], [210, 418, -54], [205, 448, -48],
+      [196, 474, -36], [184, 482, -22], [177, 462, -12], [180, 432, -10], [185, 404, -12]
+    ],
+    "borda": [
+      [195, 378, -19], [203, 374, -34], [211, 392, -46], [213, 420, -49], [208, 448, -43],
+      [199, 472, -32], [187, 478, -20], [180, 458, -11], [183, 430, -9], [188, 404, -11]
+    ],
+    "centroOrelha": [184, 428, -28, -32],
+    "dobrasOrelha": [
+      [0.84, 2],
+      [0.66, -1],
+      [0.46, -4],
+      [0.24, -6]
+    ],
+    "raiz": [
+      [144, 512, -2], [130, 512, -26], [112, 510, -52], [88, 508, -76], [62, 502, -98], [32, 496, -114], [0, 492, -120]
+    ],
+    "submento": [
+      [130, 548, 40], [104, 574, 64], [74, 594, 92], [44, 606, 118], [18, 612, 134], [0, 614, 140]
+    ],
+    "garganta": [
+      [118, 560, 24], [94, 576, 34], [70, 588, 44], [44, 598, 50], [20, 604, 54], [0, 606, 56]
+    ],
+    "pescoco": [
+      [626, 102, 96, -34],
+      [652, 98, 92, -36],
+      [682, 98, 90, -38],
+      [714, 108, 94, -40],
+      [750, 128, 104, -44],
+      [786, 150, 112, -48]
+    ]
+  },
+  "rig": [596, 600, 0.14, 668, 0.0005],
+  "sombra": [0.16, 584, 0.22, 668],
+  "camera": [468, 340, 400],
+  "barba": false,
+  "cabelo": true
+}
