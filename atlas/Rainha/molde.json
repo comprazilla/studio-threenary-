@@ -1,0 +1,72 @@
+{
+  "decisao": {
+    "secoes_continuas": true,
+    "palpebra_com_borda": false,
+    "arestas_guiadas": false,
+    "assimetria_estrutural": false,
+    "aberturas_reais": false,
+    "evidencias": {
+      "olhos": "Íris em 505 e 711, altura 531, eixo oblíquo de 552 a 521, relevo parcial e contorno pintado sobre a órbita.",
+      "nariz": "Dorso em x 1255 no perfil, ponta arredondada até 1202 na altura 645 e asa frontal em 646.",
+      "mandibula": "Afina de 158 a 83 de meia largura até mento em 606,846. Retorno inferior visível sob a mandíbula em y 822."
+    }
+  },
+  "nome": "Rainha Elfa",
+  "amostras": {},
+  "origem": "Leitura visual manual da prancha de duas vistas 2048 x 1157, x=X-604, y=Y, z=1530-Xperfil, em pixels. Sem fotografia digitalizada pelo programa.",
+  "inferido": [
+    "simetria",
+    "interior das orelhas",
+    "largura em profundidade",
+    "dorso do pescoço",
+    "câmeras ortográficas"
+  ],
+  "frente": {
+    "iris": [],
+    "olho": [],
+    "canto": null,
+    "narina": [],
+    "boca": [],
+    "centro": [],
+    "inferior": [],
+    "orelha": []
+  },
+  "cores": {
+    "pele": "",
+    "luz": "",
+    "sombra": "",
+    "boca": "",
+    "iris": "",
+    "esclera": ""
+  },
+  "profundidade": {
+    "aneis": [],
+    "perfil": [],
+    "largura": [],
+    "expoentes": [],
+    "sulco": [],
+    "labios": [],
+    "pinceladas": [],
+    "nuca": [],
+    "mandibula": [],
+    "pescoco": [],
+    "orelha": {
+      "linhas": [],
+      "borda": [],
+      "centro": [],
+      "dobras": []
+    },
+    "acabamento": {
+      "mascara": [],
+      "orbita": [],
+      "narina": [],
+      "boca": [],
+      "queixo": [],
+      "suavizar": []
+    }
+  },
+  "rig": [],
+  "sombra": [],
+  "pintura": [],
+  "barba": false
+}
