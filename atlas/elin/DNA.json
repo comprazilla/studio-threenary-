@@ -1,0 +1,35 @@
+{
+  "decisao": {
+    "palpebra_com_borda": true,
+    "arestas_guiadas": true,
+    "secoes_continuas": false,
+    "assimetria_estrutural": false,
+    "aberturas_reais": true,
+    "evidencias": {
+      "olhos": "Íris verde a 565 e 764, altura 500, cantos internos a 615 e 713 na altura 517, externos a 509 e 819 na altura 492.",
+      "nariz": "Base com largura 71. Ponta arredondada a 1703,590 no perfil. Dorso recua até 1649,488.",
+      "mandibula": "Meia largura 144 em y680. Base do queixo em 664,785. Perfil do mento em 1596,773.",
+      "boca": "Contato de x 606 a 722 em y 678, centro em y 681. Arco superior em y 661, inferior em 709. Abertura para fala."
+    }
+  },
+  "nome": "Elin",
+  "origem": "Leitura manual das duas pranchas. Frente centrada em 663. Perfil para direita com origem em 1380. Y perfil ajustado entre topo e queixo.",
+  "inferido": [
+    "volume intermediário",
+    "fundos de órbita",
+    "nuca sob o cabelo",
+    "costas",
+    "simetria média",
+    "arcada superior e interior da boca estilizado",
+    "deformação da mandíbula e garganta ao falar"
+  ],
+  "frente": "pontos.js / cortes, sup e inf",
+  "profundidade": "pontos.js / cortes e centro",
+  "cores": "main.js e peruca.js, estimadas visualmente",
+  "rig": "main.js / skinW",
+  "fala": [
+    "jawOpen",
+    "mouthPucker",
+    "mouthStretch"
+  ]
+}
