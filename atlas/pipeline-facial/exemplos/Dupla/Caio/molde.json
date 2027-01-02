@@ -1,0 +1,77 @@
+{
+  "decisao": {
+    "palpebra_com_borda": true,
+    "arestas_guiadas": true,
+    "secoes_continuas": false,
+    "assimetria_estrutural": false,
+    "aberturas_reais": false,
+    "evidencias": {
+      "olhos": "Canto interno 619,547 e externo 720,527. Pálpebra baixa, quase reta sob a íris de 46 px.",
+      "nariz": "Dorso oblíquo parte do recuo em 1205,518 até 1136,642. Asa em 610,660.",
+      "mandibula": "Quina por volta de 738,751. Retas convergem até 618,867, base do queixo larga e curta."
+    }
+  },
+  "nome": "Caio",
+  "amostras": {},
+  "origem": "Leitura manual da prancha descoberta. x=.66*(X-556), y=.66*Y+10, z=.66*(1550-Xperfil). Ajuste vertical de 6 a 11 unidades na altura do olho e nariz do perfil.",
+  "inferido": [
+    "simetria facial média",
+    "coroa e distribuição traseira do cabelo",
+    "profundidade intermediária das órbitas e globos",
+    "três quartos"
+  ],
+  "frente": {
+    "contorno": [],
+    "palpebraSuperior": [],
+    "palpebraInferior": [],
+    "iris": [],
+    "nariz": [],
+    "labio": [],
+    "centro": [],
+    "inferior": [],
+    "orelha": []
+  },
+  "cores": {
+    "pele": "",
+    "luz": "",
+    "sombra": "",
+    "boca": "",
+    "iris": "",
+    "esclera": ""
+  },
+  "profundidade": {
+    "corte": null,
+    "tangente": [],
+    "face": [],
+    "posterior": [],
+    "arcos": [],
+    "dorso": [],
+    "asas": [],
+    "labios": [],
+    "orelha": [],
+    "helice": [],
+    "pescoco": [],
+    "dobrasOlho": [],
+    "tracos": [],
+    "amostras": [],
+    "dobrasOrelha": [],
+    "borda": [],
+    "submento": [],
+    "garganta": [],
+    "temporal": [],
+    "eixo": [],
+    "esclera": [],
+    "testa": [],
+    "posteriorY": [],
+    "raiz": [],
+    "olho": [],
+    "centroOrelha": [],
+    "furos": [],
+    "excluir": [],
+    "potencias": []
+  },
+  "rig": [],
+  "sombra": [],
+  "pintura": [],
+  "barba": false
+}

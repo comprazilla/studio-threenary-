@@ -1,0 +1,25 @@
+Balanço [[0.575754225047391, -0.15504238774490464], [0.6670811131705656, -0.17963541404664515], [0.7443587478010664, -0.20044517708643]]
+Mouse e foco conferidos [0.4427071926692577, 0, 0.3768859596556603, 0] [0, 0, 0, 0]
+interseções internas 0
+GLB 17744 34560 2
+interseções internas 0
+interseções internas 0
+Piscada 0.5
+interseções internas 0
+Piscada 0.98
+interseções internas 0
+Piscada 1.0
+interseções internas 0
+Morfes conferidos ['blink_L', 'blink_R', 'Sorriso', 'Sobrancelhas', 'Labios']
+Três camadas móveis com raízes fixas
+Recuo central 7.0 concavidade 1.23
+Recuo central 7.0 concavidade 1.23
+Piscada 0.000 • folga mínima amostrada 0.920
+Piscada 0.125 • folga mínima amostrada 0.920
+Piscada 0.250 • folga mínima amostrada 0.922
+Piscada 0.375 • folga mínima amostrada 0.914
+Piscada 0.500 • folga mínima amostrada 0.903
+Piscada 0.625 • folga mínima amostrada 0.907
+Piscada 0.750 • folga mínima amostrada 0.919
+Piscada 0.875 • folga mínima amostrada 0.937
+Piscada 1.000 • folga mínima amostrada 0.963

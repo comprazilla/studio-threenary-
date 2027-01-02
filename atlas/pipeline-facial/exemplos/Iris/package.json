@@ -1,0 +1,16 @@
+{
+  "name": "atlas-facial",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "python medidas.py && python contornos.py && python perfil.py && python ajustar.py && node build.mjs && python test.py && python verificar.py && python orbita.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.179.1"
+  }
+}

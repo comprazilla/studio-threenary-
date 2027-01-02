@@ -34,19 +34,20 @@ const B=[...document.querySelectorAll('button')];let moving=false,mode=0
 import {cabelo,joia} from './cabelo.js'
 const ouro=joia();pivot.add(ouro);const mechas=cabelo(D);pivot.add(mechas);let show=true;B[11].classList.add("on")
 if(!dna.cabelo)B[11].hidden=true
-function draw(){r.render(scene,cam)}
+let exporting=false
+function draw(){if(!exporting&&mode!==3)window.focarCamera?.(cam);r.render(scene,cam)}
 const faceMode=facial(D,head,pivot,py,tex,clay,draw)
 function style(i){faceMode(i);mode=i;ouro.visible=i===0;mechas.visible=i===0&&show;head.material=[paint,clay,flat,clay][i];wire.visible=i===3;B.slice(0,4).forEach((b,j)=>b.classList.toggle('on',i===j));if(i===3)move(false);draw()}
 function move(on){if(on&&mode===3)style(1);moving=on;B[9].classList.toggle('on',on);if(!on){pivot.rotation.set(0,0,0);draw()}}
 function view(a){cam.position.set(1050*Math.sin(a),0,1050*Math.cos(a));orbit.target.set(0,0,0);cam.zoom=1;cam.updateProjectionMatrix();orbit.update();draw()}
 function resize(){let [a,b,c]=dna.camera||[468,306,378];let w=innerWidth,h=innerHeight,s=Math.max(a,b*h/w,c*h/Math.max(50,h-170));cam.top=s;cam.bottom=-s;cam.left=-s*w/h;cam.right=-cam.left;cam.updateProjectionMatrix();r.setSize(w,h);draw()}
 async function save(){
- mechas.parar();move(false);faceMode(-1);style(0);let group=new T.Group();group.scale.setScalar(scale);group.add(head);let data=await new GLTFExporter().parseAsync(group,{binary:true});scene.add(head);draw()
+ exporting=true;mechas.parar();move(false);faceMode(-1);style(0);let group=new T.Group();group.scale.setScalar(scale);group.add(head);let data=await new GLTFExporter().parseAsync(group,{binary:true});scene.add(head);exporting=false;draw()
  let copy=await new GLTFLoader().parseAsync(data,'');window.restore=()=>{scene.remove(head);copy.scene.scale.setScalar(1/scale);scene.add(copy.scene);view(-.72)}
  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data]));a.download='Sol-v1.2.glb';a.click()
 }
 B.forEach((b,i)=>b.onclick=()=>{if(i<4)style(i);else if(i<8)view([0,-.68,Math.PI/2,Math.PI][i-4]);else if(i===8){key.position.x*=-1;draw()}else if(i===9)move(!moving);else if(i===10)save();else{show=!show;B[11].classList.toggle("on",show);style(0)}})
-r.setAnimationLoop(t=>{if(mechas.tick(t)&&mechas.visible)draw();if(moving){if(mechas.visible)mechas.impulso(4*Math.sin(t*.0015),1.7*Math.cos(t*.002));pivot.rotation.set(.105*Math.sin(t*.002),.39*Math.sin(t*.0015),0);draw()}})
+r.setAnimationLoop(t=>{window.seguir(t,cam);if(mechas.tick(t)&&mechas.visible)draw();if(moving){if(mechas.visible)mechas.impulso(4*Math.sin(t*.0015),1.7*Math.cos(t*.002));pivot.rotation.set(.105*Math.sin(t*.002),.39*Math.sin(t*.0015),0);draw()}})
 orbit.addEventListener('change',draw);window.onresize=resize;resize();view(0);style(0)
 window.test=(m,a)=>{style(m);view(a)}
 let prev=null

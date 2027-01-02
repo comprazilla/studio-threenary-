@@ -1,0 +1,32 @@
+{
+  "decisao": {
+    "palpebra_com_borda": null,
+    "arestas_guiadas": null,
+    "secoes_continuas": null,
+    "assimetria_estrutural": null,
+    "aberturas_reais": null,
+    "evidencias": {
+      "olhos": "",
+      "nariz": "",
+      "mandibula": ""
+    }
+  },
+  "nome": "ficha",
+  "amostras": {},
+  "origem": "",
+  "inferido": [],
+  "frente": {},
+  "cores": {
+    "pele": "",
+    "luz": "",
+    "sombra": "",
+    "boca": "",
+    "iris": "",
+    "esclera": ""
+  },
+  "profundidade": {},
+  "rig": [],
+  "sombra": [],
+  "pintura": [],
+  "barba": false
+}

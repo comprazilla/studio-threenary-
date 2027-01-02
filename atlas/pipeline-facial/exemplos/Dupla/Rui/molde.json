@@ -1,0 +1,78 @@
+{
+  "decisao": {
+    "palpebra_com_borda": true,
+    "arestas_guiadas": true,
+    "secoes_continuas": false,
+    "assimetria_estrutural": false,
+    "aberturas_reais": false,
+    "evidencias": {
+      "olhos": "Abertura de 108 px com canto interno baixo a 648,553 e externo 752,527. Íris cinza quente de 51 px.",
+      "nariz": "Dorso recua em 1198,511 e ponta volumosa em 1129,634 com base frontal de 118 px.",
+      "mandibula": "De 790,768 a 710,847 a mandíbula larga fecha em queixo quase horizontal e projetado na altura 1240,879 do perfil."
+    }
+  },
+  "nome": "Rui",
+  "amostras": {},
+  "origem": "Leitura manual das pranchas ruivas, frente x=.66*(X-583), y=.66*Y+10, z=.66*(1550-Xperfil). Perfil alinhado pela altura do queixo e base nasal. Incerteza 3 a 9 px nas marcas.",
+  "inferido": [
+    "transição das têmporas para o dorso",
+    "largura do pescoço atrás das orelhas",
+    "curvatura das pálpebras e globo",
+    "simetria média das orelhas",
+    "nuca e topo do cabelo"
+  ],
+  "frente": {
+    "contorno": [],
+    "palpebraSuperior": [],
+    "palpebraInferior": [],
+    "iris": [],
+    "nariz": [],
+    "labio": [],
+    "centro": [],
+    "inferior": [],
+    "orelha": []
+  },
+  "cores": {
+    "pele": "",
+    "luz": "",
+    "sombra": "",
+    "boca": "",
+    "iris": "",
+    "esclera": ""
+  },
+  "profundidade": {
+    "corte": null,
+    "tangente": [],
+    "face": [],
+    "posterior": [],
+    "arcos": [],
+    "dorso": [],
+    "asas": [],
+    "labios": [],
+    "orelha": [],
+    "helice": [],
+    "pescoco": [],
+    "dobrasOlho": [],
+    "tracos": [],
+    "amostras": [],
+    "dobrasOrelha": [],
+    "borda": [],
+    "submento": [],
+    "garganta": [],
+    "temporal": [],
+    "eixo": [],
+    "esclera": [],
+    "testa": [],
+    "posteriorY": [],
+    "raiz": [],
+    "olho": [],
+    "centroOrelha": [],
+    "furos": [],
+    "excluir": [],
+    "potencias": []
+  },
+  "rig": [],
+  "sombra": [],
+  "pintura": [],
+  "barba": false
+}

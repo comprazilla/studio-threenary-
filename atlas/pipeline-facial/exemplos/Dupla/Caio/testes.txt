@@ -1,0 +1,24 @@
+Borda [erro médio, largura, altura] [0.898903736222225, 64.45855, 25.15432999999996] [0.19888274485909258, 67.07717859374999, 27.03840366964272]
+frente
+perfil
+angulo
+argila
+lateral
+nuca
+malha
+topo
+base
+sorriso
+reaberto
+interseções internas 0
+GLB 17464 34272 2
+interseções internas 0
+interseções internas 0
+Piscada 0.5
+interseções internas 0
+Piscada 0.98
+interseções internas 0
+Piscada 1.0
+interseções internas 0
+Morfes conferidos ['blink_L', 'blink_R', 'Sorriso', 'Sobrancelhas', 'Labios']
+Três camadas móveis com raízes fixas

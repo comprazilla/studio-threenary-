@@ -66,3 +66,16 @@ for mesh in hair:
   delta=read(target['POSITION']).reshape(-1,25,7,3)
   assert np.max(np.abs(delta[:,:7]))==0 and np.max(np.abs(delta[:,-1]))>0
 print('Três camadas móveis com raízes fixas')
+# A região central deve subir do centro para a periferia da íris nos dois olhos.
+cx,cy,cz,rx,ry,rz,k=d['globo']
+for mesh in j['meshes']:
+ if set(mesh.get('extras',{}).get('targetNames',[]))!={'left','right','up','down'}:continue
+ prim=mesh['primitives'][0]
+ X,Y,Z=read(prim['attributes']['POSITION']).T
+ dx=np.abs(X)-cx;dy=Y-(490-cy)
+ h=Z-k*dx-cz
+ radial=(dx/rx)**2+(dy/ry)**2
+ centro=h[(radial<.001)&(h>0)].mean()
+ borda=h[(radial>.135)&(radial<.17)&(h>0)].mean()
+ print('Recuo central',round(float(rz-centro),2),'concavidade',round(float(borda-centro),2))
+ assert centro<rz-6 and borda>centro+.75

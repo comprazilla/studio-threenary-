@@ -1,0 +1,78 @@
+{
+  "decisao": {
+    "palpebra_com_borda": true,
+    "arestas_guiadas": true,
+    "secoes_continuas": false,
+    "assimetria_estrutural": false,
+    "aberturas_reais": false,
+    "evidencias": {
+      "olhos": "Pálpebras em amêndoa, canto interno em 670,520 externo em 777,486. Íris 53 px.",
+      "nariz": "Recuo em 1258,490 e ponta em 1201,590. Asa estreita e ponta arredondada.",
+      "mandibula": "A curva do maxilar perde largura sob as orelhas e termina em arco curto a 800 px."
+    }
+  },
+  "nome": "Iris",
+  "amostras": {},
+  "origem": "Prancha 1, eixo 614. x=(X-614)*.74 y=Y*.74+9 z=(1545-Xperfil)*.74. Perfil alinhado por olho e boca. Prancha 2 para mechas.",
+  "inferido": [
+    "nuca e coroa",
+    "três quartos",
+    "raios dos olhos",
+    "trajetória das pálpebras",
+    "comprimento atrás do corpo"
+  ],
+  "frente": {
+    "contorno": [],
+    "palpebraSuperior": [],
+    "palpebraInferior": [],
+    "iris": [],
+    "nariz": [],
+    "labio": [],
+    "centro": [],
+    "inferior": [],
+    "orelha": []
+  },
+  "cores": {
+    "pele": "",
+    "luz": "",
+    "sombra": "",
+    "boca": "",
+    "iris": "",
+    "esclera": ""
+  },
+  "profundidade": {
+    "corte": null,
+    "tangente": [],
+    "face": [],
+    "posterior": [],
+    "arcos": [],
+    "dorso": [],
+    "asas": [],
+    "labios": [],
+    "orelha": [],
+    "helice": [],
+    "pescoco": [],
+    "dobrasOlho": [],
+    "tracos": [],
+    "amostras": [],
+    "dobrasOrelha": [],
+    "borda": [],
+    "submento": [],
+    "garganta": [],
+    "temporal": [],
+    "eixo": [],
+    "esclera": [],
+    "testa": [],
+    "posteriorY": [],
+    "raiz": [],
+    "olho": [],
+    "centroOrelha": [],
+    "furos": [],
+    "excluir": [],
+    "potencias": []
+  },
+  "rig": [],
+  "sombra": [],
+  "pintura": [],
+  "barba": false
+}

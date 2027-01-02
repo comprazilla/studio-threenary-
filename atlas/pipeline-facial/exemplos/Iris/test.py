@@ -1,0 +1,46 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--enable-unsafe-swiftshader','--use-angle=swiftshader'])
+ t=b.new_page(viewport={'width':690,'height':720})
+ t.on('pageerror',lambda e:print(str(e)[:150]))
+ t.set_content(Path('Iris.html').read_text())
+ t.add_style_tag(content='header,footer{display:none}')
+ t.evaluate("document.getElementById('topo').click()");t.screenshot(path="Topo.png")
+ for n,a in enumerate([0,1.57079632679,3.14]):
+  t.evaluate(f'inteira({a})');t.screenshot(path=f'longa{n}.png')
+ for n,a in enumerate([0,.8,1.57079632679,3.14,-1.57,-.72]):
+  t.evaluate(f'test(0,{a})');t.screenshot(path=f'vista{n}.png')
+ t.evaluate('test(0,0)')
+ t.keyboard.press('f')
+ t.mouse.move(115,210)
+ t.mouse.move(540,268)
+ t.wait_for_function('balanco().some(a=>Math.abs(a[0])>.05)',timeout=35000)
+ print('Balanço',t.evaluate('balanco()'),flush=True)
+ t.wait_for_function('estadoOlhar()[0]>.42 && estadoOlhar()[2]>.07',timeout=60000)
+ t.keyboard.press('f')
+ estado=t.evaluate('estadoOlhar()')
+ t.mouse.move(95,512)
+ t.wait_for_timeout(290)
+ assert t.evaluate('estadoOlhar()')==estado
+ t.keyboard.press('f')
+ t.mouse.move(85,554)
+ t.wait_for_function('estadoOlhar()[1]>.45 && estadoOlhar()[3]>.23',timeout=60000)
+ t.evaluate("document.querySelector('#foco').click()")
+ assert max(t.evaluate('estadoOlhar()'))==0
+ print('Mouse e foco conferidos',estado,t.evaluate('estadoOlhar()'),flush=True)
+ t.wait_for_function('balanco().every(a=>a.every(x=>x===0))',timeout=95000)
+ t.evaluate('document.querySelectorAll("button:not(#foco)")[11].click()');t.screenshot(path='SemCabelo.png')
+ t.evaluate('document.querySelectorAll("button:not(#foco)")[11].click();test(1,-.65);document.querySelectorAll("button:not(#foco)")[9].click()')
+ t.wait_for_timeout(540);t.screenshot(path='Giro.png')
+ t.evaluate('document.querySelectorAll("button:not(#foco)")[9].click();test(3,0)')
+ t.screenshot(path='Malha.png')
+ t.evaluate('test(0,0);poseFacial("Sorriso",.7);poseFacial("Olhar",.65)')
+ t.screenshot(path='Sorriso.png')
+ t.evaluate("neutro();test(0,1.2);document.querySelectorAll('button:not(#foco)')[11].click()")
+ for i,v in enumerate([.5,1]):
+  t.evaluate(f"poseFacial('blink_L',{v});poseFacial('blink_R',{v})");t.screenshot(path=f"piscar{i}.jpg")
+ t.evaluate("neutro();document.querySelectorAll('button:not(#foco)')[11].click();test(0,0)")
+ with t.expect_download(timeout=150000) as d:t.evaluate('document.querySelectorAll("button:not(#foco)")[10].click()')
+ d.value.save_as('Iris.glb')
+ t.evaluate('restore()');t.screenshot(path='Reaberto.png')

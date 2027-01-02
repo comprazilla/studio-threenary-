@@ -1,0 +1,9 @@
+Piscada 0.000 • folga mínima amostrada 0.920
+Piscada 0.125 • folga mínima amostrada 0.920
+Piscada 0.250 • folga mínima amostrada 0.922
+Piscada 0.375 • folga mínima amostrada 0.914
+Piscada 0.500 • folga mínima amostrada 0.903
+Piscada 0.625 • folga mínima amostrada 0.907
+Piscada 0.750 • folga mínima amostrada 0.919
+Piscada 0.875 • folga mínima amostrada 0.937
+Piscada 1.000 • folga mínima amostrada 0.963

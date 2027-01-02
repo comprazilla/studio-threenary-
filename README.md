@@ -6,6 +6,16 @@ O Atlas reúne o gerador de corpos paramétricos, as bibliotecas de partes, o ri
 
 ![Violeta e Cinza, da pintura à malha e à reabertura do GLB](atlas/pipeline-facial/Rotas.jpg)
 
+## Olhar e perfil
+
+[Íris](atlas/pipeline-facial/exemplos/Iris/) · [Sol v1.2](atlas/pipeline-facial/exemplos/Sol/v1.2/) · [Perfis das duas](atlas/pipeline-facial/exemplos/Perfis-Sol-Iris.jpg) · [Caio e Rui](atlas/pipeline-facial/exemplos/Dupla/)
+
+Baixe o HTML de cada personagem e abra no navegador. Na Sol e na Íris, arraste para girar e observe como os olhos compensam o movimento até o limite lateral. A tecla **F** alterna entre câmera e mouse. O GLB contém os alvos de deformação. O visor calcula a direção em tempo real. Para testar o foco depois de `npm test`, rode `python foco.py` na pasta de cada uma.
+
+![Sol e Íris em três ângulos](atlas/pipeline-facial/exemplos/Foco.jpg)
+
+O [comparador de Caio e Rui](atlas/pipeline-facial/exemplos/Dupla/Comparar.html) reúne as vistas de perfil antes e depois dos ajustes de nariz e pálpebras, a malha e os modelos reabertos.
+
 ## [Sol · três versões do rosto ao cabelo pintado](atlas/pipeline-facial/exemplos/Sol/)
 
 [Visor v1.2](atlas/pipeline-facial/exemplos/Sol/v1.2/Sol-v1.2.html) · [GLB](atlas/pipeline-facial/exemplos/Sol/v1.2/Sol-v1.2.glb) · [Como construir o cabelo](atlas/CABELO.md) · [Ajuste facial](atlas/pipeline-facial/AJUSTE.md)
